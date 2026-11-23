@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-11-22 13:52:07 UTC",
+  "updated_at": "2026-11-23 17:00:08 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3539.64,
+      "price_usd": 3671.07,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 41.25,
+      "price_usd": 43.77,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1296.6,
+      "price_usd": 1338.8,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 887.47,
+      "price_usd": 902.99,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.38,
+      "price_usd": 0.39,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "KTR SLAMS CONGRESS GOONS FOR ATTACK ON META OFFICE, SAYS IT HAS DAMAGED BRAND HYDERABAD",
+      "title": "Gold, silver outlook: Bullion may remain under pressure as US inflation data, Fed signals loom",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/ktr-slams-congress-goons-for-attack-on-meta-office-says-it-has-damaged-brand-hyderabad/articleshow/136055677.cms",
-      "published": "2026-11-21T13:37:52Z",
-      "description": "KTR condemns Telangana Youth Congress attack on Meta’s Hyderabad office, warning vandalism hurts investor trust and damages Brand Hyderabad’s global reputation."
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-outlook-bullion-may-remain-under-pressure-as-us-inflation-data-fed-signals-loom/articleshow/136076471.cms",
+      "published": "2026-11-22T17:00:02Z",
+      "description": "NEW DELHI: Gold and silver prices may remain under pressure next week after plunging to their lowest levels in over a year, with investors tracking key US"
     },
     {
-      "title": "From Bhutan to Delhi, cadets to pedal 2,100km for friendship",
+      "title": "After controversies over special intensive revision, routine special summary revision in Karnataka to put Congress’ accusations and BJP’s defence to test",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/from-bhutan-to-delhi-cadets-to-pedal-2100km-for-friendship/articleshow/136055573.cms",
-      "published": "2026-11-21T13:33:06Z",
-      "description": "Indo-Bhutan NCC-Gyalsung cycling expedition begins Dec 12 from Thimphu, covering 2,100km in 36 days to Delhi, promoting youth friendship and ties."
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/after-controversies-over-special-intensive-revision-routine-special-summary-revision-in-karnataka-to-put-congress-accusations-and-bjps-defence-to-test/articleshow/136079102.cms",
+      "published": "2026-11-22T16:35:47Z",
+      "description": "After controversies over special intensive revision, routine special summary revision in Karnataka to put Congress’ accusations and BJP’s defence to test"
     },
     {
-      "title": "2 cheque bounce cases settled at Buxar Lok Adalat",
+      "title": "A stop called Dadar, where history is always on board",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/2-cheque-bounce-cases-settled-at-buxar-lok-adalat/articleshow/136055517.cms",
-      "published": "2026-11-21T13:29:17Z",
-      "description": "Two cheque bounce cases under NI Act Section 138 were settled at a special Lok Adalat in Buxar civil court, with Rs 4.30 lakh compromise reached in physical and virtual modes."
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/a-stop-called-dadar-where-history-is-always-on-board/articleshow/136077986.cms",
+      "published": "2026-11-22T16:34:34Z",
+      "description": "Maharashtra government's recent proposal to rename Dadar railway station to Chaityabhoomi has stirred local debate. The station's importance is intertwined with the legacy of Dr. Babasaheb Ambedkar. S"
     },
     {
-      "title": "Rayagada home guard gives dignity to dead, transports bodies for last rites",
+      "title": "Students to turn watchdogs against drugs, tobacco in Korba schools",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/rayagada-home-guard-gives-dignity-to-dead-transports-bodies-for-last-rites/articleshow/136055501.cms",
-      "published": "2026-11-21T13:28:22Z",
-      "description": "Rayagada home guard Gadadhar Sahu has transported 5,000+ bodies free over 10 years, helping poor families with dignified last rites using a hearse van."
+      "url": "https://timesofindia.indiatimes.com/city/raipur/students-to-turn-watchdogs-against-drugs-tobacco-in-korba-schools/articleshow/136079012.cms",
+      "published": "2026-11-22T16:31:00Z",
+      "description": "Korba district to launch student-led Prahari clubs in schools to curb drugs and tobacco, appoint monitors, and enforce COTPA/ToFEI compliance within a week."
     },
     {
-      "title": "Cyclone shelter turns birthday venue for 5-year-old",
+      "title": "40 Arunachal villages along China border see residents return: Shah",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/cyclone-shelter-turns-birthday-venue-for-5-year-old/articleshow/136053908.cms",
-      "published": "2026-11-21T12:12:42Z",
-      "description": "Ganjam police celebrated 5-year-old Dibyanshi’s birthday at the Hrusikesh shelter centre in Jeerabadi during Cyclone Akvan evacuation, arranging cake and sweets."
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/40-arunachal-villages-along-china-border-see-residents-return-shah/articleshow/136078755.cms",
+      "published": "2026-11-22T16:10:41Z",
+      "description": "Amit Shah says 40 Arunachal border villages saw residents return under Vibrant Villages Programme; launches Rs 5,610 crore projects and flags off medical vans."
     },
     {
-      "title": "BRC celebrates 20th Bihar Battalion’s raising day",
+      "title": "TOI EXCLUSIVE: Raj to submit heritage plan, UNESCO compliance report today",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/brc-celebrates-20th-bihar-battalions-raising-day/articleshow/136053771.cms",
-      "published": "2026-11-21T12:08:25Z",
-      "description": "Bihar Regimental Centre marks 20th Bihar Battalion raising day with full honours at Danapur; Brig R.K. Bora pays tribute and recalls battalion’s service record."
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/toi-exclusive-raj-to-submit-heritage-plan-unesco-compliance-report-today/articleshow/136078607.cms",
+      "published": "2026-11-22T16:04:44Z",
+      "description": "Rajasthan to submit Jaipur Walled City heritage development plan and UNESCO conservation report to ASI, addressing concerns over demolitions, baoris and Metro works."
     },
     {
-      "title": "From record highs to a brutal rout: What is behind the meltdown in gold and silver?",
+      "title": "Teen witness in mom’s murder case found hanging after dad’s bail",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/teen-witness-in-moms-murder-case-found-hanging-after-dads-bail/articleshow/136078604.cms",
+      "published": "2026-11-22T16:04:31Z",
+      "description": "Teen witness Sayani Shikari in mother Mala Shikari’s murder case found hanging in Sonarpur; police probe phone records after accused father’s bail."
+    },
+    {
+      "title": "Australian television judge Marty Fox bought a Gold Coast home for A$1.9 million and spent A$300,000 renovating it; he now says it is worth A$3.1 million and has bought another coastal house for A$4.2 million",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/real-estate/news/australian-television-judge-marty-fox-bought-a-gold-coast-home-for-a1-9-million-and-spent-a300000-renovating-it-he-now-says-it-is-worth-a3-1-million-and-has-bought-another-coastal-house-for-a4-2-million/articleshow/136077117.cms",
+      "published": "2026-11-22T16:03:33Z",
+      "description": "Marty Fox, known from The Block, purchased a five-bedroom home in Burleigh Heads for A$4.2 million. The property is set for major renovations and is located near the beach. Fox believes the current ma"
+    },
+    {
+      "title": "Gold price forecast: Goldman Sachs sees $4,650 by 2027 as central banks buy more gold while silver faces a tougher road",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/commodities/news/from-record-highs-to-a-brutal-rout-what-is-behind-the-meltdown-in-gold-and-silver/articleshow/136051518.cms",
-      "published": "2026-11-21T10:38:54Z",
-      "description": "Gold demand remains resilient despite a slowdown in the 2026 outlook, with ETF inflows and economic uncertainty providing support. Anindya Banerjee of Kotak Neo highlights key support levels for gold "
+      "url": "https://m.economictimes.com/news/international/us/gold-price-forecast-goldman-sachs-sees-4650-by-2027-as-central-banks-buy-more-gold-while-silver-faces-a-tougher-road/articleshow/136073476.cms",
+      "published": "2026-11-22T14:30:46Z",
+      "description": "Gold rate forecast: Goldman Sachs expects gold price to reach $4,650 per troy ounce by end-2027, with central bank purchases keeping it ahead of silver. The bank sees US Federal Reserve rate hikes lim"
     },
     {
-      "title": "Gold prices crash nearly 10% in a week: Mega reasons behind massive yellow metal rate fall – List",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crash-nearly-10-in-a-week-mega-reasons-behind-massive-yellow-metal-rate-fall-list-11795249539231.html",
-      "published": "2026-11-21T09:27:30Z",
-      "description": "Gold prices have crashed nearly 10% in a week, hitting a 14-month low. A stronger US dollar, Federal Reserve rate hike expectations, persistent inflation and an AI-linked stock market sell-off are amo"
-    },
-    {
-      "title": "Silver rate today in India: Latest prices in Delhi, Mumbai, Chennai and other cities after a sharp bullion market crash",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/silver-rate-today-in-india-latest-prices-in-delhi-mumbai-chennai-and-other-cities-after-a-sharp-bullion-market-crash-11795243551283.html",
-      "published": "2026-11-21T07:19:52Z",
-      "description": "Silver rate today, 21 November: Check the latest silver prices per kg and 100 gm in Delhi, Mumbai, Chennai, Kolkata and other cities. Understand why silver prices have crashed and what buyers should c"
-    },
-    {
-      "title": "Gold price continues to fall as AI selloff, rate-hike bets weigh. What’s ahead?",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-price-continues-to-fall-as-ai-selloff-rate-hike-bets-weigh-whats-ahead/article71727282.ece",
-      "published": "2026-11-21T05:23:03Z",
-      "description": "Gold falls to 14-month low amid AI selloff and hawkish rate bets, signaling potential bottom soon for precious metals."
+      "title": "Cocktail of heavy metals in blood linked to gall bladder cancer, finds new study",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/cocktail-of-heavy-metals-in-blood-linked-to-gall-bladder-cancer-finds-new-study/articleshow/136071739.cms",
+      "published": "2026-11-22T10:13:08Z",
+      "description": "A study from Tata Memorial Centre establishes a link between heavy metal exposure and gall bladder cancer. This research analyzed blood samples from over 900 patients and identified elevated levels of"
     }
   ],
   "tweets": []
