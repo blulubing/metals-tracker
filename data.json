@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-11-24 16:48:24 UTC",
+  "updated_at": "2026-11-25 16:36:01 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3573.14,
+      "price_usd": 3456.76,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 40.98,
+      "price_usd": 38.76,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1278.57,
+      "price_usd": 1229.27,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 862.68,
+      "price_usd": 827.26,
       "unit": "USD/盎司 oz"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "AP health department to advance medicine procurement for six months at Govt hospitals",
+      "title": "Bengaluru considers one-time regularisation for unauthorised OFC cables",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/vijayawada/ap-health-department-to-advance-medicine-procurement-for-six-months-at-govt-hospitals/articleshow/136109496.cms",
-      "published": "2026-11-23T16:47:02Z",
-      "description": "Andhra Pradesh shifts govt hospital medicine procurement from 3 to 6 months; APMSIDC to buy Rs 275 crore supplies, addressing CAG-flagged shortages."
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-considers-one-time-regularisation-for-unauthorised-ofc-cables/articleshow/136136918.cms",
+      "published": "2026-11-24T16:32:00Z",
+      "description": "Bengaluru may allow one-time regularisation of unauthorised OFC cables, requiring operators to pay a fee online or face removal; urges use of ducts, no road digging."
     },
     {
-      "title": "Coimbatore’s suburbs turn into open dumping grounds",
+      "title": "MoU signed to establish AI-based delivery centre in state",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatores-suburbs-turn-into-open-dumping-grounds/articleshow/136109355.cms",
-      "published": "2026-11-23T16:43:51Z",
-      "description": "COIMBATORE: Coimbatore’s suburban areas, including Keeranatham, Kondayampalayam, Vellalore, Periyanaickenpalayam, Arasur and Annur, are increasingly"
+      "url": "https://timesofindia.indiatimes.com/city/patna/mou-signed-to-establish-ai-based-delivery-centre-in-state/articleshow/136136692.cms",
+      "published": "2026-11-24T16:21:15Z",
+      "description": "Bihar signs MoU with Tiger Analytics to set up an AI/ML global delivery centre by 2027, creating 200 skilled jobs and boosting training under new IT policies."
     },
     {
-      "title": "25 ys after ‘encounter’, HC orders ₹2L compensation to farmer’s wife",
+      "title": "28 years after Trade Tax Bhawan arson, ex-Rajya Sabha MP Banwari Lal Kanchhal gets 3 years in jail",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/25-ys-after-encounter-hc-orders-2l-compensation-to-farmers-wife/articleshow/136109356.cms",
-      "published": "2026-11-23T16:40:53Z",
-      "description": "Telangana HC holds state liable in 2001 alleged police encounter death, orders ₹2 lakh compensation to farmer’s wife; cites Article 21 and NHRC lapses."
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/28-years-after-trade-tax-bhawan-arson-ex-rajya-sabha-mp-banwari-lal-kanchhal-gets-3-years-in-jail/articleshow/136136432.cms",
+      "published": "2026-11-24T16:20:34Z",
+      "description": "A special MP-MLA court sentenced Banwari Lal Kanchhal and two associates to three years in prison. This sentence results from their involvement in a 1998 arson case at the Trade Tax Bhawan in Lucknow."
     },
     {
-      "title": "FDA recovers Rs 1 lakh from Mumbai University canteen operator without licence, suspends six including NSCI over hygiene lapses",
+      "title": "Row over ban on non-vegetarian food at Mira-Bhayandar Municipal Corporation’s monthly general body meetings",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/fda-recovers-rs-1-lakh-from-mumbai-university-canteen-operator-without-licence-suspends-six-including-nsci-over-hygiene-lapses/articleshow/136109263.cms",
-      "published": "2026-11-23T16:36:58Z",
-      "description": "FDA recovered Rs 1 lakh from Mumbai University canteen for operating without a licence and suspended six outlets, including NSCI, over major hygiene violations."
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/row-over-ban-on-non-vegetarian-food-at-mira-bhayandar-municipal-corporations-monthly-general-body-meetings/articleshow/136136573.cms",
+      "published": "2026-11-24T16:18:12Z",
+      "description": "Political row erupts at Mira-Bhayandar Municipal Corporation as non-vegetarian meals stop at monthly meetings; Shiv Sena blames BJP, MNS threatens protest."
     },
     {
-      "title": "Bengaluru residents petition BMRCL for Kaniminike station along proposed Purple Line Challaghatta–Bidadi extension",
+      "title": "MMRDA Metro corridors record 33.3 crore passenger journeys; Mumbai Metro 3 ridership crosses 8 crore",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-residents-petition-bmrcl-for-kaniminike-station-along-proposed-purple-line-challaghattabidadi-extension/articleshow/136109239.cms",
-      "published": "2026-11-23T16:34:41Z",
-      "description": "Bengaluru residents petition BMRCL to add a Kaniminike station on the proposed Purple Line Challaghatta–Bidadi extension, citing growth and multimodal links."
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/mmrda-metro-corridors-record-33-3-crore-passenger-journeys-mumbai-metro-3-ridership-crosses-8-crore/articleshow/136136514.cms",
+      "published": "2026-11-24T16:16:28Z",
+      "description": "MMRDA’s Mumbai Metro Lines 2A, 7, 9 and 2B log 33.28 crore passenger journeys; Metro 3 (Aqua Line) separately crosses 8 crore trips."
     },
     {
-      "title": "Bengaluru plans twin flyovers along Namma Metro Green Line on Kanakapura Road; project pegged at Rs 291 crore",
+      "title": "Delhi to set up skill centre in Shalimar Bagh for youth, women",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-plans-twin-flyovers-along-namma-metro-green-line-on-kanakapura-road-project-pegged-at-rs-291-crore/articleshow/136109227.cms",
-      "published": "2026-11-23T16:33:51Z",
-      "description": "Bengaluru proposes twin flyovers along Namma Metro Green Line on Kanakapura Road to ease Konanakunte Cross congestion; Rs 291 crore project awaits approval."
+      "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-to-set-up-skill-centre-in-shalimar-bagh-for-youth-women/articleshow/136136503.cms",
+      "published": "2026-11-24T16:15:42Z",
+      "description": "Delhi govt to build 8-acre skill development centre in Shalimar Bagh with labs, smart classrooms and incubation, offering IT and women’s vocational courses."
     },
     {
-      "title": "Tamil Nadu CM Vijay is deaf to pleas and cries of farmers, Stalin says",
+      "title": "Youth dies by suicide in Saharsa police station, five suspended",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-cm-vijay-is-deaf-to-pleas-and-cries-of-farmers-stalin-says/articleshow/136109103.cms",
-      "published": "2026-11-23T16:30:36Z",
-      "description": "CHENNAI: DMK president M K Stalin on Monday accused Tamil Nadu chief minister C Joseph Vijay and his govt of mismanagement, alleging that the failure to"
+      "url": "https://timesofindia.indiatimes.com/city/patna/youth-dies-by-suicide-in-saharsa-police-station-five-suspended/articleshow/136136450.cms",
+      "published": "2026-11-24T16:14:09Z",
+      "description": "Youth Anmol Kumar dies by suicide in Saharsa’s Saurbazar police station washroom; SHO among five suspended; custodial death probe and SIT ordered."
     },
     {
-      "title": "Ten-day Bengaluru Jatre from December 4, grand procession on MG Road, Brigade Road to launch festivities",
+      "title": "Let probe establish truth on Naveen’s trips: BJP",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/ten-day-bengaluru-jatre-from-december-4-grand-procession-on-mg-road-brigade-road-to-launch-festivities/articleshow/136109143.cms",
-      "published": "2026-11-23T16:29:11Z",
-      "description": "Bengaluru Jatre, a 10-day city festival from Dec 4, opens with a grand MG Road-Brigade Road procession; 250 events, free GBA shows, Dec 13 finale."
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/let-probe-establish-truth-on-naveens-trips-bjp/articleshow/136136421.cms",
+      "published": "2026-11-24T16:12:18Z",
+      "description": "BJP urges probe to establish truth on Naveen Patnaik’s foreign trips, says transparency needed; Naveen calls allegations false as Odisha orders inquiry."
     },
     {
-      "title": "Bengal eyes film tourism with WAVES Film Bazaar debut, seeks to emerge as production hub",
+      "title": "Tremors wake Hills residents as quake strikes Nepal",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/bengal-eyes-film-tourism-with-waves-film-bazaar-debut-seeks-to-emerge-as-production-hub/articleshow/136109125.cms",
-      "published": "2026-11-23T16:27:55Z",
-      "description": "Bengal joins WAVES Film Bazaar at IFFI Goa for first time, showcasing film policy, fast shooting permits, subsidies, locations and investment in film tourism."
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/tremors-wake-hills-residents-as-quake-strikes-nepal/articleshow/136136404.cms",
+      "published": "2026-11-24T16:11:04Z",
+      "description": "5.3-magnitude Nepal quake jolts North Bengal and Sikkim at 7:02 am; residents report three jolts, no casualties or damage; second tremor in 12 days."
     },
     {
-      "title": "Govt plans scientific talent hunt for swimmers in Bihar: Minister",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/govt-plans-scientific-talent-hunt-for-swimmers-in-bihar-minister/articleshow/136109111.cms",
-      "published": "2026-11-23T16:27:16Z",
-      "description": "Bihar to launch scientific talent hunt to identify and train swimmers statewide, screening 28,000 children with SFI support for national-level competitions."
+      "title": "转转传赴港筹5亿美元，身价还看盈利成色",
+      "source": "Ftchinese.com",
+      "url": "https://www.ftchinese.com/story/200371cd-a575-440a-85c1-b1a4e6a9e69e",
+      "published": "2026-11-24T16:00:00Z",
+      "description": "二手交易平台转转靠质检、寄卖及回收转售做出逾200亿元年收入，但服务投入可以留下多少利润，将是投资人关注的焦点。\r\n\n\r\n\n\r\n\n\n\n\n\n\n\n更新于2026年11月25日 08:37\nFT中文网专栏作家咏竹坊\n\r\n\n\n\n二手手机有没有换过零件，名牌手袋是真是假，这些买卖双方难以说清楚的问题，让二手交易平台转转做出了逾200亿元人民币（下同）年收入。这家由中国生活资讯平台58同城孵化的企业，逐步把检"
     }
   ],
   "tweets": []
