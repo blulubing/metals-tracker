@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-11-26 16:08:48 UTC",
+  "updated_at": "2026-11-27 15:55:38 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3576.07,
+      "price_usd": 3618.26,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 41.67,
+      "price_usd": 43.29,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1297.15,
+      "price_usd": 1316.9,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 879.05,
+      "price_usd": 891.2,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.37,
+      "price_usd": 0.38,
       "unit": "USD/吨 mt"
     },
     {
@@ -64,7 +64,7 @@
     {
       "code": "lme_nickel",
       "name": "LME镍 Nickel 3M",
-      "price_usd": 0.47,
+      "price_usd": 0.49,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Aero India 2027 expands exhibition space in Bengaluru amid rising demand",
+      "title": "Two poachers held in Debrigarh amid intensified vigil after tiger sighting",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/aero-india-2027-expands-exhibition-space-in-bengaluru-amid-rising-demand/articleshow/136167308.cms",
-      "published": "2026-11-25T16:08:41Z",
-      "description": "Aero India 2027 in Bengaluru expands at Yelahanka with two new hangars and first-time mezzanine stalls, after exhibitor demand exceeded capacity by 12,000 sq m."
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/two-poachers-held-in-debrigarh-amid-intensified-vigil-after-tiger-sighting/articleshow/136197413.cms",
+      "published": "2026-11-26T15:54:57Z",
+      "description": "Two suspected poachers arrested near Debrigarh Wildlife Sanctuary; 20 kg sambar meat and electric trapping gear seized amid heightened patrols after tiger sighting."
     },
     {
-      "title": "Man kills former landlord over suspicion of affair with wife, dumps body on IIM road; sentenced to life",
+      "title": "Babun lodges police complaint against Abhishek’s comments",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/man-kills-former-landlord-over-suspicion-of-affair-with-wife-dumps-body-on-iim-road-sentenced-to-life/articleshow/136165387.cms",
-      "published": "2026-11-25T16:06:52Z",
-      "description": "A life sentence was handed down to Anurag Pal by a court in Lucknow for the murder of his former landlord, Pradeep Pal. The crime stemmed from Anurag's jealousy over a suspected affair between Pradeep"
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/babun-lodges-police-complaint-against-abhisheks-comments/articleshow/136197411.cms",
+      "published": "2026-11-26T15:54:51Z",
+      "description": "Babun Banerjee files police complaint against TMC MP Abhishek Banerjee over remarks on judiciary and Election Commission, seeking an FIR."
     },
     {
-      "title": "Futuristic classrooms: Entrepreneurs reimagine teaching-learning at Bengaluru expo",
+      "title": "FDA suspends Ghatkopar juice centre licence over use of industrial-grade essences, colours",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/futuristic-classrooms-entrepreneurs-reimagine-teaching-learning-at-bengaluru-expo/articleshow/136167234.cms",
-      "published": "2026-11-25T16:04:41Z",
-      "description": "Explore DIDAC India 2026 Bengaluru: AI career-guidance headbands, Bluetooth ID tracking, paperless exams, and classroom content tools shaping future learning."
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/fda-suspends-ghatkopar-juice-centre-licence-over-use-of-industrial-grade-essences-colours/articleshow/136197395.cms",
+      "published": "2026-11-26T15:53:51Z",
+      "description": "FDA Mumbai suspends Ghatkopar juice centre licence for using industrial-grade essences and colours; nine more food outlets shut for hygiene violations."
     },
     {
-      "title": "AgriStack ID not mandatory to sell paddy: Minister",
+      "title": "As India gear up for Asian hockey SF, a clash of coaches brews",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/agristack-id-not-mandatory-to-sell-paddy-minister/articleshow/136167236.cms",
-      "published": "2026-11-25T16:04:37Z",
-      "description": "Odisha minister says AgriStack Farmer ID isn’t mandatory for paddy sale this kharif; 22.27 lakh registered, Rs 3,100/quintal, procurement till March 31, 2027."
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/as-india-gear-up-for-asian-hockey-sf-a-clash-of-coaches-brews/articleshow/136197342.cms",
+      "published": "2026-11-26T15:51:58Z",
+      "description": "India face Malaysia in Women’s Asian Champions Trophy semifinal as coach Sjoerd Marijne meets ex-India coach CR Kumar in tactical showdown."
     },
     {
-      "title": "European genetic scores predict bipolar disorder better than OCD in India, says study by Bengaluru-based Nimhans",
+      "title": "Bihar’s first skin bank to come up at AIIMS Patna, govt sanctions Rs 3cr",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/european-genetic-scores-predict-bipolar-disorder-better-than-ocd-in-india-says-study-by-bengaluru-based-nimhans/articleshow/136167214.cms",
-      "published": "2026-11-25T16:03:35Z",
-      "description": "Nimhans study finds European polygenic scores predict bipolar disorder in Indians better than OCD; analysis of 2,500+ people shows higher accuracy for bipolar risk."
+      "url": "https://timesofindia.indiatimes.com/city/patna/bihars-first-skin-bank-to-come-up-at-aiims-patna-govt-sanctions-rs-3cr/articleshow/136197316.cms",
+      "published": "2026-11-26T15:50:16Z",
+      "description": "Bihar’s first skin bank to be set up at AIIMS Patna Burns Centre with Rs 3.07 crore govt funding, enabling skin donation, processing and storage for burn care."
     },
     {
-      "title": "BRS MLA moves HC to halt auction of Kukatpally land",
+      "title": "CM sets target of 1cr litres of daily milk production in state by 2030",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/brs-mla-moves-hc-to-halt-auction-of-kukatpally-land/articleshow/136167155.cms",
-      "published": "2026-11-25T16:00:12Z",
-      "description": "BRS MLA and a social worker filed PILs in Telangana High Court to stop Nov 27 auction of 3.15 acres Moosapet truck park land in Kukatpally, Hyderabad."
+      "url": "https://timesofindia.indiatimes.com/city/patna/cm-sets-target-of-1cr-litres-of-daily-milk-production-in-state-by-2030/articleshow/136197306.cms",
+      "published": "2026-11-26T15:49:50Z",
+      "description": "Bihar CM Samrat Choudhary targets 1 crore litres daily milk output by 2030; loan aid for cattle, goat milk push, and new Sudha processing units."
     },
     {
-      "title": "Hosp attendant performs last rites for over 200 persons",
+      "title": "Activist seeks inquiry into elephant handling, horse racing at wedding of Anant’s daughter",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/hosp-attendant-performs-last-rites-for-over-200-persons/articleshow/136167049.cms",
-      "published": "2026-11-25T15:55:33Z",
-      "description": "Rayagada hospital attendant Asha Bansika has performed last rites for 200+ unclaimed bodies in 3 years, spending her own salary to ensure dignified cremations."
+      "url": "https://timesofindia.indiatimes.com/city/patna/activist-seeks-inquiry-into-elephant-handling-horse-racing-at-wedding-of-anants-daughter/articleshow/136197072.cms",
+      "published": "2026-11-26T15:40:32Z",
+      "description": "Alleged animal cruelty at Anant Singh’s daughter’s wedding in Patna sparks calls for probes into elephant handling and 50+ horse race; AWBI orders checks."
     },
     {
-      "title": "Bihar plans pharma park to attract major drug firms: Minister",
+      "title": "Odisha police order ‘well-being officers’ for women cops",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/bihar-plans-pharma-park-to-attract-major-drug-firms-minister/articleshow/136167043.cms",
-      "published": "2026-11-25T15:55:25Z",
-      "description": "Bihar to set up a pharma park and roll out a new policy to attract domestic and global drugmakers, boosting local medicine production and regulation."
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-police-order-well-being-officers-for-women-cops/articleshow/136197056.cms",
+      "published": "2026-11-26T15:39:31Z",
+      "description": "Odisha Police orders women well-being officers for women cops, citing denial of menstrual leave, strenuous duties, poor facilities, and need for grievance support."
     },
     {
-      "title": "Wedding season: 3-day traffic diversions on Ballari Road in Bengaluru",
+      "title": "3 arrested for chasing elephant with tractor in CG forest; expert warns of deadly consequences",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/wedding-season-3-day-traffic-diversions-on-ballari-road-in-bengaluru/articleshow/136166985.cms",
-      "published": "2026-11-25T15:52:14Z",
-      "description": "Bengaluru traffic advisory: 3-day diversions on Ballari Road near Palace Grounds on Nov 26, 27 & 29 for weddings; alternate routes to KIA; parking, heavy vehicle curbs."
+      "url": "https://timesofindia.indiatimes.com/city/raipur/3-arrested-for-chasing-elephant-with-tractor-in-cg-forest-expert-warns-of-deadly-consequences/articleshow/136197008.cms",
+      "published": "2026-11-26T15:36:11Z",
+      "description": "Three men arrested in Chhattisgarh’s Korba for chasing an 11-elephant herd with a tractor; vehicle seized as expert warns of dangerous, inhumane acts."
     },
     {
-      "title": "Onshoring India’s international commodity trading business",
+      "title": "Gold, silver and copper slide: Is a recovery in sight? | Trending Commodity Podcast | EP 16",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/onshoring-indias-international-commodity-trading-business/article71742411.ece",
-      "published": "2026-11-25T15:20:33Z",
-      "description": "GIFT City must strengthen the five links — warehouse, laboratory, receipt, bank and hedge — into a single chain to earn the trust of global traders"
+      "url": "https://www.thehindubusinessline.com/multimedia/audio/gold-silver-and-copper-slide-is-a-recovery-in-sight-trending-commodity-podcast-ep-16/article71746311.ece",
+      "published": "2026-11-26T11:40:28Z",
+      "description": "As precious and base metals come under sharp selling pressure, in this episode of BusinessLine’s Agrispective podcast, host Subramani Ra Mancombu speaks with N.S. Ramaswamy, Head of Commodity and CRM "
     }
   ],
   "tweets": []
