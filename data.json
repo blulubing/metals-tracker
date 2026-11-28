@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-11-27 15:55:38 UTC",
+  "updated_at": "2026-11-28 14:51:51 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3618.26,
+      "price_usd": 3654.26,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 43.29,
+      "price_usd": 43.75,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1316.9,
+      "price_usd": 1331.19,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 891.2,
+      "price_usd": 893.77,
       "unit": "USD/盎司 oz"
     },
     {
@@ -70,80 +70,80 @@
     {
       "code": "lme_copper",
       "name": "LME铜 Copper 3M",
-      "price_usd": 0.37,
+      "price_usd": 0.38,
       "unit": "USD/吨 mt"
     }
   ],
   "news": [
     {
-      "title": "Two poachers held in Debrigarh amid intensified vigil after tiger sighting",
+      "title": "25-year-old filming land dispute shot dead by landowner in Karnataka; 2 injured in firing over access road",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/two-poachers-held-in-debrigarh-amid-intensified-vigil-after-tiger-sighting/articleshow/136197413.cms",
-      "published": "2026-11-26T15:54:57Z",
-      "description": "Two suspected poachers arrested near Debrigarh Wildlife Sanctuary; 20 kg sambar meat and electric trapping gear seized amid heightened patrols after tiger sighting."
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/25-year-old-filming-land-dispute-shot-dead-by-landowner-in-karnataka-2-injured-in-firing-over-access-road/articleshow/136226011.cms",
+      "published": "2026-11-27T14:47:45Z",
+      "description": "A 25-year-old man was shot and killed during a land dispute in Solur, Hoskote. The shooter, Ramesh Muniyappa, opened fire with his licensed gun after becoming angry at villagers clearing his land. The"
     },
     {
-      "title": "Babun lodges police complaint against Abhishek’s comments",
+      "title": "Telangana govt to issue waterproof pattadar passbooks with QR codes after land resurvey, says minister Ponguleti",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/babun-lodges-police-complaint-against-abhisheks-comments/articleshow/136197411.cms",
-      "published": "2026-11-26T15:54:51Z",
-      "description": "Babun Banerjee files police complaint against TMC MP Abhishek Banerjee over remarks on judiciary and Election Commission, seeking an FIR."
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-govt-to-issue-waterproof-pattadar-passbooks-with-qr-codes-after-land-resurvey-says-minister-ponguleti/articleshow/136226025.cms",
+      "published": "2026-11-27T14:45:28Z",
+      "description": "Telangana to issue free waterproof pattadar passbooks with QR codes after 18-month land resurvey, aiming to resolve disputes and provide maps and land details."
     },
     {
-      "title": "FDA suspends Ghatkopar juice centre licence over use of industrial-grade essences, colours",
+      "title": "Golap Chandra Dash chosen Kansa for Bargarh Dhanu Yatra",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/fda-suspends-ghatkopar-juice-centre-licence-over-use-of-industrial-grade-essences-colours/articleshow/136197395.cms",
-      "published": "2026-11-26T15:53:51Z",
-      "description": "FDA Mumbai suspends Ghatkopar juice centre licence for using industrial-grade essences and colours; nine more food outlets shut for hygiene violations."
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/golap-chandra-dash-chosen-kansa-for-bargarh-dhanu-yatra/articleshow/136225995.cms",
+      "published": "2026-11-27T14:40:47Z",
+      "description": "Golap Chandra Dash selected as Kansa for Bargarh Dhanu Yatra 2026; 79th edition of the world’s largest open-air theatre runs Jan 12–22."
     },
     {
-      "title": "As India gear up for Asian hockey SF, a clash of coaches brews",
+      "title": "Govt ITI placement rate dips from 51% to 31% in 2 yrs",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhopal/as-india-gear-up-for-asian-hockey-sf-a-clash-of-coaches-brews/articleshow/136197342.cms",
-      "published": "2026-11-26T15:51:58Z",
-      "description": "India face Malaysia in Women’s Asian Champions Trophy semifinal as coach Sjoerd Marijne meets ex-India coach CR Kumar in tactical showdown."
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/govt-iti-placement-rate-dips-from-51-to-31-in-2-yrs/articleshow/136225788.cms",
+      "published": "2026-11-27T14:31:17Z",
+      "description": "Odisha govt ITI placement rate fell from 51% in 2023-24 to 31% in 2025-26; govt seats near full while private ITIs saw 28% vacancies, minister said."
     },
     {
-      "title": "Bihar’s first skin bank to come up at AIIMS Patna, govt sanctions Rs 3cr",
+      "title": "HC closes 6-yr PIL over Navy radar project, orders wider afforestation",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/bihars-first-skin-bank-to-come-up-at-aiims-patna-govt-sanctions-rs-3cr/articleshow/136197316.cms",
-      "published": "2026-11-26T15:50:16Z",
-      "description": "Bihar’s first skin bank to be set up at AIIMS Patna Burns Centre with Rs 3.07 crore govt funding, enabling skin donation, processing and storage for burn care."
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/hc-closes-6-yr-pil-over-navy-radar-project-orders-wider-afforestation/articleshow/136225684.cms",
+      "published": "2026-11-27T14:25:55Z",
+      "description": "Telangana HC closes 6-year PIL on Navy ELF radar project in Damagundam, notes compliance, and orders wider afforestation and regeneration across the state."
     },
     {
-      "title": "CM sets target of 1cr litres of daily milk production in state by 2030",
+      "title": "HC clears hurdle for auction of Moosapet truck yard land",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/cm-sets-target-of-1cr-litres-of-daily-milk-production-in-state-by-2030/articleshow/136197306.cms",
-      "published": "2026-11-26T15:49:50Z",
-      "description": "Bihar CM Samrat Choudhary targets 1 crore litres daily milk output by 2030; loan aid for cattle, goat milk push, and new Sudha processing units."
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/hc-clears-hurdle-for-auction-of-moosapet-truck-yard-land/articleshow/136225671.cms",
+      "published": "2026-11-27T14:24:54Z",
+      "description": "Telangana High Court dismissed two PILs, clearing the way for auction of 3.15 acres of Moosapet Kukatpally truck yard land; separate writ pending."
     },
     {
-      "title": "Activist seeks inquiry into elephant handling, horse racing at wedding of Anant’s daughter",
+      "title": "Fire destroys records at GHMC zonal office in Khairatabad",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/activist-seeks-inquiry-into-elephant-handling-horse-racing-at-wedding-of-anants-daughter/articleshow/136197072.cms",
-      "published": "2026-11-26T15:40:32Z",
-      "description": "Alleged animal cruelty at Anant Singh’s daughter’s wedding in Patna sparks calls for probes into elephant handling and 50+ horse race; AWBI orders checks."
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/fire-destroys-records-at-ghmc-zonal-office-in-khairatabad/articleshow/136225603.cms",
+      "published": "2026-11-27T14:22:54Z",
+      "description": "Fire at GHMC Khairatabad zonal office records room destroyed files and cheques; no injuries reported. Preliminary cause suspected electrical short circuit."
     },
     {
-      "title": "Odisha police order ‘well-being officers’ for women cops",
+      "title": "Delhi road rage horror: 27-year-old stabbed in neck over rash driving, dies; accused flee",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-police-order-well-being-officers-for-women-cops/articleshow/136197056.cms",
-      "published": "2026-11-26T15:39:31Z",
-      "description": "Odisha Police orders women well-being officers for women cops, citing denial of menstrual leave, strenuous duties, poor facilities, and need for grievance support."
+      "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-road-rage-horror-27-year-old-stabbed-in-neck-over-rash-driving-dies-accused-flee/articleshow/136225152.cms",
+      "published": "2026-11-27T14:20:38Z",
+      "description": "A 27-year-old man named Yogesh was stabbed in Shakurpur after an argument regarding rash driving. The incident occurred when he and his friends confronted the car occupants about speeding. Following a"
     },
     {
-      "title": "3 arrested for chasing elephant with tractor in CG forest; expert warns of deadly consequences",
+      "title": "Archaeologist’s contribution to Indian civilisation highlighted",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/raipur/3-arrested-for-chasing-elephant-with-tractor-in-cg-forest-expert-warns-of-deadly-consequences/articleshow/136197008.cms",
-      "published": "2026-11-26T15:36:11Z",
-      "description": "Three men arrested in Chhattisgarh’s Korba for chasing an 11-elephant herd with a tractor; vehicle seized as expert warns of dangerous, inhumane acts."
+      "url": "https://timesofindia.indiatimes.com/city/patna/archaeologists-contribution-to-indian-civilisation-highlighted/articleshow/136222908.cms",
+      "published": "2026-11-27T12:42:36Z",
+      "description": "International seminar at LNMU highlighted archaeologist Rakhal Das Banerjee’s Mohenjo-daro discovery and wider contributions to Indus Valley archaeology."
     },
     {
-      "title": "Gold, silver and copper slide: Is a recovery in sight? | Trending Commodity Podcast | EP 16",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/multimedia/audio/gold-silver-and-copper-slide-is-a-recovery-in-sight-trending-commodity-podcast-ep-16/article71746311.ece",
-      "published": "2026-11-26T11:40:28Z",
-      "description": "As precious and base metals come under sharp selling pressure, in this episode of BusinessLine’s Agrispective podcast, host Subramani Ra Mancombu speaks with N.S. Ramaswamy, Head of Commodity and CRM "
+      "title": "Gold prices: Is the correction over? HSBC warns bullion could test $3,400 as global equity markets remain under pressure",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-is-the-correction-over-hsbc-warns-bullion-could-test-3-400-as-global-equity-markets-remain-under-pressure-11795779330096.html",
+      "published": "2026-11-27T11:47:58Z",
+      "description": "HSBC warns that gold prices may fall further, with $3,400 an ounce emerging as a key level to watch. The bank says it is too early to call a bottom as equity market weakness, a stronger US dollar and "
     }
   ],
   "tweets": []
