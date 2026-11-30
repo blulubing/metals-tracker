@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-11-29 14:51:09 UTC",
+  "updated_at": "2026-11-30 17:58:35 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3654.26,
+      "price_usd": 3641.42,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 43.75,
+      "price_usd": 43.28,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1331.19,
+      "price_usd": 1320.5,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 893.77,
+      "price_usd": 892.54,
       "unit": "USD/盎司 oz"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Senior citizen loses ₹4.28 crore after cyber fraudsters lure him with a lucrative investment offer online",
+      "title": "From paperwork to school gates, hurdles shadow RTE journey",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/senior-citizen-loses-4-28-crore-after-cyber-fraudsters-lure-him-with-a-lucrative-investment-offer-online/articleshow/136249802.cms",
-      "published": "2026-11-28T14:49:58Z",
-      "description": "Hyderabad: 65-year-old loses ₹4.28 crore in online investment scam after being added to unsolicited group; TGCSB files case against four unidentified fraudsters."
+      "url": "https://timesofindia.indiatimes.com/city/delhi/from-paperwork-to-school-gates-hurdles-shadow-rte-journey/articleshow/136273510.cms",
+      "published": "2026-11-29T17:58:08Z",
+      "description": "Delhi DCPCR data shows over half of complaints relate to RTE/EWS admissions, with families facing paperwork, denial of seats, distance and missing free supplies."
     },
     {
-      "title": "Olympic medallists, sporting icons and global leaders to converge in Jaipur for Game Changers Vision 2026; Rajyavardhan Singh Rathore to grace national sports conclave as chief guest",
+      "title": "Shillong hosts 2-day AI workshop for local enterprises",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/jaipur/olympic-medallists-sporting-icons-and-global-leaders-to-converge-in-jaipur-for-game-changers-vision-2026-rajyavardhan-singh-rathore-to-grace-national-sports-conclave-as-chief-guest/articleshow/136249763.cms",
-      "published": "2026-11-28T14:48:01Z",
-      "description": "Olympic medallists, sporting icons and global leaders to converge in Jaipur for Game Changers Vision 2026; Rajyavardhan Singh Rathore to grace national sports conclave as chief guest"
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/shillong-hosts-2-day-ai-workshop-for-local-enterprises/articleshow/136273467.cms",
+      "published": "2026-11-29T17:56:48Z",
+      "description": "Shillong hosted a 2-day AI literacy workshop by MIDCE-IICA and ICMAI to help Meghalaya MSMEs and startups adopt AI for innovation, efficiency and growth."
     },
     {
-      "title": "Police seal TMC’s under-construction Topsia HQ, ban political activities",
+      "title": "Nashik civic body seeks Rs 300crore for 25 additional roads ahead of Kumbh",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/police-seal-tmcs-under-construction-topsia-hq-ban-political-activities/articleshow/136249731.cms",
-      "published": "2026-11-28T14:44:56Z",
-      "description": "Kolkata Police sealed Trinamool Congress’s under-construction Topsia HQ and barred political meetings after a KMC safety complaint over no completion certificate."
+      "url": "https://timesofindia.indiatimes.com/city/nashik/nashik-civic-body-seeks-rs-300crore-for-25-additional-roads-ahead-of-kumbh/articleshow/136273461.cms",
+      "published": "2026-11-29T17:56:30Z",
+      "description": "Nashik NMC seeks Rs300 crore from Maharashtra to build 25 additional roads for Simhastha Kumbh Mela, with proposal before ministerial committee next week."
     },
     {
-      "title": "Buxa tigress enters Bhutan, ‘returns to Bengal’",
+      "title": "MNC employee, brother among three arrested in Shillong-Hyderabad ganja trade; cops seize 9kg of contraband",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/buxa-tigress-enters-bhutan-returns-to-bengal/articleshow/136249630.cms",
-      "published": "2026-11-28T14:42:59Z",
-      "description": "Buxa tigress briefly entered Bhutan’s Khurul forest, the first officially documented tiger movement between India and Bhutan, before returning near Kumargram, Bengal."
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/mnc-employee-brother-among-three-arrested-in-shillong-hyderabad-ganja-trade-cops-seize-9kg-of-contraband/articleshow/136273459.cms",
+      "published": "2026-11-29T17:56:20Z",
+      "description": "Shillong-Hyderabad ganja racket: EAGLE police arrest 3, including an MNC employee and his brother; 9kg seized, 1 suspect absconding."
     },
     {
-      "title": "Groww steps up AI push with its in-house assistants, GR-1 and MF Prime",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/groww-steps-up-ai-push-with-its-in-house-assistants-gr-1-and-mf-prime/article71755027.ece",
-      "published": "2026-11-28T14:37:51Z",
-      "description": "The company also showcases MF Prime, an AI-powered mutual fund guidance product that combines automated recommendations with inputs from its in-house research team"
-    },
-    {
-      "title": "Maharashtra governor Jishnu Dev Varma to inaugurate TOI’s two-day ‘Vantage 2026 Operations Summit’ in Mumbai on Monday",
+      "title": "2911 Rail disruption continues in hill section",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/maharashtra-governor-jishnu-dev-varma-to-inaugurate-tois-two-day-vantage-2026-operations-summit-in-mumbai-on-monday/articleshow/136249625.cms",
-      "published": "2026-11-28T14:37:41Z",
-      "description": "Maharashtra Governor Jishnu Dev Varma to inaugurate TOI-ZEISS Vantage 2026 Operations Summit in Mumbai on Nov 30-Dec 1, focusing on AI, sourcing, resilience."
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/2911-rail-disruption-continues-in-hill-section/articleshow/136273454.cms",
+      "published": "2026-11-29T17:55:32Z",
+      "description": "Lumding-Badarpur hill section rail link disrupted for 3rd day after goods wagon derailment in Tunnel 20; 650 workers restoring tracks; trains cancelled/shortened."
     },
     {
-      "title": "Bolt from vada: Passenger gets a snack shocker aboard Bengaluru-Belagavi Vande Bharat train",
+      "title": "Goa’s oldest private engg college gets humanoid robotics lab",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bolt-from-vada-passenger-gets-a-snack-shocker-aboard-bengaluru-belagavi-vande-bharat-train/articleshow/136249473.cms",
-      "published": "2026-11-28T14:28:29Z",
-      "description": "Passenger on Bengaluru–Belagavi Vande Bharat finds metal bolt in vada served with coffee; IRCTC orders inspection and punitive action against caterer."
+      "url": "https://timesofindia.indiatimes.com/city/goa/goas-oldest-private-engg-college-gets-humanoid-robotics-lab/articleshow/136273377.cms",
+      "published": "2026-11-29T17:52:56Z",
+      "description": "Goa’s first physical AI, robotics and humanoid centre opens at PCCE Verna in partnership with Sirena Technologies, offering hands-on learning and research."
     },
     {
-      "title": "NCST summons top officials over alleged harass of tribal protesters in Sijimali mining row",
+      "title": "Pilot study to assess electric cooking in solar-equipped homes",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/ncst-summons-top-officials-over-alleged-harass-of-tribal-protesters-in-sijimali-mining-row/articleshow/136249462.cms",
-      "published": "2026-11-28T14:28:15Z",
-      "description": "NCST summons Odisha chief secretary, DGP and other officials for Dec 2 hearing over alleged harassment and rights violations against tribal anti-mining protesters in Sijimali."
+      "url": "https://timesofindia.indiatimes.com/city/goa/pilot-study-to-assess-electric-cooking-in-solar-equipped-homes/articleshow/136273367.cms",
+      "published": "2026-11-29T17:52:29Z",
+      "description": "Goa to pilot electric cooking in 60 rooftop-solar homes, tracking induction use, energy demand, net metering and grid impact to guide statewide rollout."
     },
     {
-      "title": "Kolkata’s data centre pipeline grows 50%, fastest among seven cities",
+      "title": "Man accuses son’s girlfriend, family of murder; cites deleted chats",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/kolkatas-data-centre-pipeline-grows-50-fastest-among-seven-cities/articleshow/136249437.cms",
-      "published": "2026-11-28T14:26:46Z",
-      "description": "Kolkata’s data centre pipeline grew 50% in 9M 2026, highest among key markets, Knight Frank says; national pipeline up 14.3% to 80 facilities."
+      "url": "https://timesofindia.indiatimes.com/city/kanpur/man-accuses-sons-girlfriend-family-of-murder-cites-deleted-chats/articleshow/136273341.cms",
+      "published": "2026-11-29T17:51:15Z",
+      "description": "Kanpur: Police probe 22-year-old Sambhav Khandelwal’s 6th-floor fall in Bithoor; father alleges murder, citing deleted chats, CCTV off, and threats."
     },
     {
-      "title": "Gold price forecast: Analyst spots a major bottom after 104-day cycle, sees prices hitting $10,000 by 2030",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-analyst-spots-a-major-bottom-after-104-day-cycle-sees-prices-hitting-10-000-by-2030-11795873403964.html",
-      "published": "2026-11-28T13:50:13Z",
-      "description": "Gold may have reached a major bottom on November 25, according to FXEmpire analyst AG Thorson. He sees a fresh bull run taking prices to $10,000 an ounce by 2030, based on a 104-day cycle pattern, but"
+      "title": "Permafrost, glacier threats pose challenges to Bilaspur-Leh railway",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/permafrost-glacier-threats-pose-challenges-to-bilaspur-leh-railway/articleshow/136273330.cms",
+      "published": "2026-11-29T17:51:08Z",
+      "description": "IIT Mandi study warns permafrost, glaciers and landslides threaten parts of the Bilaspur–Leh railway, with ~38 km of tunnels in high/very high hazard zones."
+    },
+    {
+      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-outlook-what-us-jobs-data-fed-signals-mean-for-bullion-prices-this-week/articleshow/136272544.cms",
+      "published": "2026-11-29T17:35:52Z",
+      "description": "Gold and silver markets are anticipated to remain volatile amid key US economic data releases and Fed signals. Recent gains in gold and silver were driven by short covering and increased commodity pri"
     }
   ],
   "tweets": []
