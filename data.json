@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-11-30 17:58:35 UTC",
+  "updated_at": "2026-12-02 00:50:43 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3641.42,
+      "price_usd": 3585.29,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 43.28,
+      "price_usd": 42.85,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1320.5,
+      "price_usd": 1299.4,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 892.54,
+      "price_usd": 895.61,
       "unit": "USD/盎司 oz"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.49,
+      "price_usd": 0.5,
       "unit": "USD/吨 mt"
     },
     {
@@ -64,7 +64,7 @@
     {
       "code": "lme_nickel",
       "name": "LME镍 Nickel 3M",
-      "price_usd": 0.49,
+      "price_usd": 0.5,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "From paperwork to school gates, hurdles shadow RTE journey",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/delhi/from-paperwork-to-school-gates-hurdles-shadow-rte-journey/articleshow/136273510.cms",
-      "published": "2026-11-29T17:58:08Z",
-      "description": "Delhi DCPCR data shows over half of complaints relate to RTE/EWS admissions, with families facing paperwork, denial of seats, distance and missing free supplies."
+      "title": "BAT exits ITC Hotels with Rs 2,367 crore stake sale",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/bat-exits-itc-hotels-with-rs-2367-crore-stake-sale/articleshow/136310583.cms",
+      "published": "2026-12-01T00:44:14Z",
+      "description": "In a major financial move, British American Tobacco has completely exited ITC Hotels, finalizing a block deal worth ₹2,367 crore. The transaction included around 131 million shares, with Franklin Temp"
     },
     {
-      "title": "Shillong hosts 2-day AI workshop for local enterprises",
+      "title": "Amit Shah, Mohan Bhagwat to attend World Hindu Congress in Mumbai",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/guwahati/shillong-hosts-2-day-ai-workshop-for-local-enterprises/articleshow/136273467.cms",
-      "published": "2026-11-29T17:56:48Z",
-      "description": "Shillong hosted a 2-day AI literacy workshop by MIDCE-IICA and ICMAI to help Meghalaya MSMEs and startups adopt AI for innovation, efficiency and growth."
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/amit-shah-mohan-bhagwat-to-attend-world-hindu-congress-in-mumbai/articleshow/136306173.cms",
+      "published": "2026-12-01T00:06:00Z",
+      "description": "MUMBAI: Union home minister Amit Shah, RSS chief Mohan Bhagwat and four chief ministers will attend the three-day World Hindu Congress (WHC) 2026 in"
     },
     {
-      "title": "Nashik civic body seeks Rs 300crore for 25 additional roads ahead of Kumbh",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nashik/nashik-civic-body-seeks-rs-300crore-for-25-additional-roads-ahead-of-kumbh/articleshow/136273461.cms",
-      "published": "2026-11-29T17:56:30Z",
-      "description": "Nashik NMC seeks Rs300 crore from Maharashtra to build 25 additional roads for Simhastha Kumbh Mela, with proposal before ministerial committee next week."
+      "title": "Gold vs silver: Which precious metal is a better investment amid market volatility?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-vs-silver-which-precious-metal-is-a-better-investment-amid-market-volatility-11796056867063.html",
+      "published": "2026-11-30T16:51:07Z",
+      "description": "While analysts remain positive on gold over the long term, they consider silver a relatively riskier investment because of its higher price volatility and exposure to industrial demand"
     },
     {
-      "title": "MNC employee, brother among three arrested in Shillong-Hyderabad ganja trade; cops seize 9kg of contraband",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/mnc-employee-brother-among-three-arrested-in-shillong-hyderabad-ganja-trade-cops-seize-9kg-of-contraband/articleshow/136273459.cms",
-      "published": "2026-11-29T17:56:20Z",
-      "description": "Shillong-Hyderabad ganja racket: EAGLE police arrest 3, including an MNC employee and his brother; 9kg seized, 1 suspect absconding."
+      "title": "Gold poised for third monthly decline; US jobs data in focus",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-poised-for-third-monthly-decline-us-jobs-data-in-focus/article71760203.ece",
+      "published": "2026-11-30T07:59:38Z",
+      "description": "Spot gold rose 0.3% to $3,661.37 ‌per ounce, while US gold futures for December delivery gained 0.2% to $3,660.10."
     },
     {
-      "title": "2911 Rail disruption continues in hill section",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/guwahati/2911-rail-disruption-continues-in-hill-section/articleshow/136273454.cms",
-      "published": "2026-11-29T17:55:32Z",
-      "description": "Lumding-Badarpur hill section rail link disrupted for 3rd day after goods wagon derailment in Tunnel 20; 650 workers restoring tracks; trains cancelled/shortened."
+      "title": "MCX shares jump 3% to 52-week high, market cap tops Rs 1 lakh crore",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/mcx-shares-jump-3-to-52-week-high-market-cap-tops-rs-1-lakh-crore/articleshow/136285845.cms",
+      "published": "2026-11-30T07:13:40Z",
+      "description": "MCX shares rallied 15% in five sessions to hit a fresh 52-week high, taking its market capitalisation past Rs 1 lakh crore. Strong bullion prices, robust Q2 earnings and bullish technical indicators s"
     },
     {
-      "title": "Goa’s oldest private engg college gets humanoid robotics lab",
+      "title": "What's the gold and silver price outlook for November 30, 2026 week?",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/goa/goas-oldest-private-engg-college-gets-humanoid-robotics-lab/articleshow/136273377.cms",
-      "published": "2026-11-29T17:52:56Z",
-      "description": "Goa’s first physical AI, robotics and humanoid centre opens at PCCE Verna in partnership with Sirena Technologies, offering hands-on learning and research."
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-november-30-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/136282931.cms",
+      "published": "2026-11-30T05:46:13Z",
+      "description": "Gold price prediction today: The recent sharp sell-off pushed prices close to the lower Bollinger Band near Rs 1,16,598, highlighting the extent of the correction. Immediate support is placed around R"
     },
     {
-      "title": "Pilot study to assess electric cooking in solar-equipped homes",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/goa/pilot-study-to-assess-electric-cooking-in-solar-equipped-homes/articleshow/136273367.cms",
-      "published": "2026-11-29T17:52:29Z",
-      "description": "Goa to pilot electric cooking in 60 rooftop-solar homes, tracking induction use, energy demand, net metering and grid impact to guide statewide rollout."
+      "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
+      "published": "2026-11-28T08:24:46Z",
+      "description": "Gold and silver prices have rebounded after a sharp correction, but expectations of further US Federal Reserve rate hikes could limit their recovery. Expert shares the outlook for both precious metals"
     },
     {
-      "title": "Man accuses son’s girlfriend, family of murder; cites deleted chats",
+      "title": "Archaeologist’s contribution to Indian civilisation highlighted",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kanpur/man-accuses-sons-girlfriend-family-of-murder-cites-deleted-chats/articleshow/136273341.cms",
-      "published": "2026-11-29T17:51:15Z",
-      "description": "Kanpur: Police probe 22-year-old Sambhav Khandelwal’s 6th-floor fall in Bithoor; father alleges murder, citing deleted chats, CCTV off, and threats."
+      "url": "https://timesofindia.indiatimes.com/city/patna/archaeologists-contribution-to-indian-civilisation-highlighted/articleshow/136222908.cms",
+      "published": "2026-11-27T12:42:36Z",
+      "description": "International seminar at LNMU highlighted archaeologist Rakhal Das Banerjee’s Mohenjo-daro discovery and wider contributions to Indus Valley archaeology."
     },
     {
-      "title": "Permafrost, glacier threats pose challenges to Bilaspur-Leh railway",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/chandigarh/permafrost-glacier-threats-pose-challenges-to-bilaspur-leh-railway/articleshow/136273330.cms",
-      "published": "2026-11-29T17:51:08Z",
-      "description": "IIT Mandi study warns permafrost, glaciers and landslides threaten parts of the Bilaspur–Leh railway, with ~38 km of tunnels in high/very high hazard zones."
+      "title": "Gold, silver and copper slide: Is a recovery in sight? | Trending Commodity Podcast | EP 16",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/multimedia/audio/gold-silver-and-copper-slide-is-a-recovery-in-sight-trending-commodity-podcast-ep-16/article71746311.ece",
+      "published": "2026-11-26T11:40:28Z",
+      "description": "As precious and base metals come under sharp selling pressure, in this episode of BusinessLine’s Agrispective podcast, host Subramani Ra Mancombu speaks with N.S. Ramaswamy, Head of Commodity and CRM "
     },
     {
-      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-outlook-what-us-jobs-data-fed-signals-mean-for-bullion-prices-this-week/articleshow/136272544.cms",
-      "published": "2026-11-29T17:35:52Z",
-      "description": "Gold and silver markets are anticipated to remain volatile amid key US economic data releases and Fed signals. Recent gains in gold and silver were driven by short covering and increased commodity pri"
+      "title": "India Inc revenue growth seen at 18-20% in Q3, margins to shrink: ICRA",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/india-inc-revenue-growth-seen-at-18-20-in-q3-margins-to-shrink-icra/article71745897.ece",
+      "published": "2026-11-26T09:54:51Z",
+      "description": "ICRA forecasts India Inc’s Q3 revenue growth at 18-20% with margins easing 50-75 bps amid inflation and cost pressures."
     }
   ],
   "tweets": []
