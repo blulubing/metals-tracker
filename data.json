@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-02 00:50:43 UTC",
+  "updated_at": "2026-12-03 05:59:34 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3585.29,
+      "price_usd": 3651.95,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 42.85,
+      "price_usd": 45.35,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1299.4,
+      "price_usd": 1356.16,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 895.61,
+      "price_usd": 967.08,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.38,
+      "price_usd": 0.39,
       "unit": "USD/吨 mt"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.5,
+      "price_usd": 0.49,
       "unit": "USD/吨 mt"
     },
     {
@@ -64,7 +64,7 @@
     {
       "code": "lme_nickel",
       "name": "LME镍 Nickel 3M",
-      "price_usd": 0.5,
+      "price_usd": 0.49,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "BAT exits ITC Hotels with Rs 2,367 crore stake sale",
+      "title": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/bat-exits-itc-hotels-with-rs-2367-crore-stake-sale/articleshow/136310583.cms",
-      "published": "2026-12-01T00:44:14Z",
-      "description": "In a major financial move, British American Tobacco has completely exited ITC Hotels, finalizing a block deal worth ₹2,367 crore. The transaction included around 131 million shares, with Franklin Temp"
+      "url": "https://m.economictimes.com/markets/us-stocks/news/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/articleshow/136359698.cms",
+      "published": "2026-12-02T05:08:35Z",
+      "description": "Warren Buffett, the chairman and CEO of Berkshire Hathaway, died at the age of 96. His approach to investing emphasized buying good companies at low prices and holding them. Buffett’s annual sharehold"
     },
     {
-      "title": "Amit Shah, Mohan Bhagwat to attend World Hindu Congress in Mumbai",
+      "title": "Bengaluru man pays Design Cafe Rs 3.96 lakh for home interiors, cancels project over incomplete and defective work; company denies refund citing ‘non-refundable’ clause, consumer panel orders full refund with 6% interest and Rs 20,000 compensation",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/amit-shah-mohan-bhagwat-to-attend-world-hindu-congress-in-mumbai/articleshow/136306173.cms",
-      "published": "2026-12-01T00:06:00Z",
-      "description": "MUMBAI: Union home minister Amit Shah, RSS chief Mohan Bhagwat and four chief ministers will attend the three-day World Hindu Congress (WHC) 2026 in"
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-man-pays-design-cafe-rs-3-96-lakh-for-home-interiors-cancels-project-over-incomplete-and-defective-work-company-denies-refund-citing-non-refundable-clause-consumer-panel-orders-full-refund-with-6-interest-and-rs-20000-compensation/articleshow/136359230.cms",
+      "published": "2026-12-02T04:55:25Z",
+      "description": "Bengaluru Urban District Consumer Disputes Redressal Commission ordered Design Cafe to refund a customer Rs 3.96 lakh. The customer claimed the interior design work was incomplete and defective after "
     },
     {
-      "title": "Gold vs silver: Which precious metal is a better investment amid market volatility?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-vs-silver-which-precious-metal-is-a-better-investment-amid-market-volatility-11796056867063.html",
-      "published": "2026-11-30T16:51:07Z",
-      "description": "While analysts remain positive on gold over the long term, they consider silver a relatively riskier investment because of its higher price volatility and exposure to industrial demand"
+      "title": "Haryana Congress leader shot dead at tea stall near Jhajjar; attacker returns to fire two more rounds",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/gurgaon/haryana-congress-leader-dead-at-tea-stall-near-jhajjar-attacker-returns-to-fire-two-more-rounds/articleshow/136358272.cms",
+      "published": "2026-12-02T04:31:25Z",
+      "description": "Bijender Majra, a 52-year-old Congress leader, was shot dead at a tea stall during his morning routine. The assailant fired three shots, retreated briefly, and returned to shoot him two more times. Ey"
     },
     {
-      "title": "Gold poised for third monthly decline; US jobs data in focus",
+      "title": "Sensex sinks 1,000 points as crude, US yields rise; Warren Buffett’s legacy in focus",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-poised-for-third-monthly-decline-us-jobs-data-in-focus/article71760203.ece",
-      "published": "2026-11-30T07:59:38Z",
-      "description": "Spot gold rose 0.3% to $3,661.37 ‌per ounce, while US gold futures for December delivery gained 0.2% to $3,660.10."
+      "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-1000-points-as-crude-us-yields-rise-warren-buffetts-legacy-in-focus/article71767818.ece",
+      "published": "2026-12-02T04:31:19Z",
+      "description": "Rising crude oil prices and US Treasury yields trigger profit-taking; rupee weakens amid rate hike concerns"
     },
     {
-      "title": "MCX shares jump 3% to 52-week high, market cap tops Rs 1 lakh crore",
+      "title": "Off the Margazhi circuit, onto new stages",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/off-the-margazhi-circuit-onto-new-stages/articleshow/136358342.cms",
+      "published": "2026-12-02T04:22:25Z",
+      "description": "She sang for Prime minister Jawaharlal Nehru at the age of 10, then sang on the sabha stage for about 50 Decembers. In 2021, Aruna Sairam decided to walk away from the Margazhi season. But that hasn’t"
+    },
+    {
+      "title": "Gold drops as dollar firms; US jobs data in focus",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-drops-as-dollar-firms-us-jobs-data-in-focus/article71767761.ece",
+      "published": "2026-12-02T04:21:51Z",
+      "description": "Spot gold fell 0.5% to $3,586.70 per ounce by 0249 GMT"
+    },
+    {
+      "title": "Medicines bought at Rs 24 sold for Rs 810; Maha FDA seeks strict control",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/medicines-bought-at-rs-24-sold-for-rs-810-maha-fda-seeks-strict-control/articleshow/136353867.cms",
+      "published": "2026-12-02T04:17:00Z",
+      "description": "Maharashtra FDA flags 1,000%+ drug markups, seeks trade-margin caps, revised ceiling-price formula and recovery powers to curb overpricing of lifesaving meds."
+    },
+    {
+      "title": "Gold, silver prices today, 2 December Wed: Check 24K, 22K gold, 999 silver rates in Delhi, Kolkata, Mumbai and others",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-2-december-wed-check-24k-22k-gold-999-silver-rates-in-delhi-kolkata-mumbai-and-others-11796181496367.html",
+      "published": "2026-12-02T03:52:47Z",
+      "description": "Gold and silver prices fell on 2 December amid expectations of a US Fed rate hike. Check the latest 24K, 22K gold and 999 silver rates across major Indian cities, domestic futures prices and expert vi"
+    },
+    {
+      "title": "ETMarkets Smart Talk | Financials first, capex next, consumption last: Dheeraj Gaur on India's next market leaders",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/mcx-shares-jump-3-to-52-week-high-market-cap-tops-rs-1-lakh-crore/articleshow/136285845.cms",
-      "published": "2026-11-30T07:13:40Z",
-      "description": "MCX shares rallied 15% in five sessions to hit a fresh 52-week high, taking its market capitalisation past Rs 1 lakh crore. Strong bullion prices, robust Q2 earnings and bullish technical indicators s"
+      "url": "https://m.economictimes.com/markets/expert-view/etmarkets-smart-talk-financials-first-capex-next-consumption-last-dheeraj-gaur-on-indias-next-market-leaders/articleshow/136356008.cms",
+      "published": "2026-12-02T02:59:07Z",
+      "description": "With markets having rallied sharply, Gaur shares his portfolio strategy for the year-end, advising investors to rebalance rather than reinvent their portfolios."
     },
     {
-      "title": "What's the gold and silver price outlook for November 30, 2026 week?",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-november-30-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/136282931.cms",
-      "published": "2026-11-30T05:46:13Z",
-      "description": "Gold price prediction today: The recent sharp sell-off pushed prices close to the lower Bollinger Band near Rs 1,16,598, highlighting the extent of the correction. Immediate support is placed around R"
-    },
-    {
-      "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
-      "published": "2026-11-28T08:24:46Z",
-      "description": "Gold and silver prices have rebounded after a sharp correction, but expectations of further US Federal Reserve rate hikes could limit their recovery. Expert shares the outlook for both precious metals"
-    },
-    {
-      "title": "Archaeologist’s contribution to Indian civilisation highlighted",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/archaeologists-contribution-to-indian-civilisation-highlighted/articleshow/136222908.cms",
-      "published": "2026-11-27T12:42:36Z",
-      "description": "International seminar at LNMU highlighted archaeologist Rakhal Das Banerjee’s Mohenjo-daro discovery and wider contributions to Indus Valley archaeology."
-    },
-    {
-      "title": "Gold, silver and copper slide: Is a recovery in sight? | Trending Commodity Podcast | EP 16",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/multimedia/audio/gold-silver-and-copper-slide-is-a-recovery-in-sight-trending-commodity-podcast-ep-16/article71746311.ece",
-      "published": "2026-11-26T11:40:28Z",
-      "description": "As precious and base metals come under sharp selling pressure, in this episode of BusinessLine’s Agrispective podcast, host Subramani Ra Mancombu speaks with N.S. Ramaswamy, Head of Commodity and CRM "
-    },
-    {
-      "title": "India Inc revenue growth seen at 18-20% in Q3, margins to shrink: ICRA",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/india-inc-revenue-growth-seen-at-18-20-in-q3-margins-to-shrink-icra/article71745897.ece",
-      "published": "2026-11-26T09:54:51Z",
-      "description": "ICRA forecasts India Inc’s Q3 revenue growth at 18-20% with margins easing 50-75 bps amid inflation and cost pressures."
+      "title": "Dollar rises for fourth day on data, oil prices jump",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-rises-for-fourth-day-on-data-oil-prices-jump/articleshow/136354065.cms",
+      "published": "2026-12-02T01:41:37Z",
+      "description": "The US dollar is climbing thanks to strong economic indicators and an uptick in oil prices. Job openings have surged, indicating robust demand in the labor market, which impacts Federal Reserve strate"
     }
   ],
   "tweets": []
