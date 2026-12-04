@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-03 05:59:34 UTC",
+  "updated_at": "2026-12-04 06:40:13 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3651.95,
+      "price_usd": 3652.72,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 45.35,
+      "price_usd": 43.51,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1356.16,
+      "price_usd": 1315.48,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 967.08,
+      "price_usd": 933.47,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.39,
+      "price_usd": 0.38,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/articleshow/136359698.cms",
-      "published": "2026-12-02T05:08:35Z",
-      "description": "Warren Buffett, the chairman and CEO of Berkshire Hathaway, died at the age of 96. His approach to investing emphasized buying good companies at low prices and holding them. Buffett’s annual sharehold"
-    },
-    {
-      "title": "Bengaluru man pays Design Cafe Rs 3.96 lakh for home interiors, cancels project over incomplete and defective work; company denies refund citing ‘non-refundable’ clause, consumer panel orders full refund with 6% interest and Rs 20,000 compensation",
+      "title": "7 dead after suspected spurious liquor consumption in Odisha",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-man-pays-design-cafe-rs-3-96-lakh-for-home-interiors-cancels-project-over-incomplete-and-defective-work-company-denies-refund-citing-non-refundable-clause-consumer-panel-orders-full-refund-with-6-interest-and-rs-20000-compensation/articleshow/136359230.cms",
-      "published": "2026-12-02T04:55:25Z",
-      "description": "Bengaluru Urban District Consumer Disputes Redressal Commission ordered Design Cafe to refund a customer Rs 3.96 lakh. The customer claimed the interior design work was incomplete and defective after "
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/7-dead-after-suspected-spurious-liquor-consumption-in-odisha/articleshow/136402994.cms",
+      "published": "2026-12-03T06:31:48Z",
+      "description": "In Balasore district, seven individuals allegedly died after consuming spurious liquor, raising concerns in local communities. While police have confirmed only three deaths, investigations are ongoing"
     },
     {
-      "title": "Haryana Congress leader shot dead at tea stall near Jhajjar; attacker returns to fire two more rounds",
+      "title": "Weather tomorrow: IMD forecasts heavy rainfall, thunderstorms and lightning in Kerala and Mahe, while snowfall likely in Darjeeling; fog in Delhi and Rajasthan",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/gurgaon/haryana-congress-leader-dead-at-tea-stall-near-jhajjar-attacker-returns-to-fire-two-more-rounds/articleshow/136358272.cms",
-      "published": "2026-12-02T04:31:25Z",
-      "description": "Bijender Majra, a 52-year-old Congress leader, was shot dead at a tea stall during his morning routine. The assailant fired three shots, retreated briefly, and returned to shoot him two more times. Ey"
+      "url": "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-forecasts-heavy-rainfall-thunderstorms-and-lightning-in-kerala-and-mahe-while-snowfall-likely-in-darjeeling-fog-in-delhi-and-rajasthan/articleshow/136404761.cms",
+      "published": "2026-12-03T06:29:46Z",
+      "description": "India Meteorological Department forecasts thunderstorms, lightning, and rainfall in varied regions over the coming days. Delhi is expected to experience moderate fog, while north Bengal might witness "
     },
     {
-      "title": "Sensex sinks 1,000 points as crude, US yields rise; Warren Buffett’s legacy in focus",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-1000-points-as-crude-us-yields-rise-warren-buffetts-legacy-in-focus/article71767818.ece",
-      "published": "2026-12-02T04:31:19Z",
-      "description": "Rising crude oil prices and US Treasury yields trigger profit-taking; rupee weakens amid rate hike concerns"
+      "title": "The risks of selling your gold in 'Wild West' market",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo",
+      "published": "2026-12-03T06:24:57Z",
+      "description": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds."
     },
     {
-      "title": "Off the Margazhi circuit, onto new stages",
+      "title": "Gold price prediction: Will gold go to Rs 1.33 lakh & silver hit Rs 1.75 lakh?",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/off-the-margazhi-circuit-onto-new-stages/articleshow/136358342.cms",
-      "published": "2026-12-02T04:22:25Z",
-      "description": "She sang for Prime minister Jawaharlal Nehru at the age of 10, then sang on the sabha stage for about 50 Decembers. In 2021, Aruna Sairam decided to walk away from the Margazhi season. But that hasn’t"
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-price-prediction-today-what-is-the-gold-rate-outlook-for-december-03-2026-should-you-buy-or-sell-mcx-gold-mcx-silver/articleshow/136404436.cms",
+      "published": "2026-12-03T06:18:53Z",
+      "description": "Gold and silver price prediction today: Given the bullish intermediate trend, prices are advancing toward the breakdown level at 130,000 and then at the 30-days exponential moving average at 133,000. "
     },
     {
-      "title": "Gold drops as dollar firms; US jobs data in focus",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-drops-as-dollar-firms-us-jobs-data-in-focus/article71767761.ece",
-      "published": "2026-12-02T04:21:51Z",
-      "description": "Spot gold fell 0.5% to $3,586.70 per ounce by 0249 GMT"
-    },
-    {
-      "title": "Medicines bought at Rs 24 sold for Rs 810; Maha FDA seeks strict control",
+      "title": "Janhvi Malik came to Delhi dreaming of becoming an IAS officer, but her father's murder drew her into a 27-year-old blood feud that has claimed 11 lives; she befriended gang target online and shared his whereabouts with rivals before Rohtak shootout",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/medicines-bought-at-rs-24-sold-for-rs-810-maha-fda-seeks-strict-control/articleshow/136353867.cms",
-      "published": "2026-12-02T04:17:00Z",
-      "description": "Maharashtra FDA flags 1,000%+ drug markups, seeks trade-margin caps, revised ceiling-price formula and recovery powers to curb overpricing of lifesaving meds."
+      "url": "https://timesofindia.indiatimes.com/city/meerut/janhvi-malik-came-to-delhi-dreaming-of-becoming-an-ias-officer-but-her-fathers-murder-allegedly-drew-her-into-a-27-year-old-blood-feud-that-has-claimed-11-lives-she-befriended-a-gang-target-online-and-shared-his-whereabouts-with-rivals-before-the-rohtak-shootout/articleshow/136403208.cms",
+      "published": "2026-12-03T06:11:04Z",
+      "description": "A long-standing feud in Bahawadi village has spanned nearly three decades and resulted in around 11 deaths. The rivalry started with a village election for the pradhan's position in 1999, involving tw"
     },
     {
-      "title": "Gold, silver prices today, 2 December Wed: Check 24K, 22K gold, 999 silver rates in Delhi, Kolkata, Mumbai and others",
+      "title": "Gold, silver prices today, 3 December Thursday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai and Kolkata",
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-2-december-wed-check-24k-22k-gold-999-silver-rates-in-delhi-kolkata-mumbai-and-others-11796181496367.html",
-      "published": "2026-12-02T03:52:47Z",
-      "description": "Gold and silver prices fell on 2 December amid expectations of a US Fed rate hike. Check the latest 24K, 22K gold and 999 silver rates across major Indian cities, domestic futures prices and expert vi"
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-3-december-thursday-check-24k-22k-gold-999-silver-rates-in-delhi-mumbai-and-kolkata-11796268272630.html",
+      "published": "2026-12-03T03:57:42Z",
+      "description": "Gold and silver prices rises on Thursday, 3 December, despite concerns over a possible US Fed rate hike. Check the latest 24K gold and silver prices in India, what is driving the gains, and the price "
     },
     {
-      "title": "ETMarkets Smart Talk | Financials first, capex next, consumption last: Dheeraj Gaur on India's next market leaders",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/expert-view/etmarkets-smart-talk-financials-first-capex-next-consumption-last-dheeraj-gaur-on-indias-next-market-leaders/articleshow/136356008.cms",
-      "published": "2026-12-02T02:59:07Z",
-      "description": "With markets having rallied sharply, Gaur shares his portfolio strategy for the year-end, advising investors to rebalance rather than reinvent their portfolios."
+      "title": "Quant Mutual Fund picks silver in November, points to bottoming out of precious metal prices in Q4 2026: Check details",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/quant-mutual-fund-picks-silver-in-november-points-to-bottoming-out-of-precious-metal-prices-in-q4-2026-check-details-11796258814899.html",
+      "published": "2026-12-03T02:05:39Z",
+      "description": "Quant Mutual Fund has shared its latest investment outlook amid global market volatility, highlighting its views on precious metals and emerging opportunities in Indian equities. Here are the key take"
     },
     {
-      "title": "Dollar rises for fourth day on data, oil prices jump",
+      "title": "Gold eases after rally as focus shifts to US payrolls report",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-rises-for-fourth-day-on-data-oil-prices-jump/articleshow/136354065.cms",
-      "published": "2026-12-02T01:41:37Z",
-      "description": "The US dollar is climbing thanks to strong economic indicators and an uptick in oil prices. Job openings have surged, indicating robust demand in the labor market, which impacts Federal Reserve strate"
+      "url": "https://m.economictimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms",
+      "published": "2026-12-03T02:01:00Z",
+      "description": "Gold prices dropped 0.4% while investors are anticipating the upcoming US nonfarm payrolls report. The report is expected to influence the Federal Reserve's interest-rate decisions for the near future"
+    },
+    {
+      "title": "Six duped of ₹1.33cr in investment fraud",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/rajkot/six-duped-of-1-33cr-in-investment-fraud/articleshow/136387765.cms",
+      "published": "2026-12-02T18:22:20Z",
+      "description": "Rajkot DCB/EOW booked Mayank Pokiya for allegedly cheating six investors of ₹1.33 crore with fake agri commodity and copper scrap returns."
+    },
+    {
+      "title": "Bihar invites bids for mineral blocks worth Rs5,054 crore",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/patna/bihar-invites-bids-for-mineral-blocks-worth-rs5054-crore/articleshow/136383539.cms",
+      "published": "2026-12-02T16:21:07Z",
+      "description": "Bihar invites online bids for Jamui magnetite and Banka copper-lead-zinc blocks worth Rs 5,054 crore, aiming to attract industry and jobs."
     }
   ],
   "tweets": []
