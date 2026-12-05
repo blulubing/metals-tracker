@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-04 06:40:13 UTC",
+  "updated_at": "2026-12-05 14:59:16 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3652.72,
+      "price_usd": 3795.53,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 43.51,
+      "price_usd": 46.35,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1315.48,
+      "price_usd": 1373.1,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 933.47,
+      "price_usd": 964.02,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.38,
+      "price_usd": 0.39,
       "unit": "USD/吨 mt"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.49,
+      "price_usd": 0.48,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "7 dead after suspected spurious liquor consumption in Odisha",
+      "title": "150 reels, selfie points and college bands on DU lit fest agenda",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/7-dead-after-suspected-spurious-liquor-consumption-in-odisha/articleshow/136402994.cms",
-      "published": "2026-12-03T06:31:48Z",
-      "description": "In Balasore district, seven individuals allegedly died after consuming spurious liquor, raising concerns in local communities. While police have confirmed only three deaths, investigations are ongoing"
+      "url": "https://timesofindia.indiatimes.com/city/delhi/150-reels-selfie-points-and-college-bands-on-du-lit-fest-agenda/articleshow/136458244.cms",
+      "published": "2026-12-04T14:57:28Z",
+      "description": "Delhi University Literature Festival 2.0 (Feb 12-14) plans 150 promo reels, selfie points, a documentary, and inter-college band and cultural events."
     },
     {
-      "title": "Weather tomorrow: IMD forecasts heavy rainfall, thunderstorms and lightning in Kerala and Mahe, while snowfall likely in Darjeeling; fog in Delhi and Rajasthan",
+      "title": "Kin question hosp care as 13 of 41 hooch patients in SCB die",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-forecasts-heavy-rainfall-thunderstorms-and-lightning-in-kerala-and-mahe-while-snowfall-likely-in-darjeeling-fog-in-delhi-and-rajasthan/articleshow/136404761.cms",
-      "published": "2026-12-03T06:29:46Z",
-      "description": "India Meteorological Department forecasts thunderstorms, lightning, and rainfall in varied regions over the coming days. Delhi is expected to experience moderate fog, while north Bengal might witness "
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/kin-question-hosp-care-as-13-of-41-hooch-patients-in-scb-die/articleshow/136458226.cms",
+      "published": "2026-12-04T14:57:10Z",
+      "description": "Balasore hooch tragedy: 13 of 41 admitted at SCB Medical College, Cuttack, die; 28 critical in ICU as families question treatment and hospital forms team."
     },
     {
-      "title": "The risks of selling your gold in 'Wild West' market",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo",
-      "published": "2026-12-03T06:24:57Z",
-      "description": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds."
-    },
-    {
-      "title": "Gold price prediction: Will gold go to Rs 1.33 lakh & silver hit Rs 1.75 lakh?",
+      "title": "Bolero camper rams bikes, kills security guard; probe on",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-price-prediction-today-what-is-the-gold-rate-outlook-for-december-03-2026-should-you-buy-or-sell-mcx-gold-mcx-silver/articleshow/136404436.cms",
-      "published": "2026-12-03T06:18:53Z",
-      "description": "Gold and silver price prediction today: Given the bullish intermediate trend, prices are advancing toward the breakdown level at 130,000 and then at the 30-days exponential moving average at 133,000. "
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/bolero-camper-rams-bikes-kills-security-guard-probe-on/articleshow/136458092.cms",
+      "published": "2026-12-04T14:49:53Z",
+      "description": "Jaisalmer: Security guard killed, 5 injured as speeding Bolero camper rams bikes; family alleges deliberate attack over rivalry, police probe on, driver absconding."
     },
     {
-      "title": "Janhvi Malik came to Delhi dreaming of becoming an IAS officer, but her father's murder drew her into a 27-year-old blood feud that has claimed 11 lives; she befriended gang target online and shared his whereabouts with rivals before Rohtak shootout",
+      "title": "BMC to step up night patrols against illegal banners, clear footpath encroachments",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/meerut/janhvi-malik-came-to-delhi-dreaming-of-becoming-an-ias-officer-but-her-fathers-murder-allegedly-drew-her-into-a-27-year-old-blood-feud-that-has-claimed-11-lives-she-befriended-a-gang-target-online-and-shared-his-whereabouts-with-rivals-before-the-rohtak-shootout/articleshow/136403208.cms",
-      "published": "2026-12-03T06:11:04Z",
-      "description": "A long-standing feud in Bahawadi village has spanned nearly three decades and resulted in around 11 deaths. The rivalry started with a village election for the pradhan's position in 1999, involving tw"
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/bmc-to-step-up-night-patrols-against-illegal-banners-clear-footpath-encroachments/articleshow/136458031.cms",
+      "published": "2026-12-04T14:47:52Z",
+      "description": "BMC orders Mumbai wards to boost night patrols against illegal banners, clear footpath encroachments, tighten pollution control, and speed up property tax recovery."
     },
     {
-      "title": "Gold, silver prices today, 3 December Thursday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai and Kolkata",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-3-december-thursday-check-24k-22k-gold-999-silver-rates-in-delhi-mumbai-and-kolkata-11796268272630.html",
-      "published": "2026-12-03T03:57:42Z",
-      "description": "Gold and silver prices rises on Thursday, 3 December, despite concerns over a possible US Fed rate hike. Check the latest 24K gold and silver prices in India, what is driving the gains, and the price "
-    },
-    {
-      "title": "Quant Mutual Fund picks silver in November, points to bottoming out of precious metal prices in Q4 2026: Check details",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/quant-mutual-fund-picks-silver-in-november-points-to-bottoming-out-of-precious-metal-prices-in-q4-2026-check-details-11796258814899.html",
-      "published": "2026-12-03T02:05:39Z",
-      "description": "Quant Mutual Fund has shared its latest investment outlook amid global market volatility, highlighting its views on precious metals and emerging opportunities in Indian equities. Here are the key take"
-    },
-    {
-      "title": "Gold eases after rally as focus shifts to US payrolls report",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms",
-      "published": "2026-12-03T02:01:00Z",
-      "description": "Gold prices dropped 0.4% while investors are anticipating the upcoming US nonfarm payrolls report. The report is expected to influence the Federal Reserve's interest-rate decisions for the near future"
-    },
-    {
-      "title": "Six duped of ₹1.33cr in investment fraud",
+      "title": "Odisha man books flight after train tickets stay unconfirmed, Nagabali Express reaches Visakhapatnam two hours late, family misses it, consumer commission orders Railways to pay Rs 45,000",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/rajkot/six-duped-of-1-33cr-in-investment-fraud/articleshow/136387765.cms",
-      "published": "2026-12-02T18:22:20Z",
-      "description": "Rajkot DCB/EOW booked Mayank Pokiya for allegedly cheating six investors of ₹1.33 crore with fake agri commodity and copper scrap returns."
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-man-books-flight-after-train-tickets-stay-unconfirmed-nagabali-express-reaches-visakhapatnam-two-hours-late-family-misses-it-consumer-commission-orders-railways-to-pay-rs-45000/articleshow/136457736.cms",
+      "published": "2026-12-04T14:46:08Z",
+      "description": "A late train can cost far more than time. The Balangir District Consumer Commission in Odisha has ordered the Railways to pay Rs 45,000 to Raghunath Rath of Titilagarh, whose family missed a Visakhapa"
     },
     {
-      "title": "Bihar invites bids for mineral blocks worth Rs5,054 crore",
+      "title": "Train services affected as commuters hold rail blockade at Chengalpet railway station",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/bihar-invites-bids-for-mineral-blocks-worth-rs5054-crore/articleshow/136383539.cms",
-      "published": "2026-12-02T16:21:07Z",
-      "description": "Bihar invites online bids for Jamui magnetite and Banka copper-lead-zinc blocks worth Rs 5,054 crore, aiming to attract industry and jobs."
+      "url": "https://timesofindia.indiatimes.com/city/coimbatore/train-services-affected-as-commuters-hold-rail-blockade-at-chengalpet-railway-station/articleshow/136457875.cms",
+      "published": "2026-12-04T14:45:42Z",
+      "description": "CHENNAI: Commuters held a rail blockade at Chengalpet railway station on Friday morning, protesting repeated delays in suburban train services."
+    },
+    {
+      "title": "MP farmers to get Rs 1,000 monthly aid for rearing indigenous cows and adopting natural farming, announces CM Mohan Yadav",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/mp-farmers-to-get-rs-1000-monthly-aid-for-rearing-indigenous-cows-and-adopting-natural-farming-announces-cm-mohan-yadav/articleshow/136457540.cms",
+      "published": "2026-12-04T14:42:10Z",
+      "description": "Madhya Pradesh Chief Minister Mohan Yadav declared that the state will provide Rs 1,000 in financial aid to encourage the practice of natural farming. This program aims to support the rearing of indig"
+    },
+    {
+      "title": "75,000 solar panels installed in Kashi, UP tops country: Minister",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/varanasi/75000-solar-panels-installed-in-kashi-up-tops-country-minister/articleshow/136457833.cms",
+      "published": "2026-12-04T14:41:34Z",
+      "description": "UPEX 2026 Varanasi edition opens to boost solar investment in eastern UP; minister says 75,000 panels installed in Kashi and UP leads solar installations."
+    },
+    {
+      "title": "Odisha woman buys life insurance policy, dies within 4 months; PNB MetLife rejects husband's claim over alleged cancer history, consumer panel orders insurer to pay Rs 25 lakh with 6% interest and Rs 25,000 compensation",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-woman-buys-life-insurance-policy-dies-within-4-months-pnb-metlife-rejects-husbands-claim-over-alleged-cancer-history-consumer-panel-orders-insurer-to-pay-rs-25-lakh-with-6-interest-and-rs-25000-compensation/articleshow/136456970.cms",
+      "published": "2026-12-04T14:39:15Z",
+      "description": "Odisha's consumer commission has delivered a significant ruling in a Rs 25 lakh life insurance dispute, directing PNB MetLife to pay the deceased policyholder's husband after finding insufficient evid"
+    },
+    {
+      "title": "Gold export scam: ED seizes Rs 5.65crore worth gold and silver, Rs 15 lakh cash during searches in Chennai, two other cities",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/gold-export-scam-ed-seizes-rs-5-65crore-worth-gold-and-silver-rs-15-lakh-cash-during-searches-in-chennai-two-other-cities/articleshow/136454918.cms",
+      "published": "2026-12-04T13:03:59Z",
+      "description": "CHENNAI: The Enforcement Directorate (ED) seized 3.6kg of gold worth Rs 4.6 crore, 62kg of silver worth over Rs 1 crore and Rs 15 lakh in cash during"
     }
   ],
   "tweets": []
