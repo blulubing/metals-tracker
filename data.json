@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-06 14:58:57 UTC",
+  "updated_at": "2026-12-07 18:03:08 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3795.53,
+      "price_usd": 3751.26,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 46.35,
+      "price_usd": 44.7,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1373.1,
+      "price_usd": 1358.79,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 964.02,
+      "price_usd": 950.08,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.39,
+      "price_usd": 0.38,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Legal system must ensure justice reaches last person, says Samrat",
+      "title": "Assam assembly to ratify delimitation bill today as oppn signals resistance",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/legal-system-must-ensure-justice-reaches-last-person-says-samrat/articleshow/136484041.cms",
-      "published": "2026-12-05T14:58:12Z",
-      "description": "CM Samrat Choudhary urges “ease of justice” at Patna NALSA East Zone meet, launching legal service centres, Nyaya Rath, and School on Wheels."
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/assam-assembly-to-ratify-delimitation-bill-today-as-oppn-signals-resistance/articleshow/136507225.cms",
+      "published": "2026-12-06T18:02:39Z",
+      "description": "Assam Assembly to ratify delimitation and women’s reservation bills on Dec 7 as Congress, AIUDF and Raijor Dal signal resistance, backing varies."
     },
     {
-      "title": "RBI rate hike to squeeze home, car buyers with higher EMIs",
+      "title": "Assam college teachers’ body raises red flag over centralised hiring",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/rbi-rate-hike-to-squeeze-home-car-buyers-with-higher-emis/articleshow/136483949.cms",
-      "published": "2026-12-05T14:53:55Z",
-      "description": "RBI hikes repo rate 50 bps to 6%, likely raising home and auto loan EMIs and squeezing credit-dependent buyers amid inflation concerns."
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/assam-college-teachers-body-raises-red-flag-over-centralised-hiring/articleshow/136507211.cms",
+      "published": "2026-12-06T18:02:09Z",
+      "description": "Assam College Teachers’ Association opposes Assam’s centralised hiring plan via ACSR Board, warning it may violate UGC norms, lower standards and sideline locals."
     },
     {
-      "title": "‘Koi sunta hai’ takes audience through rare music traditions",
+      "title": "Malleswaram Social marks 10 years with community festival ‘MOJU (MS@10)’ in Bengaluru",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/koi-sunta-hai-takes-audience-through-rare-music-traditions/articleshow/136483922.cms",
-      "published": "2026-12-05T14:50:13Z",
-      "description": "Patna’s ‘Koi Sunta Hai’ concert showcased rare nirgun, bhakti and sufi songs, featuring works by mystic poets and women saints like Janabai and Andal."
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/malleswaram-social-marks-10-years-with-community-festival-moju-ms10-in-bengaluru/articleshow/136507144.cms",
+      "published": "2026-12-06T18:00:11Z",
+      "description": "Malleswaram Social marks 10 years with MOJU (MS@10) community festival at Panchavati, Bengaluru, featuring local artists, workshops and civic initiatives."
     },
     {
-      "title": "No FSSAI licence, live pests found: Ahmedabad's Richie Rich Pan House and Cafe sealed after civic body inspection over food safety lapses",
+      "title": "Buses parked outside Iyyapanthangal depot choke traffic on both sides of road",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/no-fssai-licence-live-pests-found-ahmedabads-richie-rich-pan-house-and-cafe-sealed-after-civic-body-inspection-over-food-safety-lapses/articleshow/136483487.cms",
-      "published": "2026-12-05T14:45:04Z",
-      "description": "The Ahmedabad Municipal Corporation's Health and Food Department inspected Richie Rich Pan House and Cafe, revealing alarming food safety violations. Notably, the cafe was operating without an FSSAI l"
+      "url": "https://timesofindia.indiatimes.com/city/chennai/buses-parked-outside-iyyapanthangal-depot-choke-traffic-on-both-sides-of-road/articleshow/136507127.cms",
+      "published": "2026-12-06T17:59:30Z",
+      "description": "MTC buses parked outside Iyyapanthangal depot on Mount-Poonamallee Road cause nightly traffic jams; MTC says buses will shift after upgrades."
     },
     {
-      "title": "Delhi Police Arrest Two ‘Thak-Thak’ Gang Members in Vehicle Theft Cases",
+      "title": "Cobalt may hold clues to vitamin levels in anaemia patients: AIIMS study",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-police-arrest-two-thak-thak-gang-members-in-vehicle-theft-cases/articleshow/136483493.cms",
-      "published": "2026-12-05T14:31:45Z",
-      "description": "Delhi Police arrested two alleged “Thak-Thak” gang members linked to 15+ Faridabad vehicle thefts; Gurugram links probed. Cash, scooter, slingshot seized."
+      "url": "https://timesofindia.indiatimes.com/city/delhi/cobalt-may-hold-clues-to-vitamin-levels-in-anaemia-patients-aiims-study/articleshow/136507100.cms",
+      "published": "2026-12-06T17:59:10Z",
+      "description": "AIIMS study of 166 anaemia patients links higher blood cobalt to higher vitamin B12 and D levels, but finds no association with haemoglobin or ferritin."
     },
     {
-      "title": "UP woman, brother get life term for killing father-in-law over harassment; body hung from tree to pass off murder as suicide",
+      "title": "PM Modi praises DMK, vows lasting solution for deepam dispute",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/up-woman-brother-get-life-term-for-killing-father-in-law-over-harassment-body-hung-from-tree-to-pass-off-murder-as-suicide/articleshow/136483010.cms",
-      "published": "2026-12-05T14:30:40Z",
-      "description": "A court in Sonbhadra has delivered a life sentence to a woman and her brother for the heinous murder of her father-in-law, allegedly due to his continuous harassment and coercion for relations against"
+      "url": "https://timesofindia.indiatimes.com/city/chennai/pm-modi-praises-dmk-vows-lasting-solution-for-deepam-dispute/articleshow/136507006.cms",
+      "published": "2026-12-06T17:59:07Z",
+      "description": "PM Modi in Tamil Nadu praised DMK support for delimitation and women’s reservation bills, attacked Congress over MP violence, vowed a lasting solution to Thiruparankundram deepam row."
     },
     {
-      "title": "One accused in Balasore hooch case dies, another critical",
+      "title": "Extortion ruined his life, made theirs",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/one-accused-in-balasore-hooch-case-dies-another-critical/articleshow/136483085.cms",
-      "published": "2026-12-05T14:12:11Z",
-      "description": "Balasore hooch case: accused Shantanu Das dies after falling ill in Soro sub-jail; another accused critical. Crime Branch hunts alleged masterminds Ranjit, Lachhman Gupta."
+      "url": "https://timesofindia.indiatimes.com/city/delhi/extortion-ruined-his-life-made-theirs/articleshow/136507072.cms",
+      "published": "2026-12-06T17:58:07Z",
+      "description": "Delhi Police arrested nine after a South Delhi businessman was allegedly extorted Rs 8.2 crore via fake raids and later kidnapped for Rs 14 crore ransom."
     },
     {
-      "title": "Andhra electoral map may change with 88 more Assembly seats after delimitation",
+      "title": "Delhi govt brings private playschools under formal school regulation",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/vijayawada/andhra-electoral-map-may-change-with-88-more-assembly-seats-after-delimitation/articleshow/136482832.cms",
-      "published": "2026-12-05T14:04:09Z",
-      "description": "Andhra Pradesh delimitation may raise Assembly seats from 175 to 263; 2011 Census projections show Nellore could get 13 seats, Polavaram 2 across 28 districts."
+      "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-brings-private-playschools-under-formal-school-regulation/articleshow/136507003.cms",
+      "published": "2026-12-06T17:54:57Z",
+      "description": "Delhi govt to bring private playschools, preschools and nurseries under Delhi School Education Act 1973, enforcing safety and quality standards with transition period."
     },
     {
-      "title": "VC appointment issues will be resolved soon; govt awaits governor’s nod for convocation for 4 lakh-plus students, TN higher education minister says",
+      "title": "‘Code Red’ plan after 36-hour Atal Tunnel traffic jam",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/coimbatore/vc-appointment-issues-will-be-resolved-soon-govt-awaits-governors-nod-for-convocation-for-4-lakh-plus-students-tn-higher-education-minister-says/articleshow/136482767.cms",
-      "published": "2026-12-05T14:01:07Z",
-      "description": "Speaking to reporters after attending the 23rd graduation day of Sri Krishna Arts and Science College in Coimbatore, the minister said cases related to VC appointments are pending before Supreme Court"
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/code-red-plan-after-36-hour-atal-tunnel-traffic-jam/articleshow/136506945.cms",
+      "published": "2026-12-06T17:51:05Z",
+      "description": "Kullu to roll out ‘Code Red’ traffic protocol after 36-hour Atal Tunnel snow jam stranded tourists; 4x4-only rule and phased movement planned."
     },
     {
-      "title": "Bengal orders probe against 152 govt school teachers over pvt tuition",
+      "title": "Caught by chance, a new seahorse discovery brings conservation into focus",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/bengal-orders-probe-against-152-govt-school-teachers-over-pvt-tuition/articleshow/136482886.cms",
-      "published": "2026-12-05T14:00:15Z",
-      "description": "West Bengal orders time-bound probe into 152 government and aided school teachers in 17 districts for alleged private tuition, violating RTE Act rules."
+      "url": "https://timesofindia.indiatimes.com/city/chennai/caught-by-chance-a-new-seahorse-discovery-brings-conservation-into-focus/articleshow/136506865.cms",
+      "published": "2026-12-06T17:48:48Z",
+      "description": "A routine study at Tuticorin harbour turned up Hippocampus amandavincentae, a species which for years has been mistaken for another, giving officials and researchers a way to assess its numbers, map h"
     }
   ],
   "tweets": []
