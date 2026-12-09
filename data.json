@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-08 17:30:20 UTC",
+  "updated_at": "2026-12-09 19:47:38 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3777.11,
+      "price_usd": 3759.3,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 45.15,
+      "price_usd": 45.39,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1344.86,
+      "price_usd": 1363.09,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 939.32,
+      "price_usd": 926.19,
       "unit": "USD/盎司 oz"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.47,
+      "price_usd": 0.48,
       "unit": "USD/吨 mt"
     },
     {
@@ -64,7 +64,7 @@
     {
       "code": "lme_nickel",
       "name": "LME镍 Nickel 3M",
-      "price_usd": 0.48,
+      "price_usd": 0.47,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Stem cell trials for children with autism must be free, says National Medical Commission",
+      "title": "Winter bonfires in Pune housing societies trigger smoke pollution, respiratory issues",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/stem-cell-trials-for-children-with-autism-must-be-free-says-national-medical-commission/articleshow/136536722.cms",
-      "published": "2026-12-07T17:30:07Z",
-      "description": "NMC says stem cell trials for children with autism must be free; no charges for treatment, tests or hospitalisation. Warns clinics against unproven cure claims."
+      "url": "https://timesofindia.indiatimes.com/city/pune/winter-bonfires-in-pune-housing-societies-trigger-smoke-pollution-respiratory-issues/articleshow/136573132.cms",
+      "published": "2026-12-08T19:35:16Z",
+      "description": "Pune housing societies’ winter bonfires by security guards cause smoke pollution and respiratory issues, despite PMC ban; doctors urge blankets and safer heating."
     },
     {
-      "title": "19 year-old accused in several cases murdered, police arrest six",
+      "title": "Yamuna fails water quality test at all 4 sites; coliform count hits 24,000",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nashik/19-year-old-accused-in-several-cases-murdered-police-arrest-six/articleshow/136537846.cms",
-      "published": "2026-12-07T17:28:40Z",
-      "description": "Nashik: 19-year-old murder suspect Sumit Bagate hacked to death in Anandvali; police arrest six, detain three minors, and hunt four in suspected revenge killing."
+      "url": "https://timesofindia.indiatimes.com/city/agra/yamuna-fails-water-quality-test-at-all-4-sites-coliform-count-hits-24000/articleshow/136569925.cms",
+      "published": "2026-12-08T19:35:12Z",
+      "description": "UPPCB tests find Yamuna water in Agra-Mathura fails standards at 4 sites; coliform 9,400–24,000, faecal 2,600–11,000; health, crop risks."
     },
     {
-      "title": "Didn’t take a single rupee to support delimitation bill: MP Bhagre",
+      "title": "NMC Offers 10Cr Litre Treated Sewage Water Daily For Non-Drinking Purposes",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nashik/didnt-take-a-single-rupee-to-support-delimitation-bill-mp-bhagre/articleshow/136537824.cms",
-      "published": "2026-12-07T17:27:59Z",
-      "description": "NCP (SP) MP Bhaskar Bhagre denies claims of taking Rs 100–150 crore to back the delimitation bill, defends party stand, urges unity ahead of polls."
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/nmc-offers-10cr-litre-treated-sewage-water-daily-for-non-drinking-purposes/articleshow/136573119.cms",
+      "published": "2026-12-08T19:34:38Z",
+      "description": "Nagpur NMC to supply 10 crore litres/day of treated sewage water for construction, gardening and vehicle washing at Rs100 per tanker via 11 hydrants."
     },
     {
-      "title": "Nashik 2nd in state with 4.7cr Flag Day fund collection",
+      "title": "High Court Calls Mere Warnings On Illegal Hoardings Big ‘Farce’",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nashik/nashik-2nd-in-state-with-4-7cr-flag-day-fund-collection/articleshow/136537816.cms",
-      "published": "2026-12-07T17:27:52Z",
-      "description": "Nashik raised Rs 4.67 crore for Armed Forces Flag Day, 304% of target, ranking 2nd in Maharashtra; welfare projects include women’s SPI campus and martyrs’ memorial."
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/high-court-calls-mere-warnings-on-illegal-hoardings-big-farce/articleshow/136573106.cms",
+      "published": "2026-12-08T19:33:48Z",
+      "description": "Nagpur bench of Bombay HC slams NMC, police over illegal hoardings, calls warnings a “farce,” seeks action details and FIR case records by Dec 15."
     },
     {
-      "title": "Metro to connect KIA T2 directly, FOB planned for T1",
+      "title": "Nashik temple trusts join hands to adopt drought-hit villages",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/metro-to-connect-kia-t2-directly-fob-planned-for-t1/articleshow/136537785.cms",
-      "published": "2026-12-07T17:26:43Z",
-      "description": "Blue Line Namma Metro to connect Bengaluru directly to KIA Terminal 2; Terminal 1 access via foot-over bridge with travelators. Amenities planned at station."
+      "url": "https://timesofindia.indiatimes.com/city/nashik/nashik-temple-trusts-join-hands-to-adopt-drought-hit-villages/articleshow/136573097.cms",
+      "published": "2026-12-08T19:33:07Z",
+      "description": "Nashik Devasthan Trusts Council to adopt drought-hit villages, supplying drinking water, fodder and essentials; 35+ temple trusts to share resources."
     },
     {
-      "title": "Juhu’s reputed music school Sangit Mahabharati celebrates 70th anniversary on a tuneful note",
+      "title": "Ex-judge’s murder: Son’s claims of two wives, hallucinations puzzle cops",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/juhus-reputed-music-school-sangit-mahabharati-celebrates-70th-anniversary-on-a-tuneful-note/articleshow/136536050.cms",
-      "published": "2026-12-07T17:24:08Z",
-      "description": "Sangit Mahabharati, Juhu’s famed music school, marks 70 years with year-long concerts, baithaks and masterclasses, continuing guru-shishya training."
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/ex-judges-murder-sons-claims-of-two-wives-hallucinations-puzzle-cops/articleshow/136572804.cms",
+      "published": "2026-12-08T19:32:08Z",
+      "description": "Ex-judge Mohan Lal Singhal’s murder: police probe son Brijesh’s hallucination claims, device data and possible property dispute in Lucknow’s Gomti Nagar."
     },
     {
-      "title": "Invasive karuvelam overruns Sellur kanmai, sparks fear of summer water crisis",
+      "title": "‘Sir, madam’ only: Mind your manners, Noida cops told; top cop stresses citizen-centric policing, timely disposal of pending probe",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/madurai/invasive-karuvelam-overruns-sellur-kanmai-sparks-fear-of-summer-water-crisis/articleshow/136537476.cms",
-      "published": "2026-12-07T17:14:53Z",
-      "description": "Invasive karuvelam overruns Sellur kanmai in Madurai, reducing water capacity and groundwater recharge; residents fear summer crisis as PWD plans removal."
+      "url": "https://timesofindia.indiatimes.com/city/noida/sir-madam-only-mind-your-manners-noida-cops-told-top-cop-stresses-citizen-centric-policing-timely-disposal-of-pending-probe/articleshow/136573089.cms",
+      "published": "2026-12-08T19:32:02Z",
+      "description": "Noida Police Commissioner J Ravinder Goud orders cops to address complainants as “sir/madam”, ensure timely hearings, FIR copies, and tech-driven policing."
     },
     {
-      "title": "Man gets 10 yrs' RI for bid to murder college student in Agra",
+      "title": "Wife Neelkanti to head Naam, carry forward Patekar’s vision",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/agra/man-gets-10-yrs-ri-for-bid-to-murder-college-student-in-agra/articleshow/136537247.cms",
-      "published": "2026-12-07T17:09:40Z",
-      "description": "Agra court sentences 23-year-old Atul Kumar to 10 years’ RI and Rs 2 lakh fine for attempting to murder a college student after she rejected him."
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/wife-neelkanti-to-head-naam-carry-forward-patekars-vision/articleshow/136573037.cms",
+      "published": "2026-12-08T19:30:04Z",
+      "description": "Neelkanti Patekar becomes chairperson of NAAM Foundation after Nana Patekar’s death, launching grocery kit aid for 17,500 families in 10 drought-hit districts."
     },
     {
-      "title": "2 dead in Telangana’s Jagtial as Nipah cases emerge among palm toddy consumers; Centre deploys 10-member team",
+      "title": "Govt pledges ₹200cr to revive Shekhawati havelis",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/2-dead-in-telanganas-jagtial-as-nipah-cases-emerge-among-palm-toddy-consumers-centre-deploys-10-member-team/articleshow/136536291.cms",
-      "published": "2026-12-07T17:06:13Z",
-      "description": "Two deaths in Telangana’s Jagtial district have raised concerns amid a confirmed Nipah outbreak, prompting intensified surveillance and containment measures. Authorities have advised residents to avoi"
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/govt-pledges-200cr-to-revive-shekhawati-havelis/articleshow/136573056.cms",
+      "published": "2026-12-08T19:29:00Z",
+      "description": "Rajasthan launches Shekhawati Haveli Conservation Scheme 2026, pledging ₹200 crore and grants up to ₹1 crore to restore 200 havelis for tourism."
     },
     {
-      "title": "Manager arrested in Rs 4.5 crore embezzlement case in Mahendragarh",
+      "title": "Longer stock market hours could cost you money: The risks of India following Wall Street's 23-hour model",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/gurgaon/manager-arrested-in-rs-4-5-crore-embezzlement-case-in-mahendragarh/articleshow/136536538.cms",
-      "published": "2026-12-07T17:06:08Z",
-      "description": "Rinku, also known as Rahul, has been apprehended by the Economic Offences Wing due to alleged financial misconduct at Fitamins Healthcare. The company reported losses nearing ₹4.5 crore linked to embe"
+      "url": "https://timesofindia.indiatimes.com/business/india-business/longer-stock-market-hours-could-cost-you-money-the-risks-of-india-following-wall-streets-23-hour-model/articleshow/136559627.cms",
+      "published": "2026-12-08T12:31:56Z",
+      "description": "Apparently, Wall Street has discovered the joys of staying up late! But could Dalal Street be the next to lose its bedtime?"
     }
   ],
   "tweets": []
