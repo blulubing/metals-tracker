@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-09 19:47:38 UTC",
+  "updated_at": "2026-12-10 21:44:04 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3759.3,
+      "price_usd": 3684.59,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 45.39,
+      "price_usd": 43.32,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1363.09,
+      "price_usd": 1308.9,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 926.19,
+      "price_usd": 944.53,
       "unit": "USD/盎司 oz"
     },
     {
@@ -64,7 +64,7 @@
     {
       "code": "lme_nickel",
       "name": "LME镍 Nickel 3M",
-      "price_usd": 0.47,
+      "price_usd": 0.48,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Winter bonfires in Pune housing societies trigger smoke pollution, respiratory issues",
+      "title": "Tenant verification hits wall as Gurgaon cops stop physical checks: Portal has no option; site undergoing changes, say police",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/pune/winter-bonfires-in-pune-housing-societies-trigger-smoke-pollution-respiratory-issues/articleshow/136573132.cms",
-      "published": "2026-12-08T19:35:16Z",
-      "description": "Pune housing societies’ winter bonfires by security guards cause smoke pollution and respiratory issues, despite PMC ban; doctors urge blankets and safer heating."
+      "url": "https://timesofindia.indiatimes.com/city/gurgaon/tenant-verification-hits-wall-as-gurgaon-cops-stop-physical-checks-portal-has-no-option-site-undergoing-changes-say-police/articleshow/136602590.cms",
+      "published": "2026-12-09T21:42:08Z",
+      "description": "Gurgaon police stop offline tenant/domestic help verification, direct residents online; portal lacks option as HarSamay updates leave service temporarily unavailable."
     },
     {
-      "title": "Yamuna fails water quality test at all 4 sites; coliform count hits 24,000",
+      "title": "35,980 km of rural roads completed: Govt",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/agra/yamuna-fails-water-quality-test-at-all-4-sites-coliform-count-hits-24000/articleshow/136569925.cms",
-      "published": "2026-12-08T19:35:12Z",
-      "description": "UPPCB tests find Yamuna water in Agra-Mathura fails standards at 4 sites; coliform 9,400–24,000, faecal 2,600–11,000; health, crop risks."
+      "url": "https://timesofindia.indiatimes.com/city/patna/35980-km-of-rural-roads-completed-govt/articleshow/136602571.cms",
+      "published": "2026-12-09T21:40:17Z",
+      "description": "Bihar govt completes 35,980 km rural roads under Mukhyamantri Gram Sampark Yojana, achieving 82.55% of 43,583 km target to boost connectivity."
     },
     {
-      "title": "NMC Offers 10Cr Litre Treated Sewage Water Daily For Non-Drinking Purposes",
+      "title": "Funds shortage has delayed ‘Mukhyamantri Majhi Shala Sundar Shala’ awards for Feb 2026 competition, says school education minister",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nagpur/nmc-offers-10cr-litre-treated-sewage-water-daily-for-non-drinking-purposes/articleshow/136573119.cms",
-      "published": "2026-12-08T19:34:38Z",
-      "description": "Nagpur NMC to supply 10 crore litres/day of treated sewage water for construction, gardening and vehicle washing at Rs100 per tanker via 11 hydrants."
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/funds-shortage-has-delayed-mukhyamantri-majhi-shala-sundar-shala-awards-for-feb-2026-competition-says-school-education-minister/articleshow/136602785.cms",
+      "published": "2026-12-09T21:34:00Z",
+      "description": "Maharashtra’s ‘Mukhyamantri Majhi Shala Sundar Shala’ Feb 2026 awards delayed due to fund shortage, minister Dada Bhuse tells assembly."
     },
     {
-      "title": "High Court Calls Mere Warnings On Illegal Hoardings Big ‘Farce’",
+      "title": "Who is responsible? North, West corporations leave Bengaluru’s Jalahalli footpaths in disrepair",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nagpur/high-court-calls-mere-warnings-on-illegal-hoardings-big-farce/articleshow/136573106.cms",
-      "published": "2026-12-08T19:33:48Z",
-      "description": "Nagpur bench of Bombay HC slams NMC, police over illegal hoardings, calls warnings a “farce,” seeks action details and FIR case records by Dec 15."
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/who-is-responsible-north-west-corporations-leave-bengalurus-jalahalli-footpaths-in-disrepair/articleshow/136602182.cms",
+      "published": "2026-12-09T20:56:08Z",
+      "description": "Bengaluru Jalahalli footpaths on SM Road and Pipeline Road remain damaged as North and West corporations dispute responsibility; repairs delayed amid GBA transition."
     },
     {
-      "title": "Nashik temple trusts join hands to adopt drought-hit villages",
+      "title": "Bihar ready for major economic take-off, CM tells investors",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nashik/nashik-temple-trusts-join-hands-to-adopt-drought-hit-villages/articleshow/136573097.cms",
-      "published": "2026-12-08T19:33:07Z",
-      "description": "Nashik Devasthan Trusts Council to adopt drought-hit villages, supplying drinking water, fodder and essentials; 35+ temple trusts to share resources."
+      "url": "https://timesofindia.indiatimes.com/city/patna/bihar-ready-for-major-economic-take-off-cm-tells-investors/articleshow/136602374.cms",
+      "published": "2026-12-09T20:49:07Z",
+      "description": "Bihar CM Samrat Choudhary invites global investors to Feb 2027 conclave; 14 MoUs worth Rs6,600 crore signed; new AI and biofuel policies launched."
     },
     {
-      "title": "Ex-judge’s murder: Son’s claims of two wives, hallucinations puzzle cops",
+      "title": "Bengaluru North City Corporation raises Rs 200-cr through municipal bonds, issue draws seven-fold demand",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/ex-judges-murder-sons-claims-of-two-wives-hallucinations-puzzle-cops/articleshow/136572804.cms",
-      "published": "2026-12-08T19:32:08Z",
-      "description": "Ex-judge Mohan Lal Singhal’s murder: police probe son Brijesh’s hallucination claims, device data and possible property dispute in Lucknow’s Gomti Nagar."
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-north-city-corporation-raises-rs-200-cr-through-municipal-bonds-issue-draws-seven-fold-demand/articleshow/136602336.cms",
+      "published": "2026-12-09T20:31:00Z",
+      "description": "Bengaluru North City Corporation raises Rs 200 crore via municipal bonds at 8.47%, seeing 7x demand; funds to support two elevated corridor flyover projects."
     },
     {
-      "title": "‘Sir, madam’ only: Mind your manners, Noida cops told; top cop stresses citizen-centric policing, timely disposal of pending probe",
+      "title": "Karnataka health department on alert after Nipah outbreak in Telangana",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/noida/sir-madam-only-mind-your-manners-noida-cops-told-top-cop-stresses-citizen-centric-policing-timely-disposal-of-pending-probe/articleshow/136573089.cms",
-      "published": "2026-12-08T19:32:02Z",
-      "description": "Noida Police Commissioner J Ravinder Goud orders cops to address complainants as “sir/madam”, ensure timely hearings, FIR copies, and tech-driven policing."
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-health-department-on-alert-after-nipah-outbreak-in-telangana/articleshow/136601912.cms",
+      "published": "2026-12-09T20:22:00Z",
+      "description": "Karnataka on alert after Nipah outbreak in Telangana (6 cases, 4 deaths); surveillance heightened in 5 border districts, hospitals told to prepare isolation wards."
     },
     {
-      "title": "Wife Neelkanti to head Naam, carry forward Patekar’s vision",
+      "title": "Rohit Blinks, Tractor Standoff, Kisan Jam Averted",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nagpur/wife-neelkanti-to-head-naam-carry-forward-patekars-vision/articleshow/136573037.cms",
-      "published": "2026-12-08T19:30:04Z",
-      "description": "Neelkanti Patekar becomes chairperson of NAAM Foundation after Nana Patekar’s death, launching grocery kit aid for 17,500 families in 10 drought-hit districts."
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/rohit-blinks-tractor-standoff-kisan-jam-averted/articleshow/136604529.cms",
+      "published": "2026-12-09T20:01:03Z",
+      "description": "Police stopped NCP(SP) MLA Rohit Pawar-led Nyay Hakka Tractor Morcha at Dongargaon near Nagpur; 3-hour standoff ended after minister Bawankule intervened."
     },
     {
-      "title": "Govt pledges ₹200cr to revive Shekhawati havelis",
+      "title": "Security agency fined Rs 40,000 over theft of copper wires at Gujarat University",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/jaipur/govt-pledges-200cr-to-revive-shekhawati-havelis/articleshow/136573056.cms",
-      "published": "2026-12-08T19:29:00Z",
-      "description": "Rajasthan launches Shekhawati Haveli Conservation Scheme 2026, pledging ₹200 crore and grants up to ₹1 crore to restore 200 havelis for tourism."
+      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/security-agency-fined-rs-40000-over-theft-of-copper-wires-at-gujarat-university/articleshow/136603510.cms",
+      "published": "2026-12-09T18:42:44Z",
+      "description": "Gujarat University fined its security agency Rs 40,000 after an 18-metre AC copper wire was stolen from the badminton hall; CCTV was non-functional."
     },
     {
-      "title": "Longer stock market hours could cost you money: The risks of India following Wall Street's 23-hour model",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/longer-stock-market-hours-could-cost-you-money-the-risks-of-india-following-wall-streets-23-hour-model/articleshow/136559627.cms",
-      "published": "2026-12-08T12:31:56Z",
-      "description": "Apparently, Wall Street has discovered the joys of staying up late! But could Dalal Street be the next to lose its bedtime?"
+      "title": "Where to invest ₹10 lakh in 2027: Equity, gold or silver? Here's how experts split your portfolio",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/where-to-invest-10-lakh-in-2027-equity-gold-or-silver-heres-how-experts-split-your-portfolio-11796834188304.html",
+      "published": "2026-12-09T17:26:56Z",
+      "description": "Gold and silver have appreciated significantly, but equities could offer a more favourable risk-reward profile in the coming year."
     }
   ],
   "tweets": []
