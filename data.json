@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-10 21:44:04 UTC",
+  "updated_at": "2026-12-11 22:43:08 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3684.59,
+      "price_usd": 3730.84,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 43.32,
+      "price_usd": 43.83,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1308.9,
+      "price_usd": 1305.7,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 944.53,
+      "price_usd": 918.14,
       "unit": "USD/盎司 oz"
     },
     {
@@ -76,60 +76,53 @@
   ],
   "news": [
     {
-      "title": "Tenant verification hits wall as Gurgaon cops stop physical checks: Portal has no option; site undergoing changes, say police",
+      "title": "Enforcement Directorate attaches Suraksha Asset Reconstruction Ltd’s Rs 1,414 crore assets in Mumbai in Yes Bank-HDIL loan fraud case",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/gurgaon/tenant-verification-hits-wall-as-gurgaon-cops-stop-physical-checks-portal-has-no-option-site-undergoing-changes-say-police/articleshow/136602590.cms",
-      "published": "2026-12-09T21:42:08Z",
-      "description": "Gurgaon police stop offline tenant/domestic help verification, direct residents online; portal lacks option as HarSamay updates leave service temporarily unavailable."
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/enforcement-directorate-attaches-suraksha-asset-reconstruction-ltds-rs-1414-crore-assets-in-mumbai-in-yes-bank-hdil-loan-fraud-case/articleshow/136634104.cms",
+      "published": "2026-12-10T22:22:00Z",
+      "description": "ED attaches Rs 1,414 crore assets of Suraksha ARC in Mumbai in Yes Bank–HDIL loan fraud probe; alleges pre-arranged loan transfers and fund routing."
     },
     {
-      "title": "35,980 km of rural roads completed: Govt",
+      "title": "Bengal invites private investment for Siliguri convention centre",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/35980-km-of-rural-roads-completed-govt/articleshow/136602571.cms",
-      "published": "2026-12-09T21:40:17Z",
-      "description": "Bihar govt completes 35,980 km rural roads under Mukhyamantri Gram Sampark Yojana, achieving 82.55% of 43,583 km target to boost connectivity."
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/bengal-invites-private-investment-for-siliguri-convention-centre/articleshow/136635942.cms",
+      "published": "2026-12-10T20:18:42Z",
+      "description": "West Bengal invites private investors for a 10-acre Siliguri convention & exhibition centre (DBFOT), with a 2,500-seat hall and 50,000 sq ft expo space."
     },
     {
-      "title": "Funds shortage has delayed ‘Mukhyamantri Majhi Shala Sundar Shala’ awards for Feb 2026 competition, says school education minister",
+      "title": "Silver-coloured balls spark scramble along border in Basirhat",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/funds-shortage-has-delayed-mukhyamantri-majhi-shala-sundar-shala-awards-for-feb-2026-competition-says-school-education-minister/articleshow/136602785.cms",
-      "published": "2026-12-09T21:34:00Z",
-      "description": "Maharashtra’s ‘Mukhyamantri Majhi Shala Sundar Shala’ Feb 2026 awards delayed due to fund shortage, minister Dada Bhuse tells assembly."
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/silver-coloured-balls-spark-scramble-along-border-in-basirhat/articleshow/136635940.cms",
+      "published": "2026-12-10T20:18:15Z",
+      "description": "Hundreds of silver-coloured balls found scattered over 2km along Basirhat’s India-Bangladesh border, sparking a scramble; police, BSF probe possible smuggling."
     },
     {
-      "title": "Who is responsible? North, West corporations leave Bengaluru’s Jalahalli footpaths in disrepair",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/who-is-responsible-north-west-corporations-leave-bengalurus-jalahalli-footpaths-in-disrepair/articleshow/136602182.cms",
-      "published": "2026-12-09T20:56:08Z",
-      "description": "Bengaluru Jalahalli footpaths on SM Road and Pipeline Road remain damaged as North and West corporations dispute responsibility; repairs delayed amid GBA transition."
+      "title": "Bullion beats equities: Gold, silver ETFs draw ₹18,355 crore in November as equity MFs lose sheen | What it means",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/bullion-beats-equities-gold-silver-etfs-draw-rs-18-355-crore-in-november-as-equity-mfs-lose-sheen-what-it-means-11796908494341.html",
+      "published": "2026-12-10T14:22:20Z",
+      "description": "Equity mutual fund inflows declined from  ₹32,994 crore in October to  ₹6,929 crore in November, AMFI data showed."
     },
     {
-      "title": "Bihar ready for major economic take-off, CM tells investors",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/bihar-ready-for-major-economic-take-off-cm-tells-investors/articleshow/136602374.cms",
-      "published": "2026-12-09T20:49:07Z",
-      "description": "Bihar CM Samrat Choudhary invites global investors to Feb 2027 conclave; 14 MoUs worth Rs6,600 crore signed; new AI and biofuel policies launched."
+      "title": "Profit-booking drags equity MF inflows to 3.5-year low despite market rally",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/profit-booking-drags-equity-mf-inflows-to-35-year-low-despite-market-rally/article71799741.ece",
+      "published": "2026-12-10T13:41:36Z",
+      "description": "The overall assets under management of equity schemes rose 10 per cent to ₹40.95 lakh crore from ₹37.14 lakh crore, driven by mark-to-market gains"
     },
     {
-      "title": "Bengaluru North City Corporation raises Rs 200-cr through municipal bonds, issue draws seven-fold demand",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-north-city-corporation-raises-rs-200-cr-through-municipal-bonds-issue-draws-seven-fold-demand/articleshow/136602336.cms",
-      "published": "2026-12-09T20:31:00Z",
-      "description": "Bengaluru North City Corporation raises Rs 200 crore via municipal bonds at 8.47%, seeing 7x demand; funds to support two elevated corridor flyover projects."
+      "title": "Gold and silver ETFs see record inflows of ₹18,355 crore in Nov: What is driving investor interest in precious metals?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-etfs-see-record-inflows-of-18-355-crore-in-nov-what-is-driving-investor-interest-in-precious-metals-11796903086158.html",
+      "published": "2026-12-10T11:50:57Z",
+      "description": "Gold and silver ETFs attracted a record  ₹18,355 crore in November 2026, nearly three times October's inflows. Gold ETF investments also surpassed equity mutual fund inflows for only the second time i"
     },
     {
-      "title": "Karnataka health department on alert after Nipah outbreak in Telangana",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-health-department-on-alert-after-nipah-outbreak-in-telangana/articleshow/136601912.cms",
-      "published": "2026-12-09T20:22:00Z",
-      "description": "Karnataka on alert after Nipah outbreak in Telangana (6 cases, 4 deaths); surveillance heightened in 5 border districts, hospitals told to prepare isolation wards."
-    },
-    {
-      "title": "Rohit Blinks, Tractor Standoff, Kisan Jam Averted",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nagpur/rohit-blinks-tractor-standoff-kisan-jam-averted/articleshow/136604529.cms",
-      "published": "2026-12-09T20:01:03Z",
-      "description": "Police stopped NCP(SP) MLA Rohit Pawar-led Nyay Hakka Tractor Morcha at Dongargaon near Nagpur; 3-hour standoff ended after minister Bawankule intervened."
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+      "published": "2026-12-10T05:27:47Z",
+      "description": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits."
     },
     {
       "title": "Security agency fined Rs 40,000 over theft of copper wires at Gujarat University",
@@ -139,11 +132,18 @@
       "description": "Gujarat University fined its security agency Rs 40,000 after an 18-metre AC copper wire was stolen from the badminton hall; CCTV was non-functional."
     },
     {
-      "title": "Where to invest ₹10 lakh in 2027: Equity, gold or silver? Here's how experts split your portfolio",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/where-to-invest-10-lakh-in-2027-equity-gold-or-silver-heres-how-experts-split-your-portfolio-11796834188304.html",
-      "published": "2026-12-09T17:26:56Z",
-      "description": "Gold and silver have appreciated significantly, but equities could offer a more favourable risk-reward profile in the coming year."
+      "title": "Adani Enterprises NCD issue: Earn up to 9.25% interest, but should you invest?",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/adani-enterprises-ncd-issue-december-2026-925-percent-interest-yield-review-should-you-invest/article71793107.ece",
+      "published": "2026-12-08T20:14:36Z",
+      "description": "Adani Enterprises’ ₹1,000-crore NCD issue opens December 9, offering yields up to 9.25%. Check interest rates, credit ratings, risks and our investment view."
+    },
+    {
+      "title": "Longer stock market hours could cost you money: The risks of India following Wall Street's 23-hour model",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/longer-stock-market-hours-could-cost-you-money-the-risks-of-india-following-wall-streets-23-hour-model/articleshow/136559627.cms",
+      "published": "2026-12-08T12:31:56Z",
+      "description": "Apparently, Wall Street has discovered the joys of staying up late! But could Dalal Street be the next to lose its bedtime?"
     }
   ],
   "tweets": []
