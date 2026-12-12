@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 22:43:08 UTC",
+  "updated_at": "2026-12-12 21:23:10 UTC",
   "prices": [
     {
       "code": "gold",
@@ -64,7 +64,7 @@
     {
       "code": "lme_nickel",
       "name": "LME镍 Nickel 3M",
-      "price_usd": 0.48,
+      "price_usd": 0.47,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,25 +76,60 @@
   ],
   "news": [
     {
-      "title": "Enforcement Directorate attaches Suraksha Asset Reconstruction Ltd’s Rs 1,414 crore assets in Mumbai in Yes Bank-HDIL loan fraud case",
+      "title": "Jaipur’s Ojaswini Saraswat wins 17th IGU national title, clinches overall Ladies Championship in dramatic play-off at Coimbatore Golf Club",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/enforcement-directorate-attaches-suraksha-asset-reconstruction-ltds-rs-1414-crore-assets-in-mumbai-in-yes-bank-hdil-loan-fraud-case/articleshow/136634104.cms",
-      "published": "2026-12-10T22:22:00Z",
-      "description": "ED attaches Rs 1,414 crore assets of Suraksha ARC in Mumbai in Yes Bank–HDIL loan fraud probe; alleges pre-arranged loan transfers and fund routing."
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/jaipurs-ojaswini-saraswat-wins-17th-igu-national-title-clinches-overall-ladies-championship-in-dramatic-play-off-at-coimbatore-golf-club/articleshow/136666532.cms",
+      "published": "2026-12-11T19:53:21Z",
+      "description": "Jaipur’s 13-year-old Ojaswini Saraswat won her 17th IGU national title at Coimbatore Golf Club, clinching the Overall Ladies Championship in a play-off."
     },
     {
-      "title": "Bengal invites private investment for Siliguri convention centre",
+      "title": "Flower painting contest, new chrysanthemum varieties to draw visitors at NBRI show",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/bengal-invites-private-investment-for-siliguri-convention-centre/articleshow/136635942.cms",
-      "published": "2026-12-10T20:18:42Z",
-      "description": "West Bengal invites private investors for a 10-acre Siliguri convention & exhibition centre (DBFOT), with a 2,500-seat hall and 50,000 sq ft expo space."
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/flower-painting-contest-new-chrysanthemum-varieties-to-draw-visitors-at-nbri-show/articleshow/136666460.cms",
+      "published": "2026-12-11T19:42:51Z",
+      "description": "NBRI’s Chrysanthemum & Coleus Show in Lucknow on Dec 12-13 features new chrysanthemum varieties, a student flower painting contest and floral displays."
     },
     {
-      "title": "Silver-coloured balls spark scramble along border in Basirhat",
+      "title": "Mocked over sexual ability, youth kills friend with bricks; 3 held",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/silver-coloured-balls-spark-scramble-along-border-in-basirhat/articleshow/136635940.cms",
-      "published": "2026-12-10T20:18:15Z",
-      "description": "Hundreds of silver-coloured balls found scattered over 2km along Basirhat’s India-Bangladesh border, sparking a scramble; police, BSF probe possible smuggling."
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/mocked-over-sexual-ability-youth-kills-friend-with-bricks-3-held/articleshow/136666458.cms",
+      "published": "2026-12-11T19:42:09Z",
+      "description": "Lucknow: A 19-year-old allegedly killed his friend with bricks after repeated taunts over sexual ability; police arrested him and detained two juveniles."
+    },
+    {
+      "title": "110 students awarded degrees at NIPER-Rae Bareli convocation",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/110-students-awarded-degrees-at-niper-rae-bareli-convocation/articleshow/136666427.cms",
+      "published": "2026-12-11T19:36:54Z",
+      "description": "NIPER Rae Bareli’s 11th convocation awarded 110 degrees, including 17 PhDs; seven students won gold medals. Leaders urged innovation in pharma and MedTech."
+    },
+    {
+      "title": "18-month-old girl raped, murdered by teen in Ayodhya",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/18-month-old-girl-raped-murdered-by-teen-in-ayodhya/articleshow/136666422.cms",
+      "published": "2026-12-11T19:36:35Z",
+      "description": "Ayodhya: 18-month-old girl allegedly raped, murdered by 16-year-old; body found in sack as he dug burial pit. Case filed under POCSO; manhunt on."
+    },
+    {
+      "title": "3.5L students trained under Project Praveen",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/3-5l-students-trained-under-project-praveen/articleshow/136666420.cms",
+      "published": "2026-12-11T19:36:25Z",
+      "description": "UP Skill Development Mission says 3.5 lakh students trained under Project Praveen; workshop highlights AI Olympiad, ITI industry tie-up, new coursebooks."
+    },
+    {
+      "title": "Minor girl’s suspicious death: Brother booked for murder in Jind",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/minor-girls-suspicious-death-brother-booked-for-murder-in-jind/articleshow/136666283.cms",
+      "published": "2026-12-11T19:22:38Z",
+      "description": "Jind police book minor girl’s brother for murder after suspicious death; complaint alleges family conspiracy and secret cremation. Probe underway under BNS."
+    },
+    {
+      "title": "Ex-bank employee held in Rs 1.16cr gold loan fraud",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/ex-bank-employee-held-in-rs-1-16cr-gold-loan-fraud/articleshow/136656115.cms",
+      "published": "2026-12-11T12:49:49Z",
+      "description": "EOW arrests ex-private bank employee in Cuttack over Rs 1.16 crore gold loan fraud involving spurious ornaments; 33 loans flagged after audit, probe ongoing."
     },
     {
       "title": "Bullion beats equities: Gold, silver ETFs draw ₹18,355 crore in November as equity MFs lose sheen | What it means",
@@ -104,46 +139,11 @@
       "description": "Equity mutual fund inflows declined from  ₹32,994 crore in October to  ₹6,929 crore in November, AMFI data showed."
     },
     {
-      "title": "Profit-booking drags equity MF inflows to 3.5-year low despite market rally",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/profit-booking-drags-equity-mf-inflows-to-35-year-low-despite-market-rally/article71799741.ece",
-      "published": "2026-12-10T13:41:36Z",
-      "description": "The overall assets under management of equity schemes rose 10 per cent to ₹40.95 lakh crore from ₹37.14 lakh crore, driven by mark-to-market gains"
-    },
-    {
-      "title": "Gold and silver ETFs see record inflows of ₹18,355 crore in Nov: What is driving investor interest in precious metals?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-etfs-see-record-inflows-of-18-355-crore-in-nov-what-is-driving-investor-interest-in-precious-metals-11796903086158.html",
-      "published": "2026-12-10T11:50:57Z",
-      "description": "Gold and silver ETFs attracted a record  ₹18,355 crore in November 2026, nearly three times October's inflows. Gold ETF investments also surpassed equity mutual fund inflows for only the second time i"
-    },
-    {
-      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-      "published": "2026-12-10T05:27:47Z",
-      "description": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits."
-    },
-    {
       "title": "Security agency fined Rs 40,000 over theft of copper wires at Gujarat University",
       "source": "The Times of India",
       "url": "https://timesofindia.indiatimes.com/city/ahmedabad/security-agency-fined-rs-40000-over-theft-of-copper-wires-at-gujarat-university/articleshow/136603510.cms",
       "published": "2026-12-09T18:42:44Z",
       "description": "Gujarat University fined its security agency Rs 40,000 after an 18-metre AC copper wire was stolen from the badminton hall; CCTV was non-functional."
-    },
-    {
-      "title": "Adani Enterprises NCD issue: Earn up to 9.25% interest, but should you invest?",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/adani-enterprises-ncd-issue-december-2026-925-percent-interest-yield-review-should-you-invest/article71793107.ece",
-      "published": "2026-12-08T20:14:36Z",
-      "description": "Adani Enterprises’ ₹1,000-crore NCD issue opens December 9, offering yields up to 9.25%. Check interest rates, credit ratings, risks and our investment view."
-    },
-    {
-      "title": "Longer stock market hours could cost you money: The risks of India following Wall Street's 23-hour model",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/longer-stock-market-hours-could-cost-you-money-the-risks-of-india-following-wall-streets-23-hour-model/articleshow/136559627.cms",
-      "published": "2026-12-08T12:31:56Z",
-      "description": "Apparently, Wall Street has discovered the joys of staying up late! But could Dalal Street be the next to lose its bedtime?"
     }
   ],
   "tweets": []
