@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-13 20:42:59 UTC",
+  "updated_at": "2026-12-15 00:06:02 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3730.84,
+      "price_usd": 3660.3,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 43.83,
+      "price_usd": 41.83,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1305.7,
+      "price_usd": 1279.9,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 918.14,
+      "price_usd": 882.24,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.38,
+      "price_usd": 0.36,
       "unit": "USD/吨 mt"
     },
     {
       "code": "aluminum",
       "name": "铝 Aluminum",
-      "price_usd": 0.09,
+      "price_usd": 0.08,
       "unit": "USD/吨 mt"
     },
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.48,
+      "price_usd": 0.47,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "High-security registration plate drive crawls in state, only 56% of vehicles covered",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/pune/high-security-registration-plate-drive-crawls-in-state-only-56-of-vehicles-covered/articleshow/136689232.cms",
-      "published": "2026-12-12T20:12:48Z",
-      "description": "Maharashtra HSRP drive lags: only 56% of eligible vehicles fitted (Pune 28–29%). State plans more agencies/centres and stricter fines for noncompliance."
+      "title": "Price v Shields hopes hit by US fighter's Olympics bid",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/olympics/articles/cxvg2ye92jl0o",
+      "published": "2026-12-13T20:18:16Z",
+      "description": "Five-weight world champion Claressa Shields announces plans to return to US Boxing in a bid for a third Olympic gold medal."
     },
     {
-      "title": "Abandoned and bedridden, little Esha now skates towards a brighter future",
+      "title": "Victoria Beckham’s Hermès obsession takes centre stage as she switches from a £92,000 clutch to a £12,000 Kelly bag",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/abandoned-and-bedridden-little-esha-now-skates-towards-a-brighter-future/articleshow/136689174.cms",
-      "published": "2026-12-12T19:58:45Z",
-      "description": "Abandoned with severe cerebral palsy, 3-year-old Esha now skates and studies after two years of intensive therapy and care at a Lucknow shelter home."
+      "url": "https://timesofindia.indiatimes.com/sports/international-sports/victoria-beckhams-herms-obsession-takes-centre-stage-as-she-switches-from-a-92000-clutch-to-a-12000-kelly-bag/articleshow/136709761.cms",
+      "published": "2026-12-13T20:17:34Z",
+      "description": "Victoria Beckham stepped out at Loulou’s in London wearing an olive green ribbed midi dress, YSL heels and a £12,000 orange Hermès Kelly Cut clutch. The appearance came days after she carried a rare H"
     },
     {
-      "title": "₹2 cr jewellery goes ‘missing’ from bank locker",
+      "title": "Only 10kg LPG cyclinders at market price for new applicants in Kolkata. City now the costliest among the country’s four major metros",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/2-cr-jewellery-goes-missing-from-bank-locker/articleshow/136689170.cms",
-      "published": "2026-12-12T19:58:07Z",
-      "description": "Jewellery worth Rs 2 crore reportedly missing from a private bank locker in Lucknow’s Manak Nagar; police form two teams, check CCTV, records, staff."
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/only-10kg-lpg-cyclinders-at-market-price-for-new-applicants-in-kolkata-city-now-the-costliest-among-the-countrys-four-major-metros/articleshow/136709735.cms",
+      "published": "2026-12-13T20:12:11Z",
+      "description": "Kolkata new LPG connections now get only unsubsidised 10-kg composite cylinders at Rs 1,153 plus Rs 3,000 deposit, making it priciest metro."
     },
     {
-      "title": "SGPGI looks to expand medical research footprint",
+      "title": "Former CM Mamata Banerjee furnishes home proof. Will verify, says CM Suvendu Adhikari",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/sgpgi-looks-to-expand-medical-research-footprint/articleshow/136689156.cms",
-      "published": "2026-12-12T19:56:32Z",
-      "description": "SGPGIMS plans to expand medical research after securing Rs 40 crore+ in grants and publishing 588 papers; showcased 341 posters at its seventh Research Day."
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/former-cm-mamata-banerjee-furnishes-home-proof-will-verify-says-cm-suvendu-adhikari/articleshow/136709754.cms",
+      "published": "2026-12-13T20:12:04Z",
+      "description": "Mamata Banerjee shows property papers for Kalighat home, denies Suvendu Adhikari’s port land encroachment claim; BJP seeks verification under Thika Tenancy Act."
     },
     {
-      "title": "Dhule administration deploys drones to crack down on illegal sand stockpiles from Gujarat",
+      "title": "Kartik’s magical spell helps UP enter quarters",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nashik/dhule-administration-deploys-drones-to-crack-down-on-illegal-sand-stockpiles-from-gujarat/articleshow/136689154.cms",
-      "published": "2026-12-12T19:56:22Z",
-      "description": "Dhule administration launches drone-led drive in four talukas to curb illegal sand mining, cross-border Gujarat sand movement, and mineral stockpiles."
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/kartiks-magical-spell-helps-up-enter-quarters/articleshow/136709513.cms",
+      "published": "2026-12-13T20:02:47Z",
+      "description": "Kartik Yadav’s 4/18 sparks Uttar Pradesh’s five-wicket win over Hyderabad, sealing quarter-final spot in U-23 Men’s State A T20 Trophy."
     },
     {
-      "title": "Mamata, Trinamool MLA Kunal Ghosh face egg attacks near former CM’s Kalighat home; case lodged against her and others for unlawful assembly, public nuisance",
+      "title": "Man awarded life term for murder, hiding body in pit",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/mamata-trinamool-mla-kunal-ghosh-face-egg-attacks-near-former-cms-kalighat-home-case-lodged-against-her-and-others-for-unlawful-assembly-public-nuisance/articleshow/136689152.cms",
-      "published": "2026-12-12T19:56:13Z",
-      "description": "Mamata Banerjee stopped by Kolkata Police and BJP supporters in south Kolkata; eggs and stones thrown. Case filed; Calcutta HC petition alleges unlawful restraint."
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/man-awarded-life-term-for-murder-hiding-body-in-pit/articleshow/136709674.cms",
+      "published": "2026-12-13T20:01:48Z",
+      "description": "Kushinagar court sentences Surjeet Pandey to life for murdering youth Rashid and burying body in cowshed pit; second accused acquitted for lack of evidence."
     },
     {
-      "title": "KGMU to launch tele-ICU services for trauma patients",
+      "title": "Truck driver acquitted in 27-yr-old accident case",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/kgmu-to-launch-tele-icu-services-for-trauma-patients/articleshow/136689150.cms",
-      "published": "2026-12-12T19:56:06Z",
-      "description": "KGMU to launch tele-ICU services for critically injured trauma patients, helping districts bridge skill gaps, cut treatment delays and ease Lucknow hospital load."
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/truck-driver-acquitted-in-27-yr-old-accident-case/articleshow/136709670.cms",
+      "published": "2026-12-13T20:01:32Z",
+      "description": "Balrampur court acquits truck driver in 27-year-old fatal accident case, citing inconsistent witness testimony and failure to prove vehicle/driver identity."
     },
     {
-      "title": "Vandalur tiger: Three reasons why GFD 22 is still on the loose",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/vandalur-tiger-three-reasons-why-gfd-22-is-still-on-the-loose/articleshow/136689068.cms",
-      "published": "2026-12-12T19:44:26Z",
-      "description": "Vandalur tiger GFD-22 still at large after 8 days despite 300 personnel, drones and elephants; officials cite dense thickets, limited equipment and the tiger’s wary nature."
+      "title": "Gold and silver hit key downside targets, but prices may fall further: Key support levels investors should watch",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-hit-key-downside-targets-but-prices-may-fall-further-key-support-levels-investors-should-watch-11797167086839.html",
+      "published": "2026-12-13T13:47:15Z",
+      "description": "Gold and silver have reached key downside targets but their recovery remains fragile. Technical analysis flags $3,679 support for gold and $4,316 for silver, with further declines possible if these le"
     },
     {
-      "title": "Brick-bamboo stick attack on Abhishek Banerjee’s motorcade during his first visit to his constituency after the announcement of assembly election results",
+      "title": "Madhya Pradesh to recruit for 1 lakh government posts in 2027, hold MPPSC exams twice a year and observe 2028 as Year of Women, CM Mohan Yadav announces on completing 3 years in office",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/brick-bamboo-stick-attack-on-abhishek-banerjees-motorcade-during-his-first-visit-to-his-constituency-after-the-announcement-of-assembly-election-results/articleshow/136689058.cms",
-      "published": "2026-12-12T19:43:59Z",
-      "description": "Brick-bamboo stick attack on Abhishek Banerjee’s motorcade during his first visit to his constituency after the announcement of assembly election results"
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-to-recruit-for-1-lakh-government-posts-in-2027-hold-mppsc-exams-twice-a-year-and-observe-2028-as-year-of-women-cm-mohan-yadav-announces-on-completing-3-years-in-office/articleshow/136697766.cms",
+      "published": "2026-12-13T09:18:50Z",
+      "description": "Madhya Pradesh will launch a recruitment drive for one lakh government posts in 2027, chief minister Mohan Yadav announced while outlining his government's priorities. He said MPPSC exams will be held"
     },
     {
-      "title": "AAP MP seeks UP CEO’s reply on large-scale voter additions",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/aap-mp-seeks-up-ceos-reply-on-large-scale-voter-additions/articleshow/136689056.cms",
-      "published": "2026-12-12T19:43:20Z",
-      "description": "AAP MP Sanjay Singh asks UP CEO to clarify surge in voter roll additions, alleging duplicates and missing addresses; seeks Form-9 booth-wise data and scrutiny."
+      "title": "India-Canada trade pact: GJEPC eyes USD 2 billion gems, jewellery exports in next 3 years",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/india-canada-trade-pact-gjepc-eyes-usd-2-billion-gems-jewellery-exports-in-next-3-years/articleshow/136697817.cms",
+      "published": "2026-12-13T09:17:27Z",
+      "description": "CEPA is expected to give Indian gem and jewellery exporters duty-free access to Canada's market. GJEPC targets USD 2 billion direct exports over three years, versus 2025-26's USD 380.46 million. Expor"
     }
   ],
   "tweets": []
