@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-15 00:06:02 UTC",
+  "updated_at": "2026-12-16 01:47:40 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3660.3,
+      "price_usd": 3679.45,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 41.83,
+      "price_usd": 42.19,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1279.9,
+      "price_usd": 1293.18,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 882.24,
+      "price_usd": 888.07,
       "unit": "USD/盎司 oz"
     },
     {
@@ -46,7 +46,7 @@
     {
       "code": "zinc",
       "name": "锌 Zinc",
-      "price_usd": 0.11,
+      "price_usd": 0.1,
       "unit": "USD/吨 mt"
     },
     {
@@ -70,66 +70,59 @@
     {
       "code": "lme_copper",
       "name": "LME铜 Copper 3M",
-      "price_usd": 0.38,
+      "price_usd": 0.36,
       "unit": "USD/吨 mt"
     }
   ],
   "news": [
     {
-      "title": "Price v Shields hopes hit by US fighter's Olympics bid",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/olympics/articles/cxvg2ye92jl0o",
-      "published": "2026-12-13T20:18:16Z",
-      "description": "Five-weight world champion Claressa Shields announces plans to return to US Boxing in a bid for a third Olympic gold medal."
+      "title": "Jaishankar calls US-India trade deal 'momentous,' highlights safeguards for sensitive sectors",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/news/economy/foreign-trade/jaishankar-calls-us-india-trade-deal-momentous-highlights-safeguards-for-sensitive-sectors/articleshow/136743910.cms",
+      "published": "2026-12-15T01:34:40Z",
+      "description": "India and the United States concluded interim trade negotiations in Miami, advancing bilateral economic relations. Jaishankar said the agreement would expand exports, support farmers, create jobs, and"
     },
     {
-      "title": "Victoria Beckham’s Hermès obsession takes centre stage as she switches from a £92,000 clutch to a £12,000 Kelly bag",
+      "title": "Dr. Copper Is Flashing a Global Recession Warning",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Metals/Commodities/Dr-Copper-Is-Flashing-a-Global-Recession-Warning.html",
+      "published": "2026-12-14T19:00:00Z",
+      "description": "Investors frequently refer to copper as Dr. Copper, the metal with a Ph.D. in economics. That's because movements in its price often closely track overall economic activity. And, that's because the me"
+    },
+    {
+      "title": "Iran war, AI bubble and petrodollar's decline: Is US dollar supremacy nearing its end?",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/opinion/et-commentary/iran-war-ai-bubble-and-petrodollars-decline-is-us-dollar-supremacy-nearing-its-end/articleshow/136736563.cms",
+      "published": "2026-12-14T17:36:15Z",
+      "description": "Military setbacks, inflation and AI investment may reduce dollar influence, the article says, over time. Gulf states may reconsider security ties and oil transactions as confidence in Washington decli"
+    },
+    {
+      "title": "Why tangible assets are becoming more appealing to investors",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/why-tangible-assets-becoming-more-appealing-investors/",
+      "published": "2026-12-14T16:23:00Z",
+      "description": "Physical assets are drawing renewed interest from investors looking to protect and diversify their wealth, but why?"
+    },
+    {
+      "title": "Should you add gold to your portfolio in 2027?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+      "published": "2026-12-14T14:01:20Z",
+      "description": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios."
+    },
+    {
+      "title": "Gold price prediction today: What's the gold outlook for December 14, 2026 week?",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/sports/international-sports/victoria-beckhams-herms-obsession-takes-centre-stage-as-she-switches-from-a-92000-clutch-to-a-12000-kelly-bag/articleshow/136709761.cms",
-      "published": "2026-12-13T20:17:34Z",
-      "description": "Victoria Beckham stepped out at Loulou’s in London wearing an olive green ribbed midi dress, YSL heels and a £12,000 orange Hermès Kelly Cut clutch. The appearance came days after she carried a rare H"
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-december-14-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/136717593.cms",
+      "published": "2026-12-14T07:43:38Z",
+      "description": "Gold price prediction today: Gold is attempting to extend its recovery after the sharp November correction. The daily chart shows an improvement in short-term momentum, with prices recovering above th"
     },
     {
-      "title": "Only 10kg LPG cyclinders at market price for new applicants in Kolkata. City now the costliest among the country’s four major metros",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/only-10kg-lpg-cyclinders-at-market-price-for-new-applicants-in-kolkata-city-now-the-costliest-among-the-countrys-four-major-metros/articleshow/136709735.cms",
-      "published": "2026-12-13T20:12:11Z",
-      "description": "Kolkata new LPG connections now get only unsubsidised 10-kg composite cylinders at Rs 1,153 plus Rs 3,000 deposit, making it priciest metro."
-    },
-    {
-      "title": "Former CM Mamata Banerjee furnishes home proof. Will verify, says CM Suvendu Adhikari",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/former-cm-mamata-banerjee-furnishes-home-proof-will-verify-says-cm-suvendu-adhikari/articleshow/136709754.cms",
-      "published": "2026-12-13T20:12:04Z",
-      "description": "Mamata Banerjee shows property papers for Kalighat home, denies Suvendu Adhikari’s port land encroachment claim; BJP seeks verification under Thika Tenancy Act."
-    },
-    {
-      "title": "Kartik’s magical spell helps UP enter quarters",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/kartiks-magical-spell-helps-up-enter-quarters/articleshow/136709513.cms",
-      "published": "2026-12-13T20:02:47Z",
-      "description": "Kartik Yadav’s 4/18 sparks Uttar Pradesh’s five-wicket win over Hyderabad, sealing quarter-final spot in U-23 Men’s State A T20 Trophy."
-    },
-    {
-      "title": "Man awarded life term for murder, hiding body in pit",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/man-awarded-life-term-for-murder-hiding-body-in-pit/articleshow/136709674.cms",
-      "published": "2026-12-13T20:01:48Z",
-      "description": "Kushinagar court sentences Surjeet Pandey to life for murdering youth Rashid and burying body in cowshed pit; second accused acquitted for lack of evidence."
-    },
-    {
-      "title": "Truck driver acquitted in 27-yr-old accident case",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/truck-driver-acquitted-in-27-yr-old-accident-case/articleshow/136709670.cms",
-      "published": "2026-12-13T20:01:32Z",
-      "description": "Balrampur court acquits truck driver in 27-year-old fatal accident case, citing inconsistent witness testimony and failure to prove vehicle/driver identity."
-    },
-    {
-      "title": "Gold and silver hit key downside targets, but prices may fall further: Key support levels investors should watch",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-hit-key-downside-targets-but-prices-may-fall-further-key-support-levels-investors-should-watch-11797167086839.html",
-      "published": "2026-12-13T13:47:15Z",
-      "description": "Gold and silver have reached key downside targets but their recovery remains fragile. Technical analysis flags $3,679 support for gold and $4,316 for silver, with further declines possible if these le"
+      "title": "Silver leads bullion slide as Fed outlook weighs",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece",
+      "published": "2026-12-14T07:30:47Z",
+      "description": "Silver leads bullion slide as Fed outlook weighs; MCX prices fall amid rate-hike expectations and strong dollar."
     },
     {
       "title": "Madhya Pradesh to recruit for 1 lakh government posts in 2027, hold MPPSC exams twice a year and observe 2028 as Year of Women, CM Mohan Yadav announces on completing 3 years in office",
@@ -139,11 +132,18 @@
       "description": "Madhya Pradesh will launch a recruitment drive for one lakh government posts in 2027, chief minister Mohan Yadav announced while outlining his government's priorities. He said MPPSC exams will be held"
     },
     {
-      "title": "India-Canada trade pact: GJEPC eyes USD 2 billion gems, jewellery exports in next 3 years",
+      "title": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/india-canada-trade-pact-gjepc-eyes-usd-2-billion-gems-jewellery-exports-in-next-3-years/articleshow/136697817.cms",
-      "published": "2026-12-13T09:17:27Z",
-      "description": "CEPA is expected to give Indian gem and jewellery exporters duty-free access to Canada's market. GJEPC targets USD 2 billion direct exports over three years, versus 2025-26's USD 380.46 million. Expor"
+      "url": "https://m.economictimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms",
+      "published": "2026-12-13T01:21:24Z",
+      "description": "India and Canada announced that negotiations on their trade pact had concluded on December 12, 2026. The pact is expected to be signed and implemented in 2027, after legal review of its negotiated tex"
+    },
+    {
+      "title": "Ganjam’s ‘brass fish’ craftsman Pramod Moharana wins National Handicrafts Award",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/ganjams-brass-fish-craftsman-pramod-moharana-wins-national-handicrafts-award/articleshow/136681290.cms",
+      "published": "2026-12-12T12:58:12Z",
+      "description": "Ganjam artisan Pramod Moharana wins National Handicrafts Award 2025 for Belaguntha flexible brass fish craft; honoured at Handicrafts Week 2026."
     }
   ],
   "tweets": []
