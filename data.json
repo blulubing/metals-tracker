@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-16 01:47:40 UTC",
+  "updated_at": "2026-12-16 16:33:38 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3679.45,
+      "price_usd": 3618.2,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 42.19,
+      "price_usd": 41.51,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1293.18,
+      "price_usd": 1269.28,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 888.07,
+      "price_usd": 870.51,
       "unit": "USD/盎司 oz"
     },
     {
@@ -40,13 +40,13 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.47,
+      "price_usd": 0.46,
       "unit": "USD/吨 mt"
     },
     {
       "code": "zinc",
       "name": "锌 Zinc",
-      "price_usd": 0.1,
+      "price_usd": 0.11,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Jaishankar calls US-India trade deal 'momentous,' highlights safeguards for sensitive sectors",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/economy/foreign-trade/jaishankar-calls-us-india-trade-deal-momentous-highlights-safeguards-for-sensitive-sectors/articleshow/136743910.cms",
-      "published": "2026-12-15T01:34:40Z",
-      "description": "India and the United States concluded interim trade negotiations in Miami, advancing bilateral economic relations. Jaishankar said the agreement would expand exports, support farmers, create jobs, and"
-    },
-    {
-      "title": "Dr. Copper Is Flashing a Global Recession Warning",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Metals/Commodities/Dr-Copper-Is-Flashing-a-Global-Recession-Warning.html",
-      "published": "2026-12-14T19:00:00Z",
-      "description": "Investors frequently refer to copper as Dr. Copper, the metal with a Ph.D. in economics. That's because movements in its price often closely track overall economic activity. And, that's because the me"
-    },
-    {
-      "title": "Iran war, AI bubble and petrodollar's decline: Is US dollar supremacy nearing its end?",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/opinion/et-commentary/iran-war-ai-bubble-and-petrodollars-decline-is-us-dollar-supremacy-nearing-its-end/articleshow/136736563.cms",
-      "published": "2026-12-14T17:36:15Z",
-      "description": "Military setbacks, inflation and AI investment may reduce dollar influence, the article says, over time. Gulf states may reconsider security ties and oil transactions as confidence in Washington decli"
-    },
-    {
-      "title": "Why tangible assets are becoming more appealing to investors",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/why-tangible-assets-becoming-more-appealing-investors/",
-      "published": "2026-12-14T16:23:00Z",
-      "description": "Physical assets are drawing renewed interest from investors looking to protect and diversify their wealth, but why?"
-    },
-    {
-      "title": "Should you add gold to your portfolio in 2027?",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-      "published": "2026-12-14T14:01:20Z",
-      "description": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios."
-    },
-    {
-      "title": "Gold price prediction today: What's the gold outlook for December 14, 2026 week?",
+      "title": "Gehlot rates Raj BJP govt 3 out of 10 for three years’ performance",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-december-14-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/136717593.cms",
-      "published": "2026-12-14T07:43:38Z",
-      "description": "Gold price prediction today: Gold is attempting to extend its recovery after the sharp November correction. The daily chart shows an improvement in short-term momentum, with prices recovering above th"
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/gehlot-rates-raj-bjp-govt-3-out-of-10-for-three-years-performance/articleshow/136765783.cms",
+      "published": "2026-12-15T16:32:00Z",
+      "description": "Ashok Gehlot rates Rajasthan BJP govt 3/10 after three years; Congress cites panchayat poll loss, law and order, water diversion and fertiliser shortages."
     },
     {
-      "title": "Silver leads bullion slide as Fed outlook weighs",
+      "title": "Heated exchanges mar PMC meet; civic agenda takes a back seat",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/patna/heated-exchanges-mar-pmc-meet-civic-agenda-takes-a-back-seat/articleshow/136765731.cms",
+      "published": "2026-12-15T16:30:09Z",
+      "description": "Heated exchanges disrupted Patna Municipal Corporation’s 14th General Board meet over an MLC representative’s presence. Five proposals passed, including AI waste monitoring."
+    },
+    {
+      "title": "IMD warns El Niño to persist until May, raising heatwave risk",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/imd-warns-el-nio-to-persist-until-may-raising-heatwave-risk/articleshow/136765724.cms",
+      "published": "2026-12-15T16:29:57Z",
+      "description": "IMD says El Niño may persist until May 2027, increasing March–May heatwave risk in India, while ENSO-neutral by June could support normal monsoon rains."
+    },
+    {
+      "title": "CNG gets costlier in Lucknow and Agra at Rs 111 per kg, with petrol at Rs 102 and diesel at Rs 96 per litre in Lucknow — check the price per unit and per km before you fill up",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/cng-gets-costlier-in-lucknow-and-agra-at-rs-111-per-kg-with-petrol-at-rs-102-and-diesel-at-rs-96-per-litre-in-lucknow-check-the-price-per-unit-and-per-km-before-you-fill-up/articleshow/136765330.cms",
+      "published": "2026-12-15T16:25:53Z",
+      "description": "CNG prices in Uttar Pradesh districts will rise by one rupee per kilogram from Wednesday. Rs 111 will apply in Lucknow and Agra, and Rs 108 or Rs 109 elsewhere. The revised prices take effect at 6am W"
+    },
+    {
+      "title": "Minister launches e-cart vending plan for hawkers",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/minister-launches-e-cart-vending-plan-for-hawkers/articleshow/136765593.cms",
+      "published": "2026-12-15T16:25:32Z",
+      "description": "West Bengal unveils PM SVANidhi plan to convert e-rickshaws into mobile vending e-carts, create vending zones, clear footpaths, and add charging stations."
+    },
+    {
+      "title": "4 armed men hold family hostage, rob gold ornaments worth Rs 10L in Kendrapada district",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/4-armed-men-hold-family-hostage-rob-gold-ornaments-worth-rs-10l-in-kendrapada-district/articleshow/136765577.cms",
+      "published": "2026-12-15T16:25:08Z",
+      "description": "Four armed, masked men held a Kendrapada family hostage for 2 hours, assaulted them and robbed gold ornaments worth Rs 10 lakh; police probe underway."
+    },
+    {
+      "title": "Tired of waiting at home, five of missing Sundargarh miner’s family reach blast site in Bengal",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/tired-of-waiting-at-home-five-of-missing-sundargarh-miners-family-reach-blast-site-in-bengal/articleshow/136765529.cms",
+      "published": "2026-12-15T16:22:53Z",
+      "description": "Five relatives of missing Sundargarh miner Krushna Kishan reached ECL Chinakuri mine in Kulti after a blast, but still have no update on his fate."
+    },
+    {
+      "title": "Munger to get state’s first forestry university: CM",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/patna/munger-to-get-states-first-forestry-university-cm/articleshow/136765511.cms",
+      "published": "2026-12-15T16:22:02Z",
+      "description": "Bihar CM Samrat Choudhary announces state’s first forestry university in Munger, launches Rs700 crore projects incl. water supply, irrigation and tourism."
+    },
+    {
+      "title": "Bengal mine blast: NDRF identifies 4 bodies after level 28; Army team and Australian expert to join rescue efforts",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/bengal-mine-blast-ndrf-identifies-4-bodies-after-level-28-army-team-and-australian-expert-to-join-rescue-efforts/articleshow/136765016.cms",
+      "published": "2026-12-15T16:21:42Z",
+      "description": "West Bengal Chief Minister Suvendu Adhikari on Tuesday said four bodies have been located inside the blast-hit coal mine in Asansol, adding that the Indian Army has been called in to join rescue opera"
+    },
+    {
+      "title": "Kotak Neo sees Nifty 50 at 28,980 by December 2027 on earnings recovery",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece",
-      "published": "2026-12-14T07:30:47Z",
-      "description": "Silver leads bullion slide as Fed outlook weighs; MCX prices fall amid rate-hike expectations and strong dollar."
-    },
-    {
-      "title": "Madhya Pradesh to recruit for 1 lakh government posts in 2027, hold MPPSC exams twice a year and observe 2028 as Year of Women, CM Mohan Yadav announces on completing 3 years in office",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradesh-to-recruit-for-1-lakh-government-posts-in-2027-hold-mppsc-exams-twice-a-year-and-observe-2028-as-year-of-women-cm-mohan-yadav-announces-on-completing-3-years-in-office/articleshow/136697766.cms",
-      "published": "2026-12-13T09:18:50Z",
-      "description": "Madhya Pradesh will launch a recruitment drive for one lakh government posts in 2027, chief minister Mohan Yadav announced while outlining his government's priorities. He said MPPSC exams will be held"
-    },
-    {
-      "title": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms",
-      "published": "2026-12-13T01:21:24Z",
-      "description": "India and Canada announced that negotiations on their trade pact had concluded on December 12, 2026. The pact is expected to be signed and implemented in 2027, after legal review of its negotiated tex"
-    },
-    {
-      "title": "Ganjam’s ‘brass fish’ craftsman Pramod Moharana wins National Handicrafts Award",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/ganjams-brass-fish-craftsman-pramod-moharana-wins-national-handicrafts-award/articleshow/136681290.cms",
-      "published": "2026-12-12T12:58:12Z",
-      "description": "Ganjam artisan Pramod Moharana wins National Handicrafts Award 2025 for Belaguntha flexible brass fish craft; honoured at Handicrafts Week 2026."
+      "url": "https://www.thehindubusinessline.com/markets/kotak-neo-sees-nifty-50-at-28980-by-december-2027-on-earnings-recovery/article71818405.ece",
+      "published": "2026-12-15T13:55:14Z",
+      "description": "Brokerage expects Nifty companies’ profits to grow 17 per cent in FY27 and 14 per cent in each of the next two years"
     }
   ],
   "tweets": []
