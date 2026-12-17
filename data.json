@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-16 16:33:38 UTC",
+  "updated_at": "2026-12-17 12:11:34 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3618.2,
+      "price_usd": 3681.34,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 41.51,
+      "price_usd": 43.27,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1269.28,
+      "price_usd": 1316.4,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 870.51,
+      "price_usd": 912.55,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.36,
+      "price_usd": 0.38,
       "unit": "USD/吨 mt"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.46,
+      "price_usd": 0.47,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,67 +76,46 @@
   ],
   "news": [
     {
-      "title": "Gehlot rates Raj BJP govt 3 out of 10 for three years’ performance",
+      "title": "Bihar plans drive to ensure birth, death registration within 21 days",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/jaipur/gehlot-rates-raj-bjp-govt-3-out-of-10-for-three-years-performance/articleshow/136765783.cms",
-      "published": "2026-12-15T16:32:00Z",
-      "description": "Ashok Gehlot rates Rajasthan BJP govt 3/10 after three years; Congress cites panchayat poll loss, law and order, water diversion and fertiliser shortages."
+      "url": "https://timesofindia.indiatimes.com/city/patna/govt-to-streamline-birth-death-registration-across-state/articleshow/136789972.cms",
+      "published": "2026-12-16T11:59:47Z",
+      "description": "Bihar govt plans drive to ensure all births and deaths are registered within 21 days, fixing accountability and involving health, panchayat and urban bodies."
     },
     {
-      "title": "Heated exchanges mar PMC meet; civic agenda takes a back seat",
+      "title": "Punjab Congress leader shot dead: Alto car and Pulsar bike followed Kamal Kishor's Fortuner SUV, KC Venugopal flags police warning, questions security failure; top developments",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/heated-exchanges-mar-pmc-meet-civic-agenda-takes-a-back-seat/articleshow/136765731.cms",
-      "published": "2026-12-15T16:30:09Z",
-      "description": "Heated exchanges disrupted Patna Municipal Corporation’s 14th General Board meet over an MLC representative’s presence. Five proposals passed, including AI waste monitoring."
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/punjab-congress-leader-shot-dead-alto-car-and-pulsar-bike-followed-kamal-kishors-fortuner-suv-kc-venugopal-flags-police-warning-questions-security-failure-top-developments/articleshow/136789293.cms",
+      "published": "2026-12-16T11:55:07Z",
+      "description": "Kamal Kishore Sharma, Mohali Congress district president, was shot dead near Congress Bhawan in Chandigarh. Two assailants allegedly fired from an Alto as he drove toward the building, hitting him in "
     },
     {
-      "title": "IMD warns El Niño to persist until May, raising heatwave risk",
+      "title": "Karachi burned for days: 55 years on, Odisha veterans recall 1971 war",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/delhi/imd-warns-el-nio-to-persist-until-may-raising-heatwave-risk/articleshow/136765724.cms",
-      "published": "2026-12-15T16:29:57Z",
-      "description": "IMD says El Niño may persist until May 2027, increasing March–May heatwave risk in India, while ENSO-neutral by June could support normal monsoon rains."
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/karachi-burned-for-days-55-years-on-odisha-veterans-recall-1971-war/articleshow/136789530.cms",
+      "published": "2026-12-16T11:47:08Z",
+      "description": "Odisha’s Kendrapada 1971 war veterans recall Operation Trident’s Karachi port strike and Army bridge-building, battles and Mukti Bahini support on Vijay Diwas."
     },
     {
-      "title": "CNG gets costlier in Lucknow and Agra at Rs 111 per kg, with petrol at Rs 102 and diesel at Rs 96 per litre in Lucknow — check the price per unit and per km before you fill up",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/cng-gets-costlier-in-lucknow-and-agra-at-rs-111-per-kg-with-petrol-at-rs-102-and-diesel-at-rs-96-per-litre-in-lucknow-check-the-price-per-unit-and-per-km-before-you-fill-up/articleshow/136765330.cms",
-      "published": "2026-12-15T16:25:53Z",
-      "description": "CNG prices in Uttar Pradesh districts will rise by one rupee per kilogram from Wednesday. Rs 111 will apply in Lucknow and Agra, and Rs 108 or Rs 109 elsewhere. The revised prices take effect at 6am W"
+      "title": "Sensex today | Stock Market Highlights: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece",
+      "published": "2026-12-16T10:49:34Z",
+      "description": "Sensex, Nifty, Share Prices Highlights: Indian shares declined on Wednesday as the possibility ​of tighter US monetary policy in 2027 fuelled caution among ‌global investors, while concerns regarding "
     },
     {
-      "title": "Minister launches e-cart vending plan for hawkers",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/minister-launches-e-cart-vending-plan-for-hawkers/articleshow/136765593.cms",
-      "published": "2026-12-15T16:25:32Z",
-      "description": "West Bengal unveils PM SVANidhi plan to convert e-rickshaws into mobile vending e-carts, create vending zones, clear footpaths, and add charging stations."
+      "title": "Gold prices struggle to recover as Fed rate-hike risks loom: Will they touch ₹1.30 lakh again? Here's what experts say",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-struggle-to-recover-as-fed-rate-hike-risks-loom-will-they-touch-1-30-lakh-again-heres-what-experts-say-11797401224316.html",
+      "published": "2026-12-16T07:27:07Z",
+      "description": "Gold prices remain under pressure amid expectations of further US Fed rate hikes, a strong dollar and elevated bond yields. Experts explain the key factors driving the decline, upcoming triggers and i"
     },
     {
-      "title": "4 armed men hold family hostage, rob gold ornaments worth Rs 10L in Kendrapada district",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/4-armed-men-hold-family-hostage-rob-gold-ornaments-worth-rs-10l-in-kendrapada-district/articleshow/136765577.cms",
-      "published": "2026-12-15T16:25:08Z",
-      "description": "Four armed, masked men held a Kendrapada family hostage for 2 hours, assaulted them and robbed gold ornaments worth Rs 10 lakh; police probe underway."
-    },
-    {
-      "title": "Tired of waiting at home, five of missing Sundargarh miner’s family reach blast site in Bengal",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/tired-of-waiting-at-home-five-of-missing-sundargarh-miners-family-reach-blast-site-in-bengal/articleshow/136765529.cms",
-      "published": "2026-12-15T16:22:53Z",
-      "description": "Five relatives of missing Sundargarh miner Krushna Kishan reached ECL Chinakuri mine in Kulti after a blast, but still have no update on his fate."
-    },
-    {
-      "title": "Munger to get state’s first forestry university: CM",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/munger-to-get-states-first-forestry-university-cm/articleshow/136765511.cms",
-      "published": "2026-12-15T16:22:02Z",
-      "description": "Bihar CM Samrat Choudhary announces state’s first forestry university in Munger, launches Rs700 crore projects incl. water supply, irrigation and tourism."
-    },
-    {
-      "title": "Bengal mine blast: NDRF identifies 4 bodies after level 28; Army team and Australian expert to join rescue efforts",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/bengal-mine-blast-ndrf-identifies-4-bodies-after-level-28-army-team-and-australian-expert-to-join-rescue-efforts/articleshow/136765016.cms",
-      "published": "2026-12-15T16:21:42Z",
-      "description": "West Bengal Chief Minister Suvendu Adhikari on Tuesday said four bodies have been located inside the blast-hit coal mine in Asansol, adding that the Indian Army has been called in to join rescue opera"
+      "title": "Why are investors pouring money into gold and silver ETFs?",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/mf/analysis/gold-silver-etfs-opportunity-or-risk-after-price-correction/articleshow/136773510.cms",
+      "published": "2026-12-16T00:05:59Z",
+      "description": "Gold and silver ETFs attracted Rs 18,355 crore in November, exceeding inflows into active equity funds. They let investors access metal prices without purchasing or storing physical bullion. However, "
     },
     {
       "title": "Kotak Neo sees Nifty 50 at 28,980 by December 2027 on earnings recovery",
@@ -144,6 +123,27 @@
       "url": "https://www.thehindubusinessline.com/markets/kotak-neo-sees-nifty-50-at-28980-by-december-2027-on-earnings-recovery/article71818405.ece",
       "published": "2026-12-15T13:55:14Z",
       "description": "Brokerage expects Nifty companies’ profits to grow 17 per cent in FY27 and 14 per cent in each of the next two years"
+    },
+    {
+      "title": "Should you invest in gold in 2027? 3 things to consider now",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/should-you-invest-in-gold-in-2027/",
+      "published": "2026-12-15T13:48:02Z",
+      "description": "Investing in gold for the new year could make a lot of sense. Here are three things to consider right now."
+    },
+    {
+      "title": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms",
+      "published": "2026-12-15T12:55:07Z",
+      "description": "The US Federal Reserve’s 25-basis-point rate hike and signal of two further increases in 2027 reinforce its inflation-fighting stance. Higher-for-longer rates could strengthen the dollar, lift bond yi"
+    },
+    {
+      "title": "Broker’s call: MCX (Buy)",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/brokers-call-mcx-buy/article71817792.ece",
+      "published": "2026-12-15T11:41:53Z",
+      "description": "MCX poised for growth with regulatory triggers, higher liquidity, and a Buy call targeting ₹5,150 from JM Financial."
     }
   ],
   "tweets": []
