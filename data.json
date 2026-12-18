@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-17 12:11:34 UTC",
+  "updated_at": "2026-12-18 11:50:41 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3681.34,
+      "price_usd": 3648.42,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 43.27,
+      "price_usd": 42.52,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1316.4,
+      "price_usd": 1304.05,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 912.55,
+      "price_usd": 906.7,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.38,
+      "price_usd": 0.37,
       "unit": "USD/吨 mt"
     },
     {
@@ -70,80 +70,80 @@
     {
       "code": "lme_copper",
       "name": "LME铜 Copper 3M",
-      "price_usd": 0.36,
+      "price_usd": 0.37,
       "unit": "USD/吨 mt"
     }
   ],
   "news": [
     {
-      "title": "Bihar plans drive to ensure birth, death registration within 21 days",
+      "title": "Mumbai tenants stuck with stalled redevelopment may soon get a way out, if no proposal is filed within a year of demolition, at least 70% can form a housing society and seek approval directly, without the owner's consent",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/patna/govt-to-streamline-birth-death-registration-across-state/articleshow/136789972.cms",
-      "published": "2026-12-16T11:59:47Z",
-      "description": "Bihar govt plans drive to ensure all births and deaths are registered within 21 days, fixing accountability and involving health, panchayat and urban bodies."
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-tenants-stuck-with-stalled-redevelopment-may-soon-get-a-way-out-if-no-proposal-is-filed-within-a-year-of-demolition-at-least-70-can-form-a-housing-society-and-seek-approval-directly-without-the-owners-consent/articleshow/136819451.cms",
+      "published": "2026-12-17T11:33:27Z",
+      "description": "The proposed Maharashtra amendment would require landlords to rehabilitate tenants in C-1 buildings after demolition. Responsibility would pass to purchasers or developers, with plans due within one y"
     },
     {
-      "title": "Punjab Congress leader shot dead: Alto car and Pulsar bike followed Kamal Kishor's Fortuner SUV, KC Venugopal flags police warning, questions security failure; top developments",
+      "title": "Tamil Nadu eyeing to regain top spot in renewable energy, targeting to be power surplus state by 2029 by taking these measures",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/chandigarh/punjab-congress-leader-shot-dead-alto-car-and-pulsar-bike-followed-kamal-kishors-fortuner-suv-kc-venugopal-flags-police-warning-questions-security-failure-top-developments/articleshow/136789293.cms",
-      "published": "2026-12-16T11:55:07Z",
-      "description": "Kamal Kishore Sharma, Mohali Congress district president, was shot dead near Congress Bhawan in Chandigarh. Two assailants allegedly fired from an Alto as he drove toward the building, hitting him in "
+      "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-eyeing-to-regain-top-spot-in-renewable-energy-targeting-to-be-power-surplus-state-by-2029-by-taking-these-measures/articleshow/136819149.cms",
+      "published": "2026-12-17T11:20:18Z",
+      "description": "CHENNAI: Tamil Nadu is working on a series of measures to regain its position as a leading renewable energy state and achieve power surplus by 2029."
     },
     {
-      "title": "Karachi burned for days: 55 years on, Odisha veterans recall 1971 war",
+      "title": "Madhya Pradesh's Tikamgarh did not build a new water network, it found the old one: How clearing 71 encroachments and restoring nearly 10km of forgotten channels has earned the district National Water Award",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/karachi-burned-for-days-55-years-on-odisha-veterans-recall-1971-war/articleshow/136789530.cms",
-      "published": "2026-12-16T11:47:08Z",
-      "description": "Odisha’s Kendrapada 1971 war veterans recall Operation Trident’s Karachi port strike and Army bridge-building, battles and Mukti Bahini support on Vijay Diwas."
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradeshs-tikamgarh-did-not-build-a-new-water-network-it-found-the-old-one-how-clearing-71-encroachments-and-restoring-nearly-10km-of-forgotten-channels-has-earned-the-district-national-water-award/articleshow/136817497.cms",
+      "published": "2026-12-17T10:36:20Z",
+      "description": "Once buried under silt and encroachments, Tikamgarh’s historic water channels are flowing again. See then-and-now photos of how the dry Bundelkhand district restored nearly 10 km of links to Chandeli "
     },
     {
-      "title": "Sensex today | Stock Market Highlights: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece",
-      "published": "2026-12-16T10:49:34Z",
-      "description": "Sensex, Nifty, Share Prices Highlights: Indian shares declined on Wednesday as the possibility ​of tighter US monetary policy in 2027 fuelled caution among ‌global investors, while concerns regarding "
+      "title": "Money sent home by overseas Indians set to surge 16% to $175bn in 2026",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/money-sent-home-by-overseas-indians-set-to-surge-16-to-175bn-in-2026/articleshow/136817930.cms",
+      "published": "2026-12-17T10:34:32Z",
+      "description": "The amount is likely to increase further to $194 billion in 2027, according to a report by Ratha Global, a US-based firm founded by Odisha-born economist Dilip Ratha, a former lead economist with the "
     },
     {
-      "title": "Gold prices struggle to recover as Fed rate-hike risks loom: Will they touch ₹1.30 lakh again? Here's what experts say",
+      "title": "6,600km on foot to protect 40-plus tigers: MP forest staff turn power-line patrols into conservation mission",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/6600km-on-foot-to-protect-40-plus-tigers-mp-forest-staff-turn-power-line-patrols-into-conservation-mission/articleshow/136817361.cms",
+      "published": "2026-12-17T10:16:11Z",
+      "description": "South Balaghat forest teams have patrolled power-line corridors for 6,595 kilometres across ten ranges in 37 days. They searched for illegal electric traps and hazardous infrastructure that could kill"
+    },
+    {
+      "title": "Bengaluru doctors urge men with family history of prostate cancer to consider PSA test from 45 and every man over 50 to know his baseline, as American Cancer Society revises its screening guidelines",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-doctors-urge-men-with-family-history-of-prostate-cancer-to-consider-psa-test-from-45-and-every-man-over-50-to-know-his-baseline-as-american-cancer-society-revises-its-screening-guidelines/articleshow/136816091.cms",
+      "published": "2026-12-17T09:45:21Z",
+      "description": "Doctors in Bengaluru are urging men with risk factors, especially a family history of prostate cancer, to consider screening from age 45, after the American Cancer Society revised its guidelines. They"
+    },
+    {
+      "title": "Marriage as rehabilitation: What Delhi's After Care Home for Women says about life after institutional care",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/marriage-as-rehabilitation-what-delhis-after-care-home-for-women-says-about-life-after-institutional-care/articleshow/136815216.cms",
+      "published": "2026-12-17T09:42:34Z",
+      "description": "Delhi’s After Care Home for Women provides training, education, counselling and support after institutional stays. The Women and Child Development department lists marriage as a possible rehabilitatio"
+    },
+    {
+      "title": "Telangana high court sets aside nearly 30 'AI-generated' revenue orders by Jangaon district collector, questions subordinate officer’s digital signature and orders fresh examination of farmers’ land disputes",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-high-court-sets-aside-nearly-30-ai-generated-revenue-orders-by-jangaon-district-collector-questions-subordinate-officers-digital-signature-and-orders-fresh-examination-of-farmers-land-disputes/articleshow/136815992.cms",
+      "published": "2026-12-17T09:37:41Z",
+      "description": "In a ruling underscoring accountability, the High Court overturned the Jangaon collector’s orders and returned the matters to the revenue department’s principal secretary. Justice Shravan Kumar stress"
+    },
+    {
+      "title": "Gold price prediction: Will gold go to Rs 1.38 lakh & silver hit Rs 1.64 lakh? Check outlook on December 17, 2026",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-price-prediction-today-what-is-the-gold-rate-outlook-for-december-17-2026-should-you-buy-or-sell-mcx-gold-mcx-silver/articleshow/136813067.cms",
+      "published": "2026-12-17T07:26:17Z",
+      "description": "Gold and silver price prediction today: MCX Gold has remained in a consolidation phase over the past two weeks, as the lack of a clear trend and lower volatility have kept prices moving sideways. If r"
+    },
+    {
+      "title": "Gold prices today, 17 Dec: Check retail rates of 24K, 22K gold in Bengal—How much you pay in Kolkata, Howrah, Hubballi",
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-prices-struggle-to-recover-as-fed-rate-hike-risks-loom-will-they-touch-1-30-lakh-again-heres-what-experts-say-11797401224316.html",
-      "published": "2026-12-16T07:27:07Z",
-      "description": "Gold prices remain under pressure amid expectations of further US Fed rate hikes, a strong dollar and elevated bond yields. Experts explain the key factors driving the decline, upcoming triggers and i"
-    },
-    {
-      "title": "Why are investors pouring money into gold and silver ETFs?",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/mf/analysis/gold-silver-etfs-opportunity-or-risk-after-price-correction/articleshow/136773510.cms",
-      "published": "2026-12-16T00:05:59Z",
-      "description": "Gold and silver ETFs attracted Rs 18,355 crore in November, exceeding inflows into active equity funds. They let investors access metal prices without purchasing or storing physical bullion. However, "
-    },
-    {
-      "title": "Kotak Neo sees Nifty 50 at 28,980 by December 2027 on earnings recovery",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/kotak-neo-sees-nifty-50-at-28980-by-december-2027-on-earnings-recovery/article71818405.ece",
-      "published": "2026-12-15T13:55:14Z",
-      "description": "Brokerage expects Nifty companies’ profits to grow 17 per cent in FY27 and 14 per cent in each of the next two years"
-    },
-    {
-      "title": "Should you invest in gold in 2027? 3 things to consider now",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/should-you-invest-in-gold-in-2027/",
-      "published": "2026-12-15T13:48:02Z",
-      "description": "Investing in gold for the new year could make a lot of sense. Here are three things to consider right now."
-    },
-    {
-      "title": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms",
-      "published": "2026-12-15T12:55:07Z",
-      "description": "The US Federal Reserve’s 25-basis-point rate hike and signal of two further increases in 2027 reinforce its inflation-fighting stance. Higher-for-longer rates could strengthen the dollar, lift bond yi"
-    },
-    {
-      "title": "Broker’s call: MCX (Buy)",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/brokers-call-mcx-buy/article71817792.ece",
-      "published": "2026-12-15T11:41:53Z",
-      "description": "MCX poised for growth with regulatory triggers, higher liquidity, and a Buy call targeting ₹5,150 from JM Financial."
+      "url": "https://www.livemint.com/money/gold-prices-today-17-dec-check-retail-rates-of-24k-22k-gold-in-bengal-how-much-you-pay-in-kolkata-howrah-hubballi-11797483453711.html",
+      "published": "2026-12-17T07:11:45Z",
+      "description": "Gold prices today, on 17 December: Gold was trading up by ₹1,630 at ₹1,26,230 per 10 grams, as per the bullion website. In West Bengal, 24K gold was trading at ₹1,25,830 per 10 grams. Check rates acro"
     }
   ],
   "tweets": []
