@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-18 11:50:41 UTC",
+  "updated_at": "2026-12-19 11:19:08 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3648.42,
+      "price_usd": 3657.84,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 42.52,
+      "price_usd": 42.9,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1304.05,
+      "price_usd": 1320.2,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 906.7,
+      "price_usd": 926.03,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.37,
+      "price_usd": 0.38,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Mumbai tenants stuck with stalled redevelopment may soon get a way out, if no proposal is filed within a year of demolition, at least 70% can form a housing society and seek approval directly, without the owner's consent",
+      "title": "Spice route! Inside gang’s global drugs racket",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-tenants-stuck-with-stalled-redevelopment-may-soon-get-a-way-out-if-no-proposal-is-filed-within-a-year-of-demolition-at-least-70-can-form-a-housing-society-and-seek-approval-directly-without-the-owners-consent/articleshow/136819451.cms",
-      "published": "2026-12-17T11:33:27Z",
-      "description": "The proposed Maharashtra amendment would require landlords to rehabilitate tenants in C-1 buildings after demolition. Responsibility would pass to purchasers or developers, with plans due within one y"
+      "url": "https://timesofindia.indiatimes.com/city/delhi/spice-route-inside-gangs-global-drugs-racket/articleshow/136848826.cms",
+      "published": "2026-12-18T10:42:05Z",
+      "description": "Delhi Police arrested Gurwinder Singh over alleged narcotics shipments to Canada, hidden in grocery parcels. Investigators said 125 consignments reached Surrey since September 2025, disguised as groce"
     },
     {
-      "title": "Tamil Nadu eyeing to regain top spot in renewable energy, targeting to be power surplus state by 2029 by taking these measures",
+      "title": "Malpractice in maintenance of ASI gardens in Mahabs, Tanjore temple and Vellore Fort; regional director, private contractor among 6 booked by CBI",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-eyeing-to-regain-top-spot-in-renewable-energy-targeting-to-be-power-surplus-state-by-2029-by-taking-these-measures/articleshow/136819149.cms",
-      "published": "2026-12-17T11:20:18Z",
-      "description": "CHENNAI: Tamil Nadu is working on a series of measures to regain its position as a leading renewable energy state and achieve power surplus by 2029."
+      "url": "https://timesofindia.indiatimes.com/city/chennai/malpractice-in-maintenance-of-asi-gardens-in-mahabs-tanjore-temple-and-vellore-fort-regional-director-private-contractor-among-6-booked-by-cbi/articleshow/136846672.cms",
+      "published": "2026-12-18T10:35:08Z",
+      "description": "The CBI has booked six people in an alleged scheme to misappropriate funds allocated for maintaining three ASI gardens in Tamil Nadu. The case includes Naresh Chand, four ASI officers and contractor K"
     },
     {
-      "title": "Madhya Pradesh's Tikamgarh did not build a new water network, it found the old one: How clearing 71 encroachments and restoring nearly 10km of forgotten channels has earned the district National Water Award",
+      "title": "Gupta gets Home, Sawant moves to PWD; Rajasthan transfers 32 IAS officers, 12 RAS officers placed on APO",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhopal/madhya-pradeshs-tikamgarh-did-not-build-a-new-water-network-it-found-the-old-one-how-clearing-71-encroachments-and-restoring-nearly-10km-of-forgotten-channels-has-earned-the-district-national-water-award/articleshow/136817497.cms",
-      "published": "2026-12-17T10:36:20Z",
-      "description": "Once buried under silt and encroachments, Tikamgarh’s historic water channels are flowing again. See then-and-now photos of how the dry Bundelkhand district restored nearly 10 km of links to Chandeli "
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/gupta-gets-home-sawant-moves-to-pwd-rajasthan-transfers-32-ias-officers-12-ras-officers-placed-on-apo/articleshow/136848451.cms",
+      "published": "2026-12-18T10:20:09Z",
+      "description": "Rajasthan govt reshuffles administration: 32 IAS transferred, 12 RAS on APO. Praveen Gupta gets Home, Sawant to PWD; key changes in health, energy, industries."
     },
     {
-      "title": "Money sent home by overseas Indians set to surge 16% to $175bn in 2026",
+      "title": "Up to 10 years in jail, Rs 15 lakh fine for threatening borrowers: Maharashtra passes microfinance recovery bill",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/money-sent-home-by-overseas-indians-set-to-surge-16-to-175bn-in-2026/articleshow/136817930.cms",
-      "published": "2026-12-17T10:34:32Z",
-      "description": "The amount is likely to increase further to $194 billion in 2027, according to a report by Ratha Global, a US-based firm founded by Odisha-born economist Dilip Ratha, a former lead economist with the "
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/up-to-10-years-in-jail-rs-15-lakh-fine-for-threatening-borrowers-maharashtra-passes-microfinance-recovery-bill/articleshow/136847760.cms",
+      "published": "2026-12-18T10:02:37Z",
+      "description": "Maharashtra’s assembly passed a law imposing jail terms and fines for coercive recovery of micro and small loans. Government introduced measures to protect farmers, women, workers and self-help groups"
     },
     {
-      "title": "6,600km on foot to protect 40-plus tigers: MP forest staff turn power-line patrols into conservation mission",
+      "title": "Dino Morea named in ED probe into Rs 14.15 crore Mithi River desilting scam; actor recommended brother Santino’s appointment as director of tainted firm, but neither has been named as an accused",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhopal/6600km-on-foot-to-protect-40-plus-tigers-mp-forest-staff-turn-power-line-patrols-into-conservation-mission/articleshow/136817361.cms",
-      "published": "2026-12-17T10:16:11Z",
-      "description": "South Balaghat forest teams have patrolled power-line corridors for 6,595 kilometres across ten ranges in 37 days. They searched for illegal electric traps and hazardous infrastructure that could kill"
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/dino-morea-named-in-ed-probe-into-rs-14-15-crore-mithi-river-desilting-scam-actor-recommended-brother-santinos-appointment-as-director-of-tainted-firm-but-neither-has-been-named-as-an-accused/articleshow/136847451.cms",
+      "published": "2026-12-18T10:02:35Z",
+      "description": "ED’s probe linked Dino Morea to alleged laundering involving Mithi River desilting contracts, although he is not accused. Investigators recorded statements from Dino and his brother Santino, and searc"
     },
     {
-      "title": "Bengaluru doctors urge men with family history of prostate cancer to consider PSA test from 45 and every man over 50 to know his baseline, as American Cancer Society revises its screening guidelines",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-doctors-urge-men-with-family-history-of-prostate-cancer-to-consider-psa-test-from-45-and-every-man-over-50-to-know-his-baseline-as-american-cancer-society-revises-its-screening-guidelines/articleshow/136816091.cms",
-      "published": "2026-12-17T09:45:21Z",
-      "description": "Doctors in Bengaluru are urging men with risk factors, especially a family history of prostate cancer, to consider screening from age 45, after the American Cancer Society revised its guidelines. They"
-    },
-    {
-      "title": "Marriage as rehabilitation: What Delhi's After Care Home for Women says about life after institutional care",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/delhi/marriage-as-rehabilitation-what-delhis-after-care-home-for-women-says-about-life-after-institutional-care/articleshow/136815216.cms",
-      "published": "2026-12-17T09:42:34Z",
-      "description": "Delhi’s After Care Home for Women provides training, education, counselling and support after institutional stays. The Women and Child Development department lists marriage as a possible rehabilitatio"
-    },
-    {
-      "title": "Telangana high court sets aside nearly 30 'AI-generated' revenue orders by Jangaon district collector, questions subordinate officer’s digital signature and orders fresh examination of farmers’ land disputes",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-high-court-sets-aside-nearly-30-ai-generated-revenue-orders-by-jangaon-district-collector-questions-subordinate-officers-digital-signature-and-orders-fresh-examination-of-farmers-land-disputes/articleshow/136815992.cms",
-      "published": "2026-12-17T09:37:41Z",
-      "description": "In a ruling underscoring accountability, the High Court overturned the Jangaon collector’s orders and returned the matters to the revenue department’s principal secretary. Justice Shravan Kumar stress"
-    },
-    {
-      "title": "Gold price prediction: Will gold go to Rs 1.38 lakh & silver hit Rs 1.64 lakh? Check outlook on December 17, 2026",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-price-prediction-today-what-is-the-gold-rate-outlook-for-december-17-2026-should-you-buy-or-sell-mcx-gold-mcx-silver/articleshow/136813067.cms",
-      "published": "2026-12-17T07:26:17Z",
-      "description": "Gold and silver price prediction today: MCX Gold has remained in a consolidation phase over the past two weeks, as the lack of a clear trend and lower volatility have kept prices moving sideways. If r"
-    },
-    {
-      "title": "Gold prices today, 17 Dec: Check retail rates of 24K, 22K gold in Bengal—How much you pay in Kolkata, Howrah, Hubballi",
+      "title": "Indian investors are buying gold ETFs while US and Chinese markets see outflows: Should you be cautious in 2027 too?",
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/gold-prices-today-17-dec-check-retail-rates-of-24k-22k-gold-in-bengal-how-much-you-pay-in-kolkata-howrah-hubballi-11797483453711.html",
-      "published": "2026-12-17T07:11:45Z",
-      "description": "Gold prices today, on 17 December: Gold was trading up by ₹1,630 at ₹1,26,230 per 10 grams, as per the bullion website. In West Bengal, 24K gold was trading at ₹1,25,830 per 10 grams. Check rates acro"
+      "url": "https://www.livemint.com/money/personal-finance/indian-investors-are-buying-gold-etfs-while-us-and-chinese-markets-see-outflows-should-you-be-cautious-in-2027-too-11797582367451.html",
+      "published": "2026-12-18T09:24:32Z",
+      "description": "Indian gold ETFs attracted $1 billion in inflows in November, while the US and China recorded outflows of $1,191.9 million and $983.9 million, respectively. Here's what experts say about the divergenc"
+    },
+    {
+      "title": "Gold rate in Bengaluru today: 24K, 22K and 18K prices fall; check latest rates per 10 grams on Friday, 18 December 2026",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-24k-22k-and-18k-prices-fall-check-latest-rates-per-10-grams-on-friday-18-december-2026-11797568636233.html",
+      "published": "2026-12-18T05:18:09Z",
+      "description": "Gold prices in Bengaluru declined on 18 December 2026, with 24-carat gold falling 0.97% to  ₹1,25,980 per 10 grams. Check the latest 22K and 18K gold rates, weekly price movement and important buying "
+    },
+    {
+      "title": "Large-, mid- and small-cap mutual funds, debt, gold, silver ETFs, global funds: How to position your portfolio for 2027?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/large-mid-and-small-cap-mutual-funds-debt-gold-silver-etfs-global-funds-how-to-position-your-portfolio-for-2027-11797559742471.html",
+      "published": "2026-12-18T03:46:59Z",
+      "description": "As 2026 draws to a close, investors need to reassess their portfolios for the new year. From equity mutual funds and gold ETFs to global investments and debt funds, here are key asset allocation consi"
+    },
+    {
+      "title": "Gold, silver, copper, zinc, aluminium: Which metal delivered highest returns in 2026? Check expected money gains in 2027",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-copper-zinc-aluminium-which-metal-delivered-highest-returns-in-2026-check-expected-money-gains-in-2027-11797474329384.html",
+      "published": "2026-12-17T03:58:38Z",
+      "description": "Zinc led metal returns in 2026, gaining 14.7%, while silver was the worst performer, falling 34.3%. For 2027, Kotak Neo expects gold and silver to lead the recovery, with base-case gains of 18% and 19"
+    },
+    {
+      "title": "Kotak Neo sees Nifty 50 at 28,980 by December 2027 on earnings recovery",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/kotak-neo-sees-nifty-50-at-28980-by-december-2027-on-earnings-recovery/article71818405.ece",
+      "published": "2026-12-15T13:55:14Z",
+      "description": "Brokerage expects Nifty companies’ profits to grow 17 per cent in FY27 and 14 per cent in each of the next two years"
     }
   ],
   "tweets": []
