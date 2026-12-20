@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 11:19:08 UTC",
+  "updated_at": "2026-12-20 11:27:26 UTC",
   "prices": [
     {
       "code": "gold",
@@ -16,7 +16,7 @@
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1320.2,
+      "price_usd": 1324.2,
       "unit": "USD/盎司 oz"
     },
     {
@@ -76,39 +76,53 @@
   ],
   "news": [
     {
-      "title": "Spice route! Inside gang’s global drugs racket",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/delhi/spice-route-inside-gangs-global-drugs-racket/articleshow/136848826.cms",
-      "published": "2026-12-18T10:42:05Z",
-      "description": "Delhi Police arrested Gurwinder Singh over alleged narcotics shipments to Canada, hidden in grocery parcels. Investigators said 125 consignments reached Surrey since September 2025, disguised as groce"
+      "title": "Titan, Malabar quote ₹1,000-plus per coin; GRT bids 1 paisa for ‘Annan seer’ gold tender",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/titan-malabar-quote-1000-plus-per-coin-grt-bids-1-paisa-for-annan-seer-gold-tender/article71834606.ece",
+      "published": "2026-12-19T09:59:32Z",
+      "description": "Titan Company Limited (L2) quoted ₹1,161 per coin and Malabar Gold & Diamonds (L3) quoted ₹1,824 per coin for the same non-gold charges"
     },
     {
-      "title": "Malpractice in maintenance of ASI gardens in Mahabs, Tanjore temple and Vellore Fort; regional director, private contractor among 6 booked by CBI",
+      "title": "Maharashtra cracks down on loan recovery harassment, agents face legal action for threats, use of musclemen and forcible seizure of borrowers’ belongings under new Bill cleared by Assembly",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/malpractice-in-maintenance-of-asi-gardens-in-mahabs-tanjore-temple-and-vellore-fort-regional-director-private-contractor-among-6-booked-by-cbi/articleshow/136846672.cms",
-      "published": "2026-12-18T10:35:08Z",
-      "description": "The CBI has booked six people in an alleged scheme to misappropriate funds allocated for maintaining three ASI gardens in Tamil Nadu. The case includes Naresh Chand, four ASI officers and contractor K"
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/maharashtra-cracks-down-on-loan-recovery-harassment-agents-face-legal-action-for-threats-use-of-musclemen-and-forcible-seizure-of-borrowers-belongings-under-new-bill-cleared-by-assembly/articleshow/136873284.cms",
+      "published": "2026-12-19T09:55:13Z",
+      "description": "Maharashtra’s assembly has cleared a bill seeking to prevent coercive recovery practices by lenders and their agents. The legislation will require financing companies to oversee agents, appoint grieva"
     },
     {
-      "title": "Gupta gets Home, Sawant moves to PWD; Rajasthan transfers 32 IAS officers, 12 RAS officers placed on APO",
+      "title": "5 youths attack Tirupati theatre staff with knives after employee denies entry to drunk friend; 1 dead",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/jaipur/gupta-gets-home-sawant-moves-to-pwd-rajasthan-transfers-32-ias-officers-12-ras-officers-placed-on-apo/articleshow/136848451.cms",
-      "published": "2026-12-18T10:20:09Z",
-      "description": "Rajasthan govt reshuffles administration: 32 IAS transferred, 12 RAS on APO. Praveen Gupta gets Home, Sawant to PWD; key changes in health, energy, industries."
+      "url": "https://timesofindia.indiatimes.com/city/vijayawada/5-youths-attack-tirupati-theatre-staff-with-knives-after-employee-denies-entry-to-drunk-friend-1-dead/articleshow/136873177.cms",
+      "published": "2026-12-19T09:45:24Z",
+      "description": "A dispute over cinema entry in Tirupati turned fatal when theatre worker Subhash died after an alleged attack by five youths. Vikram had been refused entry Thursday night because he appeared intoxicat"
     },
     {
-      "title": "Up to 10 years in jail, Rs 15 lakh fine for threatening borrowers: Maharashtra passes microfinance recovery bill",
+      "title": "Hooghly turns live exhibition space for boat show Ananda",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/nagpur/up-to-10-years-in-jail-rs-15-lakh-fine-for-threatening-borrowers-maharashtra-passes-microfinance-recovery-bill/articleshow/136847760.cms",
-      "published": "2026-12-18T10:02:37Z",
-      "description": "Maharashtra’s assembly passed a law imposing jail terms and fines for coercive recovery of micro and small loans. Government introduced measures to protect farmers, women, workers and self-help groups"
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/hooghly-turns-live-exhibition-space-for-boat-show-ananda/articleshow/136873067.cms",
+      "published": "2026-12-19T09:26:16Z",
+      "description": "Kolkata’s Hooghly became a floating showcase on Saturday as Boat Show Ananda presented 25 vessel varieties. Organized by the Institute, the river-based exhibition introduced young people to the Hooghl"
     },
     {
-      "title": "Dino Morea named in ED probe into Rs 14.15 crore Mithi River desilting scam; actor recommended brother Santino’s appointment as director of tainted firm, but neither has been named as an accused",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/dino-morea-named-in-ed-probe-into-rs-14-15-crore-mithi-river-desilting-scam-actor-recommended-brother-santinos-appointment-as-director-of-tainted-firm-but-neither-has-been-named-as-an-accused/articleshow/136847451.cms",
-      "published": "2026-12-18T10:02:35Z",
-      "description": "ED’s probe linked Dino Morea to alleged laundering involving Mithi River desilting contracts, although he is not accused. Investigators recorded statements from Dino and his brother Santino, and searc"
+      "title": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-yellow-metal-hovers-at-low-of-1-25-lakh-amid-fed-rate-hike-risks-should-investors-remain-bullish-11797659432822.html",
+      "published": "2026-12-19T06:56:40Z",
+      "description": "Gold prices in India remain at ₹1,25,800 per 10 grams, while international prices continue to face pressure. Inflation concerns and the possibility of further US rate hikes are weighing on the metal. "
+    },
+    {
+      "title": "Gold and Silver in 2026: From record highs to sharp corrections, What lies ahead in 2027?",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
+      "published": "2026-12-19T06:14:07Z",
+      "description": "Gold and silver witnessed record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking. While near-term prospects remain cautious, central bank purchases, g"
+    },
+    {
+      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "published": "2026-12-18T14:16:19Z",
+      "description": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say."
     },
     {
       "title": "Indian investors are buying gold ETFs while US and Chinese markets see outflows: Should you be cautious in 2027 too?",
@@ -116,20 +130,6 @@
       "url": "https://www.livemint.com/money/personal-finance/indian-investors-are-buying-gold-etfs-while-us-and-chinese-markets-see-outflows-should-you-be-cautious-in-2027-too-11797582367451.html",
       "published": "2026-12-18T09:24:32Z",
       "description": "Indian gold ETFs attracted $1 billion in inflows in November, while the US and China recorded outflows of $1,191.9 million and $983.9 million, respectively. Here's what experts say about the divergenc"
-    },
-    {
-      "title": "Gold rate in Bengaluru today: 24K, 22K and 18K prices fall; check latest rates per 10 grams on Friday, 18 December 2026",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-24k-22k-and-18k-prices-fall-check-latest-rates-per-10-grams-on-friday-18-december-2026-11797568636233.html",
-      "published": "2026-12-18T05:18:09Z",
-      "description": "Gold prices in Bengaluru declined on 18 December 2026, with 24-carat gold falling 0.97% to  ₹1,25,980 per 10 grams. Check the latest 22K and 18K gold rates, weekly price movement and important buying "
-    },
-    {
-      "title": "Large-, mid- and small-cap mutual funds, debt, gold, silver ETFs, global funds: How to position your portfolio for 2027?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/large-mid-and-small-cap-mutual-funds-debt-gold-silver-etfs-global-funds-how-to-position-your-portfolio-for-2027-11797559742471.html",
-      "published": "2026-12-18T03:46:59Z",
-      "description": "As 2026 draws to a close, investors need to reassess their portfolios for the new year. From equity mutual funds and gold ETFs to global investments and debt funds, here are key asset allocation consi"
     },
     {
       "title": "Gold, silver, copper, zinc, aluminium: Which metal delivered highest returns in 2026? Check expected money gains in 2027",
