@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-20 11:27:26 UTC",
+  "updated_at": "2026-12-21 13:56:30 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3657.84,
+      "price_usd": 3628.26,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 42.9,
+      "price_usd": 42.49,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1324.2,
+      "price_usd": 1323.29,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 926.03,
+      "price_usd": 912.7,
       "unit": "USD/盎司 oz"
     },
     {
@@ -76,32 +76,46 @@
   ],
   "news": [
     {
-      "title": "Titan, Malabar quote ₹1,000-plus per coin; GRT bids 1 paisa for ‘Annan seer’ gold tender",
+      "title": "Bullion outlook hinges on US inflation data, Fed signals, crude next week",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/titan-malabar-quote-1000-plus-per-coin-grt-bids-1-paisa-for-annan-seer-gold-tender/article71834606.ece",
-      "published": "2026-12-19T09:59:32Z",
-      "description": "Titan Company Limited (L2) quoted ₹1,161 per coin and Malabar Gold & Diamonds (L3) quoted ₹1,824 per coin for the same non-gold charges"
+      "url": "https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece",
+      "published": "2026-12-20T12:51:13Z",
+      "description": "The cautious outlook follows a weak week for bullion, with both precious metals registering losses across domestic and international markets"
     },
     {
-      "title": "Maharashtra cracks down on loan recovery harassment, agents face legal action for threats, use of musclemen and forcible seizure of borrowers’ belongings under new Bill cleared by Assembly",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/maharashtra-cracks-down-on-loan-recovery-harassment-agents-face-legal-action-for-threats-use-of-musclemen-and-forcible-seizure-of-borrowers-belongings-under-new-bill-cleared-by-assembly/articleshow/136873284.cms",
-      "published": "2026-12-19T09:55:13Z",
-      "description": "Maharashtra’s assembly has cleared a bill seeking to prevent coercive recovery practices by lenders and their agents. The legislation will require financing companies to oversee agents, appoint grieva"
+      "title": "Mutual funds add ₹8.65 lakh cr in 2026, eye ₹100 lakh cr AUM in next year",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/mutual-funds-add-865-lakh-cr-in-2026-eye-100-lakh-cr-aum-in-next-year/article71837797.ece",
+      "published": "2026-12-20T10:11:51Z",
+      "description": "The long-term outlook for equities remains positive, supported by India's economic fundamentals and expectations of around 15% earnings growth for Nifty 50 companies in FY28"
     },
     {
-      "title": "5 youths attack Tirupati theatre staff with knives after employee denies entry to drunk friend; 1 dead",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/vijayawada/5-youths-attack-tirupati-theatre-staff-with-knives-after-employee-denies-entry-to-drunk-friend-1-dead/articleshow/136873177.cms",
-      "published": "2026-12-19T09:45:24Z",
-      "description": "A dispute over cinema entry in Tirupati turned fatal when theatre worker Subhash died after an alleged attack by five youths. Vikram had been refused entry Thursday night because he appeared intoxicat"
+      "title": "Want to invest abroad? Overseas Fund of Funds saw nearly 11% CAGR over 5 years: ICRA lists top 10 performing FoF schemes",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/want-to-invest-abroad-overseas-fund-of-funds-saw-nearly-11-pc-cagr-over-5-years-icra-lists-top-10-performing-fof-schemes-11797754605083.html",
+      "published": "2026-12-20T09:52:13Z",
+      "description": "Overseas fund of funds have expanded substantially from 2021 to 2026, with AUM in the category at ₹40,741 crore in November 2026, an approximate CAGR of 10.99% over the five-year period, as per ICRA A"
     },
     {
-      "title": "Hooghly turns live exhibition space for boat show Ananda",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/hooghly-turns-live-exhibition-space-for-boat-show-ananda/articleshow/136873067.cms",
-      "published": "2026-12-19T09:26:16Z",
-      "description": "Kolkata’s Hooghly became a floating showcase on Saturday as Boat Show Ananda presented 25 vessel varieties. Organized by the Institute, the river-based exhibition introduced young people to the Hooghl"
+      "title": "Agtech firm Verdant Impact to focus on 3 indigenous breeds to transform cattle and bovine genetics",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/agtech-firm-verdant-impact-to-focus-on-3-indigenous-breeds-to-transform-cattle-and-bovine-genetics/article71837570.ece",
+      "published": "2026-12-20T06:56:43Z",
+      "description": "It will be mainly to improve climate resilience and productivity of indigenous breeds through artificial insemination, productive in vitro fertilisation (IVF) and productive embryos, says its founder "
+    },
+    {
+      "title": "Bullion Cues: Downtrend takes a pause",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-downtrend-takes-a-pause/article71834711.ece",
+      "published": "2026-12-19T13:10:21Z",
+      "description": "Precious metals pause in a bearish downtrend as gold and silver consolidate, with a higher chance of further declines unless key resistance breaks."
+    },
+    {
+      "title": "Mutual funds: The rise and fall of investor favourites",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/mutual-funds-the-rise-and-fall-of-investor-favourites/article71831063.ece",
+      "published": "2026-12-19T12:01:05Z",
+      "description": "Insight into post-Covid mutual fund flows shows shifting investor favorites, drivers of preference, and prudent takeaways for portfolio strategy."
     },
     {
       "title": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish?",
@@ -125,25 +139,11 @@
       "description": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say."
     },
     {
-      "title": "Indian investors are buying gold ETFs while US and Chinese markets see outflows: Should you be cautious in 2027 too?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/indian-investors-are-buying-gold-etfs-while-us-and-chinese-markets-see-outflows-should-you-be-cautious-in-2027-too-11797582367451.html",
-      "published": "2026-12-18T09:24:32Z",
-      "description": "Indian gold ETFs attracted $1 billion in inflows in November, while the US and China recorded outflows of $1,191.9 million and $983.9 million, respectively. Here's what experts say about the divergenc"
-    },
-    {
       "title": "Gold, silver, copper, zinc, aluminium: Which metal delivered highest returns in 2026? Check expected money gains in 2027",
       "source": "Livemint",
       "url": "https://www.livemint.com/money/personal-finance/gold-silver-copper-zinc-aluminium-which-metal-delivered-highest-returns-in-2026-check-expected-money-gains-in-2027-11797474329384.html",
       "published": "2026-12-17T03:58:38Z",
       "description": "Zinc led metal returns in 2026, gaining 14.7%, while silver was the worst performer, falling 34.3%. For 2027, Kotak Neo expects gold and silver to lead the recovery, with base-case gains of 18% and 19"
-    },
-    {
-      "title": "Kotak Neo sees Nifty 50 at 28,980 by December 2027 on earnings recovery",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/kotak-neo-sees-nifty-50-at-28980-by-december-2027-on-earnings-recovery/article71818405.ece",
-      "published": "2026-12-15T13:55:14Z",
-      "description": "Brokerage expects Nifty companies’ profits to grow 17 per cent in FY27 and 14 per cent in each of the next two years"
     }
   ],
   "tweets": []
