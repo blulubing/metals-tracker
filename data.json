@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-21 13:56:30 UTC",
+  "updated_at": "2026-12-22 13:17:15 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3628.26,
+      "price_usd": 3575.45,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 42.49,
+      "price_usd": 40.9,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1323.29,
+      "price_usd": 1306.84,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 912.7,
+      "price_usd": 905.38,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.38,
+      "price_usd": 0.37,
       "unit": "USD/吨 mt"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.47,
+      "price_usd": 0.46,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,39 +76,46 @@
   ],
   "news": [
     {
-      "title": "Bullion outlook hinges on US inflation data, Fed signals, crude next week",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece",
-      "published": "2026-12-20T12:51:13Z",
-      "description": "The cautious outlook follows a weak week for bullion, with both precious metals registering losses across domestic and international markets"
+      "title": "CNBC-TV18 Exclusive: SpiceJet takeover bidder explains his ₹29,400-crore revival plan - CNBC TV18",
+      "source": "CNBCTV18",
+      "url": "https://www.cnbctv18.com/business/aviation/cnbc-tv18-exclusive-spicejet-takeover-bidder-explains-his-rs29400-crore-revival-plan-20058338.htm",
+      "published": "2026-12-21T12:36:34Z",
+      "description": "Laxmi Prasad Palaypu tells CNBC-TV18 that the proposed acquisition is fully funded, explains why he wants ₹3,000 crore in repayable government support and says investor details will be disclosed later"
     },
     {
-      "title": "Mutual funds add ₹8.65 lakh cr in 2026, eye ₹100 lakh cr AUM in next year",
+      "title": "RBI monitoring NBFC gold loans; no proposal to change existing norms, says Sitharaman",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/mutual-funds-add-865-lakh-cr-in-2026-eye-100-lakh-cr-aum-in-next-year/article71837797.ece",
-      "published": "2026-12-20T10:11:51Z",
-      "description": "The long-term outlook for equities remains positive, supported by India's economic fundamentals and expectations of around 15% earnings growth for Nifty 50 companies in FY28"
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-monitoring-nbfc-gold-loans-no-proposal-to-change-existing-norms-says-sitharaman/article71840988.ece",
+      "published": "2026-12-21T12:10:12Z",
+      "description": "The Finance Minister outlined regulatory safeguards on collateral valuation, loan recovery, auctions and borrower compensation while detailing trends in currency and digital payments"
     },
     {
-      "title": "Want to invest abroad? Overseas Fund of Funds saw nearly 11% CAGR over 5 years: ICRA lists top 10 performing FoF schemes",
+      "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/want-to-invest-abroad-overseas-fund-of-funds-saw-nearly-11-pc-cagr-over-5-years-icra-lists-top-10-performing-fof-schemes-11797754605083.html",
-      "published": "2026-12-20T09:52:13Z",
-      "description": "Overseas fund of funds have expanded substantially from 2021 to 2026, with AUM in the category at ₹40,741 crore in November 2026, an approximate CAGR of 10.99% over the five-year period, as per ICRA A"
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
+      "published": "2026-12-21T11:36:50Z",
+      "description": "Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amp"
     },
     {
-      "title": "Agtech firm Verdant Impact to focus on 3 indigenous breeds to transform cattle and bovine genetics",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/agtech-firm-verdant-impact-to-focus-on-3-indigenous-breeds-to-transform-cattle-and-bovine-genetics/article71837570.ece",
-      "published": "2026-12-20T06:56:43Z",
-      "description": "It will be mainly to improve climate resilience and productivity of indigenous breeds through artificial insemination, productive in vitro fertilisation (IVF) and productive embryos, says its founder "
+      "title": "Markets have been tough. Here's how to prepare your portfolio for what comes next",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/portfolio-review-asset-allocation-investment-strategy-financial-goals-equity-markets-gold-silver-sips-11797828812185.html",
+      "published": "2026-12-21T10:57:02Z",
+      "description": "Instead of switching products in response to market movements, investors should review savings, asset allocation and financial goals to strengthen their portfolios."
     },
     {
-      "title": "Bullion Cues: Downtrend takes a pause",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-downtrend-takes-a-pause/article71834711.ece",
-      "published": "2026-12-19T13:10:21Z",
-      "description": "Precious metals pause in a bearish downtrend as gold and silver consolidate, with a higher chance of further declines unless key resistance breaks."
+      "title": "Chennai gold rate today on Monday, December 21: Precious metal declines by ₹320; check how much it costs in other cities",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/chennai-gold-rate-today-on-monday-december-21-precious-metal-declines-by-320-check-how-much-it-costs-in-other-cities-11797837988843.html",
+      "published": "2026-12-21T07:37:55Z",
+      "description": "Gold prices in Tamil Nadu declined on Monday, with 22-carat gold falling by  ₹320 per sovereign to  ₹93,160. Silver rates remained unchanged in Chennai. Meanwhile, international gold prices edged high"
+    },
+    {
+      "title": "Gold prices today: Yellow metal steadies as Dollar weakens ahead of Christmas, US Inflation data - what analysts say",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/gold-prices-today-yellow-metal-steadies-as-dollar-weakens-ahead-of-christmas-us-inflation-data-what-analysts-say-11797829427740.html",
+      "published": "2026-12-21T05:18:53Z",
+      "description": "Gold traded near $3,656 an ounce on Monday after briefly rising, following a nearly 2% weekly loss. Bullion is down about 16% this year as inflation and expectations of Federal Reserve rate hikes weig"
     },
     {
       "title": "Mutual funds: The rise and fall of investor favourites",
@@ -123,13 +130,6 @@
       "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-yellow-metal-hovers-at-low-of-1-25-lakh-amid-fed-rate-hike-risks-should-investors-remain-bullish-11797659432822.html",
       "published": "2026-12-19T06:56:40Z",
       "description": "Gold prices in India remain at ₹1,25,800 per 10 grams, while international prices continue to face pressure. Inflation concerns and the possibility of further US rate hikes are weighing on the metal. "
-    },
-    {
-      "title": "Gold and Silver in 2026: From record highs to sharp corrections, What lies ahead in 2027?",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
-      "published": "2026-12-19T06:14:07Z",
-      "description": "Gold and silver witnessed record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking. While near-term prospects remain cautious, central bank purchases, g"
     },
     {
       "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
