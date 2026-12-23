@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-22 13:17:15 UTC",
+  "updated_at": "2026-12-23 12:56:59 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3575.45,
+      "price_usd": 3598.38,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 40.9,
+      "price_usd": 41.32,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1306.84,
+      "price_usd": 1337.73,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 905.38,
+      "price_usd": 919.87,
       "unit": "USD/盎司 oz"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.46,
+      "price_usd": 0.47,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,46 +76,53 @@
   ],
   "news": [
     {
-      "title": "CNBC-TV18 Exclusive: SpiceJet takeover bidder explains his ₹29,400-crore revival plan - CNBC TV18",
-      "source": "CNBCTV18",
-      "url": "https://www.cnbctv18.com/business/aviation/cnbc-tv18-exclusive-spicejet-takeover-bidder-explains-his-rs29400-crore-revival-plan-20058338.htm",
-      "published": "2026-12-21T12:36:34Z",
-      "description": "Laxmi Prasad Palaypu tells CNBC-TV18 that the proposed acquisition is fully funded, explains why he wants ₹3,000 crore in repayable government support and says investor details will be disclosed later"
+      "title": "Sam Altman is building a suspected 'doomsday bunker' for AI apocalypse as OpenAI CEO spends over $30 million upgrading his sprawling 950-acre Napa Valley compound with off-grid solar power and emergency generators",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/sam-altman-is-building-a-suspected-doomsday-bunker-for-ai-apocalypse-as-openai-ceo-spends-over-30-million-upgrading-his-sprawling-950-acre-napa-valley-compound-with-off-grid-solar-power-and-emergency-generators/articleshow/136944507.cms",
+      "published": "2026-12-22T11:56:17Z",
+      "description": "Sam Altman is building a suspected 'doomsday bunker' for AI apocalypse as OpenAI CEO spends over $30 million upgrading his sprawling 950-acre Napa Valley compound with off-grid solar power and emergen"
     },
     {
-      "title": "RBI monitoring NBFC gold loans; no proposal to change existing norms, says Sitharaman",
+      "title": "City Union Bank to hold gold loan auctions on December 22, 23, 28 and 29: What borrowers should know",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/city-union-bank-to-hold-gold-loan-auctions-on-december-22-23-28-and-29-what-borrowers-should-know-11797938851983.html",
+      "published": "2026-12-22T11:52:21Z",
+      "description": "City Union Bank has scheduled gold loan auctions on December 22, 23, 28 and 29. The bank says auctions are part of routine recovery proceedings, not triggered by falling gold prices. Here's what borro"
+    },
+    {
+      "title": "Numerology Predictions Today, December 23, 2026: Read your personalised forecast for numbers 1 to 9",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/astrology/numerology-tarot/numerology-predictions-today-december-23-2026-read-your-personalised-forecast-for-numbers-1-to-9/articleshow/136947383.cms",
+      "published": "2026-12-22T10:07:00Z",
+      "description": "Numerology forecasts for numbers one through nine offer guidance on work, relationships, money and daily choices. Each outlines priorities around communication, spending and responsibilities, with adv"
+    },
+    {
+      "title": "Gold loan borrowers: RBI rules on LTV breaches, additional gold pledges and auction of pledged jewellery explained",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-rbi-rules-on-ltv-breaches-additional-gold-pledges-and-auction-of-pledged-jewellery-explained-11797930078389.html",
+      "published": "2026-12-22T10:06:22Z",
+      "description": "Falling gold prices can push gold loan borrowers’ LTV ratios beyond permitted limits, prompting lenders to seek additional collateral or initiate recovery action. RBI rules require lenders to follow p"
+    },
+    {
+      "title": "Indians are flocking to ETFs. Here’s how to use them to build a diversified portfolio.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/how-to-build-diversified-etf-investment-portfolio-11797920431396.html",
+      "published": "2026-12-22T07:43:09Z",
+      "description": "A simple approach is to anchor the portfolio with broad-market equity ETFs, add debt and precious metals to diversify, and use international and thematic funds for additional exposure."
+    },
+    {
+      "title": "What 2026 taught investors about risk, returns and staying disciplined",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/what-2026-taught-investors-about-risk-returns-and-staying-disciplined-11797913613445.html",
+      "published": "2026-12-22T07:08:11Z",
+      "description": "From equity volatility and precious-metal corrections to the value of debt and global diversification, 2026 reinforced why investors need balance, discipline and a long-term perspective."
+    },
+    {
+      "title": "Gold hits near three-week low as US rate hike bets weigh",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-monitoring-nbfc-gold-loans-no-proposal-to-change-existing-norms-says-sitharaman/article71840988.ece",
-      "published": "2026-12-21T12:10:12Z",
-      "description": "The Finance Minister outlined regulatory safeguards on collateral valuation, loan recovery, auctions and borrower compensation while detailing trends in currency and digital payments"
-    },
-    {
-      "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
-      "published": "2026-12-21T11:36:50Z",
-      "description": "Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amp"
-    },
-    {
-      "title": "Markets have been tough. Here's how to prepare your portfolio for what comes next",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/portfolio-review-asset-allocation-investment-strategy-financial-goals-equity-markets-gold-silver-sips-11797828812185.html",
-      "published": "2026-12-21T10:57:02Z",
-      "description": "Instead of switching products in response to market movements, investors should review savings, asset allocation and financial goals to strengthen their portfolios."
-    },
-    {
-      "title": "Chennai gold rate today on Monday, December 21: Precious metal declines by ₹320; check how much it costs in other cities",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/chennai-gold-rate-today-on-monday-december-21-precious-metal-declines-by-320-check-how-much-it-costs-in-other-cities-11797837988843.html",
-      "published": "2026-12-21T07:37:55Z",
-      "description": "Gold prices in Tamil Nadu declined on Monday, with 22-carat gold falling by  ₹320 per sovereign to  ₹93,160. Silver rates remained unchanged in Chennai. Meanwhile, international gold prices edged high"
-    },
-    {
-      "title": "Gold prices today: Yellow metal steadies as Dollar weakens ahead of Christmas, US Inflation data - what analysts say",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/gold-prices-today-yellow-metal-steadies-as-dollar-weakens-ahead-of-christmas-us-inflation-data-what-analysts-say-11797829427740.html",
-      "published": "2026-12-21T05:18:53Z",
-      "description": "Gold traded near $3,656 an ounce on Monday after briefly rising, following a nearly 2% weekly loss. Bullion is down about 16% this year as inflation and expectations of Federal Reserve rate hikes weig"
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh/article71843820.ece",
+      "published": "2026-12-22T04:22:27Z",
+      "description": "Spot gold was down 0.1% at $3,613.85 per ounce, as of 0349 ‌GMT, after touching $3,603.09, its lowest since December 2 earlier in the session"
     },
     {
       "title": "Mutual funds: The rise and fall of investor favourites",
@@ -137,13 +144,6 @@
       "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
       "published": "2026-12-18T14:16:19Z",
       "description": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say."
-    },
-    {
-      "title": "Gold, silver, copper, zinc, aluminium: Which metal delivered highest returns in 2026? Check expected money gains in 2027",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-silver-copper-zinc-aluminium-which-metal-delivered-highest-returns-in-2026-check-expected-money-gains-in-2027-11797474329384.html",
-      "published": "2026-12-17T03:58:38Z",
-      "description": "Zinc led metal returns in 2026, gaining 14.7%, while silver was the worst performer, falling 34.3%. For 2027, Kotak Neo expects gold and silver to lead the recovery, with base-case gains of 18% and 19"
     }
   ],
   "tweets": []
