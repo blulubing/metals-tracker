@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-23 12:56:59 UTC",
+  "updated_at": "2026-12-24 13:01:10 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3598.38,
+      "price_usd": 3638.5,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 41.32,
+      "price_usd": 42.39,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1337.73,
+      "price_usd": 1382.43,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 919.87,
+      "price_usd": 936.06,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.37,
+      "price_usd": 0.38,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Sam Altman is building a suspected 'doomsday bunker' for AI apocalypse as OpenAI CEO spends over $30 million upgrading his sprawling 950-acre Napa Valley compound with off-grid solar power and emergency generators",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/sam-altman-is-building-a-suspected-doomsday-bunker-for-ai-apocalypse-as-openai-ceo-spends-over-30-million-upgrading-his-sprawling-950-acre-napa-valley-compound-with-off-grid-solar-power-and-emergency-generators/articleshow/136944507.cms",
-      "published": "2026-12-22T11:56:17Z",
-      "description": "Sam Altman is building a suspected 'doomsday bunker' for AI apocalypse as OpenAI CEO spends over $30 million upgrading his sprawling 950-acre Napa Valley compound with off-grid solar power and emergen"
+      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+      "published": "2026-12-23T12:28:09Z",
+      "description": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and "
     },
     {
-      "title": "City Union Bank to hold gold loan auctions on December 22, 23, 28 and 29: What borrowers should know",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/city-union-bank-to-hold-gold-loan-auctions-on-december-22-23-28-and-29-what-borrowers-should-know-11797938851983.html",
-      "published": "2026-12-22T11:52:21Z",
-      "description": "City Union Bank has scheduled gold loan auctions on December 22, 23, 28 and 29. The bank says auctions are part of routine recovery proceedings, not triggered by falling gold prices. Here's what borro"
-    },
-    {
-      "title": "Numerology Predictions Today, December 23, 2026: Read your personalised forecast for numbers 1 to 9",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/astrology/numerology-tarot/numerology-predictions-today-december-23-2026-read-your-personalised-forecast-for-numbers-1-to-9/articleshow/136947383.cms",
-      "published": "2026-12-22T10:07:00Z",
-      "description": "Numerology forecasts for numbers one through nine offer guidance on work, relationships, money and daily choices. Each outlines priorities around communication, spending and responsibilities, with adv"
-    },
-    {
-      "title": "Gold loan borrowers: RBI rules on LTV breaches, additional gold pledges and auction of pledged jewellery explained",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-rbi-rules-on-ltv-breaches-additional-gold-pledges-and-auction-of-pledged-jewellery-explained-11797930078389.html",
-      "published": "2026-12-22T10:06:22Z",
-      "description": "Falling gold prices can push gold loan borrowers’ LTV ratios beyond permitted limits, prompting lenders to seek additional collateral or initiate recovery action. RBI rules require lenders to follow p"
-    },
-    {
-      "title": "Indians are flocking to ETFs. Here’s how to use them to build a diversified portfolio.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/how-to-build-diversified-etf-investment-portfolio-11797920431396.html",
-      "published": "2026-12-22T07:43:09Z",
-      "description": "A simple approach is to anchor the portfolio with broad-market equity ETFs, add debt and precious metals to diversify, and use international and thematic funds for additional exposure."
-    },
-    {
-      "title": "What 2026 taught investors about risk, returns and staying disciplined",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/what-2026-taught-investors-about-risk-returns-and-staying-disciplined-11797913613445.html",
-      "published": "2026-12-22T07:08:11Z",
-      "description": "From equity volatility and precious-metal corrections to the value of debt and global diversification, 2026 reinforced why investors need balance, discipline and a long-term perspective."
-    },
-    {
-      "title": "Gold hits near three-week low as US rate hike bets weigh",
+      "title": "FPIs pour record ₹1.56-lakh crore into Indian equities in November",
       "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh/article71843820.ece",
-      "published": "2026-12-22T04:22:27Z",
-      "description": "Spot gold was down 0.1% at $3,613.85 per ounce, as of 0349 ‌GMT, after touching $3,603.09, its lowest since December 2 earlier in the session"
+      "url": "https://www.thehindubusinessline.com/markets/fpis-pour-record-156-lakh-crore-into-indian-equities-in-november/article71848532.ece",
+      "published": "2026-12-23T11:30:05Z",
+      "description": "Foreign investors returned strongly to Indian markets in November, while domestic institutional investors turned net sellers after sustained buying since 2023."
     },
     {
-      "title": "Mutual funds: The rise and fall of investor favourites",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/mutual-funds-the-rise-and-fall-of-investor-favourites/article71831063.ece",
-      "published": "2026-12-19T12:01:05Z",
-      "description": "Insight into post-Covid mutual fund flows shows shifting investor favorites, drivers of preference, and prudent takeaways for portfolio strategy."
-    },
-    {
-      "title": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish?",
+      "title": "Two investors, two Gold ETFs: Why returns are not identical and what to check before investing | Explained",
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-yellow-metal-hovers-at-low-of-1-25-lakh-amid-fed-rate-hike-risks-should-investors-remain-bullish-11797659432822.html",
-      "published": "2026-12-19T06:56:40Z",
-      "description": "Gold prices in India remain at ₹1,25,800 per 10 grams, while international prices continue to face pressure. Inflation concerns and the possibility of further US rate hikes are weighing on the metal. "
+      "url": "https://www.livemint.com/money/personal-finance/two-investors-two-gold-etfs-why-returns-are-not-identical-and-what-to-check-before-investing-explained-11798012810447.html",
+      "published": "2026-12-23T10:51:47Z",
+      "description": "All Gold ETFs charge an expense ratio, an annual fee deducted from the scheme's assets to cover fund management and operational costs. While the difference may appear marginal, a higher expense ratio "
     },
     {
-      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-      "published": "2026-12-18T14:16:19Z",
-      "description": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say."
+      "title": "Gold loan rush: The next phase will reward discipline, not daring",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/opinion/online-views/gold-loan-lenders-risk-management-ltv-rules-11797999789434.html",
+      "published": "2026-12-23T10:49:41Z",
+      "description": "After a largely price-led surge, sustainable gains will go to lenders that contain volatility and operating costs instead of pursuing ticket size."
+    },
+    {
+      "title": "Gold may rise",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/columns/gnanasekaar-t/gold-may-rise/article64677690.ece",
+      "published": "2026-12-23T10:07:31Z",
+      "description": "Comex gold futures ended higher on Friday, after the release of US non-farm payroll data that came in slightly lower than expectations, while the country’s unemployment rate ticked slightly higher."
+    },
+    {
+      "title": "小鹏不只想卖车",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4916174.html",
+      "published": "2026-12-23T07:54:12Z",
+      "description": "本文来自微信公众号： 象限Trine ，作者：张恒Robotaxi开门迎客之后，何小鹏要把汽车公司变成什么？12月22日，小鹏Robotaxi“小鹏悠游”在广州面向公众开放。用户可以通过微信小程序下单，在限定运营区域体验L4级自动驾驶出行服务。这一步很容易被包装成一个宏大的故事：一家车企，终于把自动驾驶从发布会带到了街头。但如果把时间线拉长，会发现小鹏真正想做的，远不止多开几辆无人出租车。过去几年"
+    },
+    {
+      "title": "越南初印象：年轻、吵闹、草莽向上",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4916147.html",
+      "published": "2026-12-23T06:33:04Z",
+      "description": "本文来自微信公众号： 底线思维 ，作者：安霁一（时政观察者），题图来自：AI生成抵达河内的第一天，把我从飞行疲惫中彻底拽醒、让我意识到自己已身处越南的，不是即使冬天依旧湿热的空气，不是当地人说话尾音上扬的腔调，也不是汤头清亮带有鱼露咸鲜的牛肉粉，而是走在街上耳边永不停歇的轰鸣。12月初，河内街头 作者供图，下同那是成千上万辆摩托车引擎叠加在一起的低频震动，夹杂着短促、密集的喇叭声，像一股没有尽头的"
+    },
+    {
+      "title": "Gold rate today MCX: Prices remain below ₹1.24 lakh; key factors investors should watch for next move in yellow metal",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-mcx-prices-remain-below-1-24-lakh-key-factors-investors-should-watch-for-next-move-in-yellow-metal-11797997775397.html",
+      "published": "2026-12-23T04:38:36Z",
+      "description": "Gold prices remained below  ₹1.24 lakh on MCX amid rising crude oil prices and persistent inflation concerns. Investors are tracking US PCE inflation, GDP data, Federal Reserve rate expectations, Trea"
+    },
+    {
+      "title": "疗愈赛道集体被封号，踩了什么红线？",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4916093.html",
+      "published": "2026-12-23T04:01:24Z",
+      "description": "本文来自微信公众号： 印客美学 ，作者：小印最近，疗愈赛道频繁暴雷。几十万粉丝的疗愈IP说封就封，有的公司直接被连窝端，连央视都连播两期疗愈调查。曾经爆火的身心灵，怎么一夜间大规模被封？身心灵一夜被封身心灵账号其实一直都在危险的边缘跳动，但是从来没有像今天这样直接被央视定性。12月6号央视一天连播两期疗愈调查，一期讲上海一个疗愈师编造恶灵说辞，6年骗了1400万；一期讲疗愈师如何通过制造焦虑，把人"
+    },
+    {
+      "title": "补镁促眠、蛋白焦虑、睾酮危机、伟哥抗衰……2026年，人类如何在AI时代寻找肉身的安全感",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4912773.html",
+      "published": "2026-12-23T02:00:03Z",
+      "description": "本文由虎嗅旗下健康与抗衰公众号“九叶刀研究”首发，全文约8000字，封面图来自Unsplash。如果你不能改变世界，还能怎么办呢？改变自己。在这个人们无力改变且即将过去的2026年，和没有勇气面对但即将到来的2027年，越来越多的人会发现：既然世界这么烂，那就对自己好一点，毕竟健康比什么都重要。今天，就让我们一起回顾2026年全世界的普通人都在讨论、尝试哪些流行的健康生活方式，又对哪些新兴的医疗技"
     }
   ],
   "tweets": []
