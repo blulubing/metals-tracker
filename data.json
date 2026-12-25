@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-24 13:01:10 UTC",
+  "updated_at": "2026-12-25 12:54:20 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3638.5,
+      "price_usd": 3636.7,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 42.39,
+      "price_usd": 42.62,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1382.43,
+      "price_usd": 1385.63,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 936.06,
+      "price_usd": 934.99,
       "unit": "USD/盎司 oz"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.47,
+      "price_usd": 0.46,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+      "title": "特斯拉是如何做经营分析的？",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4916722.html",
+      "published": "2026-12-24T12:39:36Z",
+      "description": "本文来自微信公众号： 领导者管理笔记 ，作者：张三峯数字本身不是结论，数字之间的落差才是。2026年第三季度，特斯拉交出一份看着自相矛盾的成绩单：总毛利率19.6%，比去年同期高1.6个百分点；营业利润7.18亿美元，比去年同期少了56%。毛利好看了，利润更难看。两句话同时成立，而且来自同一份报表。多数企业做经营分析，卡就卡在这里——把两个数字分别解释一遍，然后收工。真正要做的，是解释这两者之间那"
+    },
+    {
+      "title": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html",
+      "published": "2026-12-24T11:52:26Z",
+      "description": "Gold prices fell 24% in rupee terms in 2026. Central bank buying, US interest rates and geopolitical uncertainty could support prices in 2027. Experts explain the outlook, risks and how much gold inve"
+    },
+    {
+      "title": "Nifty, Sensex fall 1% as selling hits IT, FMCG before Christmas",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/nifty-sensex-fall-1-as-selling-hits-it-fmcg-before-christmas/article71852498.ece",
+      "published": "2026-12-24T11:27:30Z",
+      "description": "The Nifty fell 245.60 to 25,280.40 and the Sensex dropped 786.13 to 82,179.20 on weekly expiry. For the week, Nifty down 1.74% and Sensex 1,513 points"
+    },
+    {
+      "title": "Christmas 2026: Smartphones, speakers, power bank and other devices from Nothing, Samsung, Realme and others you can gift",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/christmas-2026-smartphones-speakers-power-bank-and-other-devices-from-nothing-samsung-realme-and-others-you-can-gift/articleshow/137011396.cms",
+      "published": "2026-12-24T10:14:41Z",
+      "description": "The roundup presents smartphones, earbuds, watches, speakers, air purifiers, accessories, prices, specifications and seasonal offers. Featured phones from Samsung, Motorola, Nothing, OnePlus, Realme a"
+    },
+    {
+      "title": "再+1，国家级都市圈，只剩5个晋级名额了",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4916623.html",
+      "published": "2026-12-24T09:23:44Z",
+      "description": "本文来自微信公众号： 西部城事 ，作者：西部菌，原文标题：《再+1！国家级都市圈，只剩5个晋级名额了》国家级都市圈，又迎来新成员。据媒体报道，山西省政府常务会议日前审议通过了《太原都市圈发展规划（2026—2035年）》。值得注意的是，早在今年8月，当地官方就已披露，该规划已完成国家发展改革委规划衔接。此前，公开信息中获批的国家级都市圈已有21个。此番太原都市圈正式官宣，也意味着国家级都市圈的晋级"
+    },
+    {
+      "title": "患难真情：马斯克真金白银支持老黄，2500亿美元锁定英伟达1/3营收",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4916570.html",
+      "published": "2026-12-24T07:03:09Z",
+      "description": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《患难真情：马斯克真金白银支持老黄！2500亿美元锁定英伟达1/3营收》马斯克已经成为老黄最大金主！SpaceX明年预计将在英伟达身上花掉2500亿美元（约1.75万亿元人民币）。英伟达明年一年的预期销售额是7000亿美元，这么一看，光SpaceX一家就有望贡献超过三分之一。两年前，马斯克还在饭桌上求老黄多卖点卡给自己，两年后已经成了最"
+    },
+    {
+      "title": "Gold, silver prices in 2027: Why silver could outperform gold as investors turn to precious metals",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-in-2027-why-silver-could-outperform-gold-as-investors-turn-to-precious-metals-11798090011382.html",
+      "published": "2026-12-24T05:46:06Z",
+      "description": "Gold and silver could gain in 2027 as investors focus on rising government debt and monetary debasement, Sprott's Ryan McIntyre said. He expects silver to outperform gold, citing investment demand, re"
+    },
+    {
+      "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
-      "published": "2026-12-23T12:28:09Z",
-      "description": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and "
+      "url": "https://m.economictimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
+      "published": "2026-12-24T02:09:37Z",
+      "description": "Gold edged lower as persistent inflation strengthened expectations that the Federal Reserve may raise interest rates again next year. Spot prices slipped 0.2% to $3,615.88 an ounce, although February "
     },
     {
-      "title": "FPIs pour record ₹1.56-lakh crore into Indian equities in November",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/fpis-pour-record-156-lakh-crore-into-indian-equities-in-november/article71848532.ece",
-      "published": "2026-12-23T11:30:05Z",
-      "description": "Foreign investors returned strongly to Indian markets in November, while domestic institutional investors turned net sellers after sustained buying since 2023."
-    },
-    {
-      "title": "Two investors, two Gold ETFs: Why returns are not identical and what to check before investing | Explained",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/two-investors-two-gold-etfs-why-returns-are-not-identical-and-what-to-check-before-investing-explained-11798012810447.html",
-      "published": "2026-12-23T10:51:47Z",
-      "description": "All Gold ETFs charge an expense ratio, an annual fee deducted from the scheme's assets to cover fund management and operational costs. While the difference may appear marginal, a higher expense ratio "
-    },
-    {
-      "title": "Gold loan rush: The next phase will reward discipline, not daring",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/opinion/online-views/gold-loan-lenders-risk-management-ltv-rules-11797999789434.html",
-      "published": "2026-12-23T10:49:41Z",
-      "description": "After a largely price-led surge, sustainable gains will go to lenders that contain volatility and operating costs instead of pursuing ticket size."
-    },
-    {
-      "title": "Gold may rise",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/columns/gnanasekaar-t/gold-may-rise/article64677690.ece",
-      "published": "2026-12-23T10:07:31Z",
-      "description": "Comex gold futures ended higher on Friday, after the release of US non-farm payroll data that came in slightly lower than expectations, while the country’s unemployment rate ticked slightly higher."
-    },
-    {
-      "title": "小鹏不只想卖车",
+      "title": "固态电池，永远的下一代？",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4916174.html",
-      "published": "2026-12-23T07:54:12Z",
-      "description": "本文来自微信公众号： 象限Trine ，作者：张恒Robotaxi开门迎客之后，何小鹏要把汽车公司变成什么？12月22日，小鹏Robotaxi“小鹏悠游”在广州面向公众开放。用户可以通过微信小程序下单，在限定运营区域体验L4级自动驾驶出行服务。这一步很容易被包装成一个宏大的故事：一家车企，终于把自动驾驶从发布会带到了街头。但如果把时间线拉长，会发现小鹏真正想做的，远不止多开几辆无人出租车。过去几年"
+      "url": "https://www.huxiu.com/article/4916385.html",
+      "published": "2026-12-23T23:11:55Z",
+      "description": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进三年前，时任江西安驰新能源总经理徐小明发现，丰田谈全固态电池量产有个规律。“大概丰田每隔三年时间就会提一次‘大概五年之后会量产’。”2023年11月11日下午，《汽车商业评论》在昆山举办中国汽车供应链峰会。徐小明请在座的同行上网查一查。主持讨论的是上汽集团原副总裁、总工程师程惊雷。他替徐小明归纳了一下，“丰田是个老忽悠”。就"
     },
     {
-      "title": "越南初印象：年轻、吵闹、草莽向上",
+      "title": "价值观相近的人总会相遇",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4916147.html",
-      "published": "2026-12-23T06:33:04Z",
-      "description": "本文来自微信公众号： 底线思维 ，作者：安霁一（时政观察者），题图来自：AI生成抵达河内的第一天，把我从飞行疲惫中彻底拽醒、让我意识到自己已身处越南的，不是即使冬天依旧湿热的空气，不是当地人说话尾音上扬的腔调，也不是汤头清亮带有鱼露咸鲜的牛肉粉，而是走在街上耳边永不停歇的轰鸣。12月初，河内街头 作者供图，下同那是成千上万辆摩托车引擎叠加在一起的低频震动，夹杂着短促、密集的喇叭声，像一股没有尽头的"
-    },
-    {
-      "title": "Gold rate today MCX: Prices remain below ₹1.24 lakh; key factors investors should watch for next move in yellow metal",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-mcx-prices-remain-below-1-24-lakh-key-factors-investors-should-watch-for-next-move-in-yellow-metal-11797997775397.html",
-      "published": "2026-12-23T04:38:36Z",
-      "description": "Gold prices remained below  ₹1.24 lakh on MCX amid rising crude oil prices and persistent inflation concerns. Investors are tracking US PCE inflation, GDP data, Federal Reserve rate expectations, Trea"
-    },
-    {
-      "title": "疗愈赛道集体被封号，踩了什么红线？",
-      "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4916093.html",
-      "published": "2026-12-23T04:01:24Z",
-      "description": "本文来自微信公众号： 印客美学 ，作者：小印最近，疗愈赛道频繁暴雷。几十万粉丝的疗愈IP说封就封，有的公司直接被连窝端，连央视都连播两期疗愈调查。曾经爆火的身心灵，怎么一夜间大规模被封？身心灵一夜被封身心灵账号其实一直都在危险的边缘跳动，但是从来没有像今天这样直接被央视定性。12月6号央视一天连播两期疗愈调查，一期讲上海一个疗愈师编造恶灵说辞，6年骗了1400万；一期讲疗愈师如何通过制造焦虑，把人"
-    },
-    {
-      "title": "补镁促眠、蛋白焦虑、睾酮危机、伟哥抗衰……2026年，人类如何在AI时代寻找肉身的安全感",
-      "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4912773.html",
-      "published": "2026-12-23T02:00:03Z",
-      "description": "本文由虎嗅旗下健康与抗衰公众号“九叶刀研究”首发，全文约8000字，封面图来自Unsplash。如果你不能改变世界，还能怎么办呢？改变自己。在这个人们无力改变且即将过去的2026年，和没有勇气面对但即将到来的2027年，越来越多的人会发现：既然世界这么烂，那就对自己好一点，毕竟健康比什么都重要。今天，就让我们一起回顾2026年全世界的普通人都在讨论、尝试哪些流行的健康生活方式，又对哪些新兴的医疗技"
+      "url": "https://www.huxiu.com/article/4916384.html",
+      "published": "2026-12-23T23:08:48Z",
+      "description": "本文来自微信公众号： 方伟看十年 ，作者：投资向善“人生的每个选择是站在是非还是利益上最终会决定你是谁，或者说你会成为那个你本该成为的人。我不觉得这句话是宿命论，我看的角度刚好觉得这是和宿命论相反的...这是《功夫熊猫2》里最让我感动的一句话……所以，做你自己吧。反正最后你会成为你本该成为的那个人的。”——段永平作为全网最爱东哥的博主，东哥学习老巴，扮演白衣骑士，把商业抄底的事情变成道德高光（估值"
     }
   ],
   "tweets": []
