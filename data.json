@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-27 12:28:03 UTC",
+  "updated_at": "2026-12-28 15:17:28 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3636.7,
+      "price_usd": 3595.74,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 42.62,
+      "price_usd": 41.89,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1385.63,
+      "price_usd": 1371.18,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 934.99,
+      "price_usd": 933.29,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.38,
+      "price_usd": 0.37,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,32 +76,32 @@
   ],
   "news": [
     {
-      "title": "Gold prices slide, lenders feel the heat: Why RBI is weighing relief for gold loan NBFCs, borrowers",
+      "title": "Gold or silver in 2027? Retail investors pick gold, but Wall Street sees silver prices gaining more next year",
       "source": "Livemint",
-      "url": "https://www.livemint.com/industry/banking/gold-prices-slide-lenders-feel-the-heat-why-rbi-is-weighing-relief-for-gold-loan-nbfcs-borrowers-11798285244218.html",
-      "published": "2026-12-26T12:25:32Z",
-      "description": "RBI is considering regulatory relief for gold loan NBFCs as falling gold prices put pressure on lenders, borrowers and pledged jewellery."
+      "url": "https://www.livemint.com/money/personal-finance/gold-or-silver-in-2027-retail-investors-pick-gold-but-wall-street-sees-silver-prices-gaining-more-next-year-11798379503774.html",
+      "published": "2026-12-27T13:54:44Z",
+      "description": "Gold remains the top precious metal pick among retail investors for 2027, but Wall Street sees silver offering stronger upside potential. Here's what analysts expect from gold, silver, platinum and co"
     },
     {
-      "title": "Gold rate today Noida, Greater Noida: 24 carat, 22 carat, 18 carat, 14 carat per 10 grams",
+      "title": "Gold ETFs attract record ₹58,476 crore in 2026: How retail investors can buy, sell and choose a gold ETF in India?",
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-24-carat-22-carat-18-carat-14-carat-per-10-grams-11798264901648.html",
-      "published": "2026-12-26T06:17:00Z",
-      "description": "Gold rate today Noida 22K, 24K: The price of 24-karat gold in Noida and Greater Noida stood at  ₹12,779.89 per gram on December 26. Gold rate 22 karat stood at  ₹11,715 per gram and  ₹1,17150 per 10 g"
+      "url": "https://www.livemint.com/money/personal-finance/gold-etfs-attract-record-58-476-crore-in-2026-how-retail-investors-can-buy-sell-and-choose-a-gold-etf-in-india-11798370673417.html",
+      "published": "2026-12-27T11:40:18Z",
+      "description": "Gold ETFs attracted a record  ₹58,476 crore in January-November 2026 despite a sharp price correction. Here's how investors can buy and sell gold ETFs, how they are priced and what to check before inv"
     },
     {
-      "title": "Gold rate in Bengaluru today, 26 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-26-december-check-24k-22k-and-18k-prices-per-10-grams-plus-weekly-trend-for-gold-buyers-11798260221838.html",
-      "published": "2026-12-26T05:01:36Z",
-      "description": "Gold rate in Bengaluru today, 26 December 2026: Check the latest 24K, 22K and 18K gold prices per 10 grams, the weekly price movement, MCX trading status and additional charges buyers should consider "
+      "title": "The changing face of long-term returns",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/portfolio/mutual-funds/the-changing-face-of-long-term-returns/article71856750.ece",
+      "published": "2026-12-26T16:38:19Z",
+      "description": "Shifting long-term returns: equity-led portfolios dominate, yet outperformance narrows; diversification and rebalancing remain key for risk-adjusted gains."
     },
     {
-      "title": "Luxury housing or mid-income homes: Where will India's next real estate opportunity lie in 2027?",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/digital-real-estate/realty-news/luxury-housing-or-mid-income-homes-where-will-indias-next-real-estate-opportunity-lie-in-2027/articleshow/137053492.cms",
-      "published": "2026-12-26T04:47:13Z",
-      "description": "India’s residential launches in 2026 leaned toward premium homes, while affordable housing saw limited supply. From April to September, Mumbai recorded 3,145 homes priced above Rs 5 crore, valued at R"
+      "title": "Bullion Cues: Bears retain the edge",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-bears-retain-the-edge/article71858590.ece",
+      "published": "2026-12-26T16:27:53Z",
+      "description": "Precious metals fade; gold and silver hover in range as bears dominate with key breakout, resistance, and support levels ahead."
     },
     {
       "title": "终于把奔驰宝马们熬便宜了",
@@ -132,18 +132,18 @@
       "description": "本文来自微信公众号： 经观书评 ，作者：李唐他进到AI这个场域之后，他觉得内心长出来了另一种东西。陆源引用诗人托马斯·狄兰的经典诗句“不要温和地走进那个良夜”来描述自己拥抱新事物的状态和决心。“不是心态放平了，而是心态放高了”陆源是一名作家，熟悉他的读者都知道，他的小说从不以故事见长，而是热衷文体实验。但正是这样一位实验作家，成为一部名为《智盾》的科幻AI长片的文学顾问和制片人。《智盾》片长60分"
     },
     {
-      "title": "Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-25-december-friday-24k-22k-gold-rates-999-silver-in-delhi-mumbai-kolkata-on-christmas-11798164813650.html",
-      "published": "2026-12-25T02:54:48Z",
-      "description": "Gold and silver prices held firm on Christmas Day, 25 December, across major cities, including Delhi, Mumbai, Chennai and Bengaluru, with 24K gold at ₹1.25 lakh per 10 grams and 999-purity silver arou"
-    },
-    {
       "title": "主政西安11个月，蒿慧杰留下了什么？",
       "source": "Huxiu.com",
       "url": "https://www.huxiu.com/article/4916811.html",
       "published": "2026-12-25T01:00:35Z",
       "description": "本文来自微信公众号： 雨前产经观察 ，作者：彭勇12月23日，西安市委书记调整，李九红接替蒿慧杰。从今年1月履新到此次离任，蒿慧杰主政西安11个月。过去11个月，蒿慧杰试图通过重塑招商体系、盘活科教资源、深化龙头企业合作，扭转西安经济发展颓势。不过，前三季度GDP增速2.1%，排名29座万亿城市倒数第三，距离年初确定的5.5%目标差距明显。蒿慧杰做了什么？蒿慧杰是经济工作出身。早年，他长期在河南省"
+    },
+    {
+      "title": "人工智能时代的企业家精神与产业创新",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4916776.html",
+      "published": "2026-12-24T22:07:06Z",
+      "description": "本文来自微信公众号： 清华管理评论 ，责编：高菁阳，作者：喻登科、张梦琴在人工智能引发技术范式变革、产业创新模式重构的背景下，企业家精神作为企业家开展创新活动的动力源泉，其内涵与赋能机制呈现新的特征。将人工智能时代企业家精神解构为理解并信仰：“理解”聚焦对生产效率本质、企业利润源泉、人与AI关系的系统性认知，“信仰”涵盖技术信仰、价值信仰与精神信仰的核心价值坚守。基于理解与信仰，企业家精神通过认知"
     }
   ],
   "tweets": []
