@@ -1,22 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "prices": {
-      "gold": 4046.25,
-      "silver": 53.85,
-      "platinum": 1544.1,
-      "palladium": 1023.5,
-      "copper": 0.46,
-      "aluminum": 0.1,
-      "nickel": 0.49,
-      "zinc": 0.12,
-      "lead": 0.06,
-      "lme_zinc": 0.12,
-      "lme_nickel": 0.49,
-      "lme_copper": 0.45
-    }
-  },
-  {
     "date": "2026-10-29",
     "prices": {
       "gold": 4019.49,
@@ -1010,6 +993,23 @@
       "platinum": 1371.18,
       "palladium": 933.29,
       "copper": 0.37,
+      "aluminum": 0.08,
+      "nickel": 0.46,
+      "zinc": 0.11,
+      "lead": 0.06,
+      "lme_zinc": 0.11,
+      "lme_nickel": 0.47,
+      "lme_copper": 0.37
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "prices": {
+      "gold": 3587.64,
+      "silver": 42.16,
+      "platinum": 1420.27,
+      "palladium": 944.42,
+      "copper": 0.38,
       "aluminum": 0.08,
       "nickel": 0.46,
       "zinc": 0.11,
