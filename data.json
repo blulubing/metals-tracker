@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-29 14:20:56 UTC",
+  "updated_at": "2026-12-30 13:29:23 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3587.64,
+      "price_usd": 3523.34,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 42.16,
+      "price_usd": 40.69,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1420.27,
+      "price_usd": 1375.83,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 944.42,
+      "price_usd": 900.74,
       "unit": "USD/盎司 oz"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.46,
+      "price_usd": 0.45,
       "unit": "USD/吨 mt"
     },
     {
@@ -64,7 +64,7 @@
     {
       "code": "lme_nickel",
       "name": "LME镍 Nickel 3M",
-      "price_usd": 0.47,
+      "price_usd": 0.46,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,74 +76,74 @@
   ],
   "news": [
     {
-      "title": "Vivo Y32 5G with 8000 mAh battery battery launched in India: Price, specs and more",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/mobiles-tabs/vivo-y32-5g-with-8000-mah-battery-battery-launched-in-india-price-specs-and-more/articleshow/137111205.cms",
-      "published": "2026-12-28T12:55:35Z",
-      "description": "Vivo has brought the Y32 5G to India, adding an 8,000mAh battery with 44W charging to its Y-series lineup. Priced from Rs 28,999, the phone is available online and in stores. Launch deals include bank"
+      "title": "Gold price outlook: Technical indicators signal recovery towards $3,825 in 2027; key levels investors should watch",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-price-outlook-technical-indicators-signal-recovery-towards-3-825-in-2027-key-levels-investors-should-watch-11798547370297.html",
+      "published": "2026-12-29T12:36:04Z",
+      "description": "Gold could recover towards $3,825 an ounce, with technical indicators pointing to improving momentum. Investors should watch key support at $3,619 and resistance at $3,646, while US interest rates, do"
     },
     {
-      "title": "“duanju”在海外越火，赚钱的难度就越大",
+      "title": "关于比亚迪进F1，这些事你可能不知道",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4917692.html",
-      "published": "2026-12-28T09:36:05Z",
-      "description": "本文来自微信公众号： 最话 FunTalk ，作者：最话团队2025年，听花岛暂停了海外的真人剧项目。作为国内较早一批出海短剧玩家。2024年，听花岛就组建了海外的实拍团队，开始尝试把国内的爆款经验复制到海外。这条路很快就遇到了卡点，最核心的问题不是成本和效率，而是跨国沟通有门槛。最后，公司发现呈现的作品精度达不到预期，只能先把项目叫停再说。但谁能想到，不久之后，“巴别塔”自行瓦解了。近几个月，汉"
+      "url": "https://www.huxiu.com/article/4918134.html",
+      "published": "2026-12-29T11:07:04Z",
+      "description": "本文来自微信公众号： AutoReport 汽车产经 ，编辑：甘猛，作者：聚焦车企洞见人物12月28日，西班牙媒体报道，国际汽联（FIA）主席本·苏拉耶姆向媒体透露，目前国际汽联正在和吉利、比亚迪两家中国车企洽谈，探讨他们加入F1赛事的可能性。比亚迪和吉利有意进军F1的传闻，已经存在数月了。从公开报道来看，比亚迪的动作似乎要更快一点。就在几天前，巴西媒体《圣保罗州报》报道称，比亚迪目前正在评估两条"
     },
     {
-      "title": "Gold, silver prices today, 28 Dec, Monday: Here’s how much 22k gold costs at Malabar Gold, Kalyan Jewellers, Tanishq",
+      "title": "Gold price in India vs global markets: Why Indian investors lost less | Explained",
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/gold-silver-prices-today-28-dec-monday-here-s-how-much-22k-gold-costs-at-malabar-gold-kalyan-jewellers-tanishq-11798435673624.html",
-      "published": "2026-12-28T05:45:38Z",
-      "description": "Gold and silver prices declined in India on December 28, with 22K and 24K gold rates falling across major jewellery chains. Check the latest per-gram prices at Tanishq, Malabar Gold &amp; Diamonds, Ka"
+      "url": "https://www.livemint.com/money/personal-finance/gold-price-in-india-vs-global-markets-why-indian-investors-lost-less-explained-11798538566063.html",
+      "published": "2026-12-29T10:46:26Z",
+      "description": "Gold Price: India depends heavily on gold imports and international gold is priced in US dollars. This price is converted into rupees, and import duty is added."
     },
     {
-      "title": "Gold, silver prices today 28 December, Monday: Check 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Chennai",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-december-monday-check-24k-22k-gold-rates-999-silver-in-delhi-mumbai-chennai-11798430063537.html",
-      "published": "2026-12-28T03:58:48Z",
-      "description": "Gold and silver prices declined in India on December 28, tracking losses in international markets as a stronger US dollar and inflation concerns weighed on precious metals. Check the latest 24K, 22K g"
-    },
-    {
-      "title": "Gold, Silver, Small Caps, REITs: Which investments beat inflation in 2026? Only 2 made the cut",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/gold-silver-small-caps-reits-which-investments-beat-inflation-in-2026-only-2-made-the-cut-11798368559731.html",
-      "published": "2026-12-28T03:53:59Z",
-      "description": "Retail inflation rose to 6.17% in November, with food inflation at 9.04%, squeezing household budgets and eroding investment returns. The Reserve Bank of India responded by raising its policy rate to "
-    },
-    {
-      "title": "一位因抑郁离职的基层银行理财经理的来信",
+      "title": "146亿元首付、221亿元上限，强生超高比例首付拿走中国创新药资产",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4917473.html",
-      "published": "2026-12-28T00:12:31Z",
-      "description": "本文来自微信公众号：蔡雅奇刑法，作者：蔡雅奇，原文标题：《某基层银行的理财经理，因抑郁已选择离职，这是ta的来信，略长》，题图来自：视觉中国蔡老师您好：我是一名来自基层银行单位的理财经理，目前因为抑郁已经选择离职，我从25年开始就观看您读基层工作者的来信，我想把我的经历和工作感想写给您。我是25年7月份参加工作的，岗前实习期间，我还因为帮助一位孤寡老人办理社保业务（该老人88岁认不得路，走错开户行"
+      "url": "https://www.huxiu.com/article/4918126.html",
+      "published": "2026-12-29T10:36:07Z",
+      "description": "本文来自微信公众号： 动脉网 ，作者：陈鹏12月28日，强生公告完成对Ollin Biosciences的收购，首付22亿美元（约146亿元人民币），加上最高约11.25亿美元的监管与商业化里程碑，交易上限约33.25亿美元（约221亿人民币）。距离这家公司2025年9月亮相，仅过了一年出头的时间。强生买下的这家公司刚刚在2025年9月亮相，距今不过一年出头时间。其核心资产OLN324更是来自中国"
     },
     {
-      "title": "巴西人会买第二辆中国车吗？",
+      "title": "44岁香港AI创业者坠楼：穿行风口之间，与一本模糊的账",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4917472.html",
-      "published": "2026-12-27T23:11:09Z",
-      "description": "本文来自微信公众号： 汽车商业评论 ，编辑：张南，作者：推动新汽车向前进，原文标题：《中国汽车产业的巴西考验⑨｜巴西人会买第二辆中国车吗？》编者按2026年7月28日下午，在圣保罗，长城汽车巴西团队告诉轩辕巴西汽车产业考察团，截至前一天，哈弗H9当月在巴西比丰田SW4多卖了4辆。那天下午，我们还记下了他们的另一句话，“大幅度的降价或者是非常激进的商务政策，在我们这是不会有的。”中国汽车出海，不能把"
+      "url": "https://www.huxiu.com/article/4918124.html",
+      "published": "2026-12-29T10:31:35Z",
+      "description": "本文来自微信公众号： 人间像素 ，作者：唐云路，编辑：云路2026年12月26日晚，香港正值节礼日。44岁的黄斌（Will Wong）在尖沙咀一家酒店坠楼，送往伊利沙伯医院抢救后不治。警方在现场没有找到遗书，初步排除刑事成分，具体死因留待验尸确定。第二天，讣闻在科技圈与创投群里迅速流传。港媒引述消息称，黄斌疑将约4亿港元公司资金投入一只ETF，亏损约1亿港元，引发公司现金流紧张；近期先后有10至2"
     },
     {
-      "title": "一盒益生菌，两把尺：量爆款的，量不出菌株",
+      "title": "灵童机器人完成Pre-A轮融资：硬件卖一次，IP和陪伴如何卖第二次",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4917466.html",
-      "published": "2026-12-27T21:07:37Z",
-      "description": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪市场和大众常常把\"益生菌\"当成一个赛道来看。其实同一盒益生菌里，装着两种完全不同的资产——爆款是消费品资产，菌株是硬科技资产。它们在资本市场被定价的逻辑根本不是一回事。用错尺子，大众就容易得出\"又贵又卷\"的错判。本文给出两套价值判断体系：爆款看GMV和复购，菌株看管线和平台。从一杯益生菌说起打开任何一个直播间，益生菌都能卖出花来。粉剂、软糖、滴剂"
+      "url": "https://www.huxiu.com/article/4918081.html",
+      "published": "2026-12-29T09:07:13Z",
+      "description": "本文来自微信公众号： 科技C位 ，作者：东木褚近日，灵童机器人完成新一轮Pre-A轮融资，投资方包括清智资本、西湖科创投等。公司同时披露，FR-NIA在日本GREEN FUNDING平台筹集约5000万日元，获得近500位支持者，并登上平台日榜第一。这组数字让灵童获得了比展会围观更扎实的验证：确实有一小群消费者愿意为微型仿生机器人预付款。但众筹金额尚不能直接记作营收，更不能证明长期陪伴需求已经成立"
     },
     {
-      "title": "Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-falls-16-silver-drops-41-in-2026-what-drove-the-sharp-correction-in-metal-prices-and-what-investors-should-know-11798390084235.html",
-      "published": "2026-12-27T16:52:42Z",
-      "description": "Global metals face a sharp correction in 2026 as a stronger dollar, rising US bond yields and rate hike fears weigh on prices. Gold, silver, copper, aluminium and platinum decline, while zinc gains 16"
+      "title": "独家｜“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4918039.html",
+      "published": "2026-12-29T07:38:50Z",
+      "description": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队，原文标题：《独家｜“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy》“手机之外的第二随身设备！”暂停国内手机自研业务十个月后，魅族为自己的下一款硬件新品，找到了一个颇为微妙的定位。2027年1月6日，魅族科技将联合DreamGoGo举办春季AI新品发布会，正式发布这款迟到已久的AI小方块。目前，该产品已经在京东开启预约"
     },
     {
-      "title": "Gold vs copper in 2027: How should investors navigate commodities as US interest rates threaten precious metal prices?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-vs-copper-in-2027-how-should-investors-navigate-commodities-as-us-interest-rates-threaten-precious-metal-prices-11798383033769.html",
-      "published": "2026-12-27T15:57:34Z",
-      "description": "Gold and silver could face volatility amid expectations of further US interest rate hikes in 2027, while copper and aluminium may benefit from rising demand from AI infrastructure, data centres and el"
+      "title": "Sensex sinks 509 points as selling deepens",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece",
+      "published": "2026-12-29T07:36:02Z",
+      "description": "Selling in Reliance and HDFC Bank weighs on benchmarks; rupee weakens to 93.70 as crude rises and gold, silver advance on MCX"
+    },
+    {
+      "title": "Sensex, Nifty slip on expiry day",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-on-expiry-day/article71867384.ece",
+      "published": "2026-12-29T04:22:11Z",
+      "description": "Benchmark indices fell in early trade on Tuesday, giving up opening gains on the day of the monthly derivatives expiry. At 9.17 am, the Sensex was at 82,417.85, down 101.23 points, or 0.12%."
+    },
+    {
+      "title": "这一年，AI办公里的钱、人和时间",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4917977.html",
+      "published": "2026-12-29T04:16:57Z",
+      "description": "本文来自微信公众号： 惊蛰研究所 ，作者：惊蛰研究所科技组，原文标题：《年度对话 | 这一年，AI办公里的钱、人和时间》如果只靠聊天框里的体验来感受AI办公，恐怕会错过真正的变化。年初，OpenClaw掀起一轮“养龙虾”热潮，让“AI替我干活”进入大众视野，也揭开了AI办公竞赛的序幕。3月份，国内大厂集中布局办公Agent。7-8月，巨头们开始整合AI办公业务、开启集团级竞争，用铺满机场、高铁站和"
     }
   ],
   "tweets": []
