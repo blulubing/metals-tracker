@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-30 13:29:23 UTC",
+  "updated_at": "2026-12-31 13:44:31 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3523.34,
+      "price_usd": 3562.85,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 40.69,
+      "price_usd": 42.32,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1375.83,
+      "price_usd": 1461.67,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 900.74,
+      "price_usd": 960.24,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "copper",
       "name": "铜 Copper",
-      "price_usd": 0.38,
+      "price_usd": 0.41,
       "unit": "USD/吨 mt"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.45,
+      "price_usd": 0.46,
       "unit": "USD/吨 mt"
     },
     {
@@ -64,7 +64,7 @@
     {
       "code": "lme_nickel",
       "name": "LME镍 Nickel 3M",
-      "price_usd": 0.46,
+      "price_usd": 0.45,
       "unit": "USD/吨 mt"
     },
     {
@@ -76,11 +76,60 @@
   ],
   "news": [
     {
-      "title": "Gold price outlook: Technical indicators signal recovery towards $3,825 in 2027; key levels investors should watch",
+      "title": "凌晨两点刷脸撸铁，治好了当代人的年卡PTSD",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4918560.html",
+      "published": "2026-12-30T12:58:16Z",
+      "description": "本文来自微信公众号： 青年横财发展会 ，作者：感好男一个人健身最大的阻碍是什么？是没有时间、是没有钱、还是意志力不够坚定？可能都有。但很多时候，真正劝退一个人的，只是健身房离你有点远。晚上十一点加完班回到出租屋，突然想起来，今天又没动弹。这时候你压根不想要什么泳池、桑拿房和豪华更衣室，更不想在教练的注视下，听一场关于“你骨盆前倾挺严重”的健康教育。你就想找个地儿流半小时汗，回家倒头就睡。结果打开地"
+    },
+    {
+      "title": "Wall Street looks for clues on next rate hike",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+      "published": "2026-12-30T11:43:20Z",
+      "description": "Stock futures are hovering above the flatline as the Santa rally loses steam and traders brace for the release of the Federal Reserve minutes."
+    },
+    {
+      "title": "Xiaomi confirms Redmi A8 Pro 5G India launch for January 11: Here's what to expect",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/mobiles-tabs/xiaomi-confirms-redmi-a8-pro-5g-india-launch-for-january-11-heres-what-to-expect/articleshow/137165687.cms",
+      "published": "2026-12-30T09:44:46Z",
+      "description": "Redmi A8 Pro 5G India launch date has been confirmed for January 11, 2027. The budget smartphone will feature a Snapdragon chipset and is teased to pack a long-lasting battery. Xiaomi has also reveale"
+    },
+    {
+      "title": "Silver outlook for 2027: Why do analysts expect volatility?",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/silver-outlook-for-2027-why-do-analysts-expect-volatility/article71871896.ece",
+      "published": "2026-12-30T09:14:10Z",
+      "description": "Silver faces 2027 volatility as Fed rate bets, industrial demand, and tight physical supplies shape prices for investors and industry alike."
+    },
+    {
+      "title": "燃油车退出、皮卡加入，2027年汽车“两新”补贴政策影响几何",
+      "source": "Huxiu.com",
+      "url": "https://www.huxiu.com/article/4918353.html",
+      "published": "2026-12-30T05:02:57Z",
+      "description": "**2027年汽车以旧换新补贴转向新能源替代，取消燃油乘用车补贴，首纳皮卡并新增直接新购补贴。政策利好新能源与皮卡，但燃油车企经销商承压，皮卡增量效果存疑。**\n**要点**\n**1. 补贴全面转向新能源，燃油乘用车补贴退出**\n2027年新能源车报废、置换、直接新购分别按12%、8%、6%补贴，上限2万、1.5万、1.3万元；前两类延续，直接新购新增。2025、2026年可补贴2.0L及以下燃油"
+    },
+    {
+      "title": "Gold faces biggest annual decline since 2013, down over 17% this year",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-faces-biggest-annual-decline-since-2013-down-over-17-this-year/article71871274.ece",
+      "published": "2026-12-30T04:48:02Z",
+      "description": "Expectations of tighter US monetary policy and shifting geopolitical risks continue to influence bullion prices, while other precious metals remain mixed"
+    },
+    {
+      "title": "Investing in 2027? 5 investment options Indian investors should watch - from mutual funds to gold ETFs; list",
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-price-outlook-technical-indicators-signal-recovery-towards-3-825-in-2027-key-levels-investors-should-watch-11798547370297.html",
-      "published": "2026-12-29T12:36:04Z",
-      "description": "Gold could recover towards $3,825 an ounce, with technical indicators pointing to improving momentum. Investors should watch key support at $3,619 and resistance at $3,646, while US interest rates, do"
+      "url": "https://www.livemint.com/money/personal-finance/investing-in-2027-5-investment-options-indian-investors-should-watch-from-mutual-funds-to-gold-etfs-list-11798555566840.html",
+      "published": "2026-12-29T15:37:10Z",
+      "description": "The company expects 2027 to offer investment opportunities across different asset classes. It has stressed the importance of diversifying portfolios and following disciplined investment strategies to "
+    },
+    {
+      "title": "Gold rebounds after a sharp sell-off, but rate hike fears persist: What does this mean for investors heading into 2027?",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-rebounds-after-a-sharp-sell-off-but-rate-hike-fears-persist-what-does-this-mean-for-investors-heading-into-2027-11798547637061.html",
+      "published": "2026-12-29T13:46:58Z",
+      "description": "Gold rose 0.7% as bargain hunting supported prices after a sharp fall. Investors await the Fed's December meeting minutes for clues on 2027 rate hikes, with an 82% probability of a January increase we"
     },
     {
       "title": "关于比亚迪进F1，这些事你可能不知道",
@@ -90,60 +139,11 @@
       "description": "本文来自微信公众号： AutoReport 汽车产经 ，编辑：甘猛，作者：聚焦车企洞见人物12月28日，西班牙媒体报道，国际汽联（FIA）主席本·苏拉耶姆向媒体透露，目前国际汽联正在和吉利、比亚迪两家中国车企洽谈，探讨他们加入F1赛事的可能性。比亚迪和吉利有意进军F1的传闻，已经存在数月了。从公开报道来看，比亚迪的动作似乎要更快一点。就在几天前，巴西媒体《圣保罗州报》报道称，比亚迪目前正在评估两条"
     },
     {
-      "title": "Gold price in India vs global markets: Why Indian investors lost less | Explained",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-price-in-india-vs-global-markets-why-indian-investors-lost-less-explained-11798538566063.html",
-      "published": "2026-12-29T10:46:26Z",
-      "description": "Gold Price: India depends heavily on gold imports and international gold is priced in US dollars. This price is converted into rupees, and import duty is added."
-    },
-    {
       "title": "146亿元首付、221亿元上限，强生超高比例首付拿走中国创新药资产",
       "source": "Huxiu.com",
       "url": "https://www.huxiu.com/article/4918126.html",
       "published": "2026-12-29T10:36:07Z",
       "description": "本文来自微信公众号： 动脉网 ，作者：陈鹏12月28日，强生公告完成对Ollin Biosciences的收购，首付22亿美元（约146亿元人民币），加上最高约11.25亿美元的监管与商业化里程碑，交易上限约33.25亿美元（约221亿人民币）。距离这家公司2025年9月亮相，仅过了一年出头的时间。强生买下的这家公司刚刚在2025年9月亮相，距今不过一年出头时间。其核心资产OLN324更是来自中国"
-    },
-    {
-      "title": "44岁香港AI创业者坠楼：穿行风口之间，与一本模糊的账",
-      "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4918124.html",
-      "published": "2026-12-29T10:31:35Z",
-      "description": "本文来自微信公众号： 人间像素 ，作者：唐云路，编辑：云路2026年12月26日晚，香港正值节礼日。44岁的黄斌（Will Wong）在尖沙咀一家酒店坠楼，送往伊利沙伯医院抢救后不治。警方在现场没有找到遗书，初步排除刑事成分，具体死因留待验尸确定。第二天，讣闻在科技圈与创投群里迅速流传。港媒引述消息称，黄斌疑将约4亿港元公司资金投入一只ETF，亏损约1亿港元，引发公司现金流紧张；近期先后有10至2"
-    },
-    {
-      "title": "灵童机器人完成Pre-A轮融资：硬件卖一次，IP和陪伴如何卖第二次",
-      "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4918081.html",
-      "published": "2026-12-29T09:07:13Z",
-      "description": "本文来自微信公众号： 科技C位 ，作者：东木褚近日，灵童机器人完成新一轮Pre-A轮融资，投资方包括清智资本、西湖科创投等。公司同时披露，FR-NIA在日本GREEN FUNDING平台筹集约5000万日元，获得近500位支持者，并登上平台日榜第一。这组数字让灵童获得了比展会围观更扎实的验证：确实有一小群消费者愿意为微型仿生机器人预付款。但众筹金额尚不能直接记作营收，更不能证明长期陪伴需求已经成立"
-    },
-    {
-      "title": "独家｜“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy",
-      "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4918039.html",
-      "published": "2026-12-29T07:38:50Z",
-      "description": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队，原文标题：《独家｜“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy》“手机之外的第二随身设备！”暂停国内手机自研业务十个月后，魅族为自己的下一款硬件新品，找到了一个颇为微妙的定位。2027年1月6日，魅族科技将联合DreamGoGo举办春季AI新品发布会，正式发布这款迟到已久的AI小方块。目前，该产品已经在京东开启预约"
-    },
-    {
-      "title": "Sensex sinks 509 points as selling deepens",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece",
-      "published": "2026-12-29T07:36:02Z",
-      "description": "Selling in Reliance and HDFC Bank weighs on benchmarks; rupee weakens to 93.70 as crude rises and gold, silver advance on MCX"
-    },
-    {
-      "title": "Sensex, Nifty slip on expiry day",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-on-expiry-day/article71867384.ece",
-      "published": "2026-12-29T04:22:11Z",
-      "description": "Benchmark indices fell in early trade on Tuesday, giving up opening gains on the day of the monthly derivatives expiry. At 9.17 am, the Sensex was at 82,417.85, down 101.23 points, or 0.12%."
-    },
-    {
-      "title": "这一年，AI办公里的钱、人和时间",
-      "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4917977.html",
-      "published": "2026-12-29T04:16:57Z",
-      "description": "本文来自微信公众号： 惊蛰研究所 ，作者：惊蛰研究所科技组，原文标题：《年度对话 | 这一年，AI办公里的钱、人和时间》如果只靠聊天框里的体验来感受AI办公，恐怕会错过真正的变化。年初，OpenClaw掀起一轮“养龙虾”热潮，让“AI替我干活”进入大众视野，也揭开了AI办公竞赛的序幕。3月份，国内大厂集中布局办公Agent。7-8月，巨头们开始整合AI办公业务、开启集团级竞争，用铺满机场、高铁站和"
     }
   ],
   "tweets": []
