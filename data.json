@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-31 13:44:31 UTC",
+  "updated_at": "2027-01-01 14:17:59 UTC",
   "prices": [
     {
       "code": "gold",
       "name": "黄金 Gold",
-      "price_usd": 3562.85,
+      "price_usd": 3572.37,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "silver",
       "name": "白银 Silver",
-      "price_usd": 42.32,
+      "price_usd": 42.27,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "platinum",
       "name": "铂 Platinum",
-      "price_usd": 1461.67,
+      "price_usd": 1451.57,
       "unit": "USD/盎司 oz"
     },
     {
       "code": "palladium",
       "name": "钯 Palladium",
-      "price_usd": 960.24,
+      "price_usd": 951.85,
       "unit": "USD/盎司 oz"
     },
     {
@@ -40,7 +40,7 @@
     {
       "code": "nickel",
       "name": "镍 Nickel",
-      "price_usd": 0.46,
+      "price_usd": 0.45,
       "unit": "USD/吨 mt"
     },
     {
@@ -58,92 +58,92 @@
     {
       "code": "lme_zinc",
       "name": "LME锌 Zinc 3M",
-      "price_usd": 0.11,
+      "price_usd": null,
       "unit": "USD/吨 mt"
     },
     {
       "code": "lme_nickel",
       "name": "LME镍 Nickel 3M",
-      "price_usd": 0.45,
+      "price_usd": null,
       "unit": "USD/吨 mt"
     },
     {
       "code": "lme_copper",
       "name": "LME铜 Copper 3M",
-      "price_usd": 0.37,
+      "price_usd": null,
       "unit": "USD/吨 mt"
     }
   ],
   "news": [
     {
-      "title": "凌晨两点刷脸撸铁，治好了当代人的年卡PTSD",
+      "title": "Monument Non-Binding Indicative Proposal to Acquire Odyssey's 80% Interest in the Tuckanarra Gold Project for A$50.0 million",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/globe-newswire/monument-non-binding-indicative-proposal-to-acquire-odysseys-80-interest-in-the-tuckanarra-gold-project-for-a50-0-million/",
+      "published": "2026-12-31T14:12:25Z",
+      "description": "VANCOUVER, British Columbia, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Monument Mining Limited (TSX-V: MMY and FSE: D7Q1) (“Monument” or the “Company”) announces"
+    },
+    {
+      "title": "人民币债券未偿4430亿美元，外资持中国国债只剩5%",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4918560.html",
-      "published": "2026-12-30T12:58:16Z",
-      "description": "本文来自微信公众号： 青年横财发展会 ，作者：感好男一个人健身最大的阻碍是什么？是没有时间、是没有钱、还是意志力不够坚定？可能都有。但很多时候，真正劝退一个人的，只是健身房离你有点远。晚上十一点加完班回到出租屋，突然想起来，今天又没动弹。这时候你压根不想要什么泳池、桑拿房和豪华更衣室，更不想在教练的注视下，听一场关于“你骨盆前倾挺严重”的健康教育。你就想找个地儿流半小时汗，回家倒头就睡。结果打开地"
+      "url": "https://www.huxiu.com/article/4918968.html",
+      "published": "2026-12-31T14:08:53Z",
+      "description": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣2026年12月7日，国际清算银行（BIS）发布《Foreign participation in the renminbi bond market》。剔除境内居民发行的部分后，由非居民发行的人民币债券只占全部未偿人民币债券的1%；外国投资者持有的中国国债占未偿中国国债比重，2021年为11%，2025年末为5%。报告同时记，熊猫债与点心"
     },
     {
-      "title": "Wall Street looks for clues on next rate hike",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
-      "published": "2026-12-30T11:43:20Z",
-      "description": "Stock futures are hovering above the flatline as the Santa rally loses steam and traders brace for the release of the Federal Reserve minutes."
+      "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms",
+      "published": "2026-12-31T12:02:18Z",
+      "description": "The Securities and Exchange Board of India (SEBI) has notified revised governance norms for depositories, capping the tenure of managing directors at eight years in a single institution, along with st"
     },
     {
-      "title": "Xiaomi confirms Redmi A8 Pro 5G India launch for January 11: Here's what to expect",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/technology/mobiles-tabs/xiaomi-confirms-redmi-a8-pro-5g-india-launch-for-january-11-heres-what-to-expect/articleshow/137165687.cms",
-      "published": "2026-12-30T09:44:46Z",
-      "description": "Redmi A8 Pro 5G India launch date has been confirmed for January 11, 2027. The budget smartphone will feature a Snapdragon chipset and is teased to pack a long-lasting battery. Xiaomi has also reveale"
-    },
-    {
-      "title": "Silver outlook for 2027: Why do analysts expect volatility?",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/gold/silver-outlook-for-2027-why-do-analysts-expect-volatility/article71871896.ece",
-      "published": "2026-12-30T09:14:10Z",
-      "description": "Silver faces 2027 volatility as Fed rate bets, industrial demand, and tight physical supplies shape prices for investors and industry alike."
-    },
-    {
-      "title": "燃油车退出、皮卡加入，2027年汽车“两新”补贴政策影响几何",
+      "title": "2026年，大厂明星智能体产品“集体阵亡”，一个时代结束了",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4918353.html",
-      "published": "2026-12-30T05:02:57Z",
-      "description": "**2027年汽车以旧换新补贴转向新能源替代，取消燃油乘用车补贴，首纳皮卡并新增直接新购补贴。政策利好新能源与皮卡，但燃油车企经销商承压，皮卡增量效果存疑。**\n**要点**\n**1. 补贴全面转向新能源，燃油乘用车补贴退出**\n2027年新能源车报废、置换、直接新购分别按12%、8%、6%补贴，上限2万、1.5万、1.3万元；前两类延续，直接新购新增。2025、2026年可补贴2.0L及以下燃油"
+      "url": "https://www.huxiu.com/article/4918903.html",
+      "published": "2026-12-31T10:57:55Z",
+      "description": "本文来自微信公众号： 智东西 ，作者：李水青，编辑：心缘大厂收摊，企业追单，Agent开发生意冰火两重天。从人人搭Agent到大厂陆续收摊，智能体开发平台（Agent Builder）怎么了？智东西12月31日报道，今日，字节扣子火山引擎旧版企业套餐下线，现行企业套餐的服务期限最晚至2027年12月31日，此前扣子已更名为TRAE轻量版。同日，百度文心智能体平台正式停运，原有智能体相关能力将整合至"
     },
     {
-      "title": "Gold faces biggest annual decline since 2013, down over 17% this year",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-faces-biggest-annual-decline-since-2013-down-over-17-this-year/article71871274.ece",
-      "published": "2026-12-30T04:48:02Z",
-      "description": "Expectations of tighter US monetary policy and shifting geopolitical risks continue to influence bullion prices, while other precious metals remain mixed"
-    },
-    {
-      "title": "Investing in 2027? 5 investment options Indian investors should watch - from mutual funds to gold ETFs; list",
+      "title": "Chasing returns, ignoring risk: What mutual fund investors got wrong in 2026 and how to fix it in 2027 — Experts suggest",
       "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/investing-in-2027-5-investment-options-indian-investors-should-watch-from-mutual-funds-to-gold-etfs-list-11798555566840.html",
-      "published": "2026-12-29T15:37:10Z",
-      "description": "The company expects 2027 to offer investment opportunities across different asset classes. It has stressed the importance of diversifying portfolios and following disciplined investment strategies to "
+      "url": "https://www.livemint.com/money/personal-finance/chasing-returns-ignoring-risk-what-mutual-fund-investors-got-wrong-in-2026-and-how-to-fix-it-in-2027-experts-suggest-11798708429898.html",
+      "published": "2026-12-31T10:25:27Z",
+      "description": "Mutual fund investors chased small-caps, gold, and silver past rallies, stopped SIPs during market volatility, overlooked direct plans, and misjudged interest-rate risks in 2026. Experts explain five "
     },
     {
-      "title": "Gold rebounds after a sharp sell-off, but rate hike fears persist: What does this mean for investors heading into 2027?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/personal-finance/gold-rebounds-after-a-sharp-sell-off-but-rate-hike-fears-persist-what-does-this-mean-for-investors-heading-into-2027-11798547637061.html",
-      "published": "2026-12-29T13:46:58Z",
-      "description": "Gold rose 0.7% as bargain hunting supported prices after a sharp fall. Investors await the Fed's December meeting minutes for clues on 2027 rate hikes, with an 82% probability of a January increase we"
+      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
+      "published": "2026-12-31T05:49:05Z",
+      "description": "Brent and US crude are set for their biggest annual gains since 2021, while gold, silver and palladium suffer steep losses amid a stronger dollar and higher interest rates."
     },
     {
-      "title": "关于比亚迪进F1，这些事你可能不知道",
+      "title": "重资产化，正在摧毁农批市场？",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4918134.html",
-      "published": "2026-12-29T11:07:04Z",
-      "description": "本文来自微信公众号： AutoReport 汽车产经 ，编辑：甘猛，作者：聚焦车企洞见人物12月28日，西班牙媒体报道，国际汽联（FIA）主席本·苏拉耶姆向媒体透露，目前国际汽联正在和吉利、比亚迪两家中国车企洽谈，探讨他们加入F1赛事的可能性。比亚迪和吉利有意进军F1的传闻，已经存在数月了。从公开报道来看，比亚迪的动作似乎要更快一点。就在几天前，巴西媒体《圣保罗州报》报道称，比亚迪目前正在评估两条"
+      "url": "https://www.huxiu.com/article/4918694.html",
+      "published": "2026-12-31T05:32:32Z",
+      "description": "本文来自微信公众号：格非智询，作者：格非研究院，题图来自：视觉中国传统农产品批发市场正在转型，建设高容积率空间，进行看起来更加现代，更加美观的重资产改造，成为了一个重要方向：一方面，是因为原来传统的流通空间大多是位于城市郊区甚至核心区，以大通道和大棚交易区为主，容积率低，总是被视为低效用地。另一方面，是因为这类空间看起来也不美观，与不断提高的城市景观化要求不匹配。问题是，高容积率的重资产化改造与农"
     },
     {
-      "title": "146亿元首付、221亿元上限，强生超高比例首付拿走中国创新药资产",
+      "title": "Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper imports",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/stocks/news/hindustan-copper-shares-rally-10-as-red-metal-prices-soar-after-trump-slaps-15-tariff-on-refined-copper-imports/articleshow/137187641.cms",
+      "published": "2026-12-31T04:03:55Z",
+      "description": "Hindustan Copper shares rallied around 10% after US President Donald Trump announced tariffs on refined copper imports, triggering a sharp rally in global copper prices. The stock rebounded from a 52-"
+    },
+    {
+      "title": "Gold set for worst year since 2013 as war and rate hikes bite",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+      "published": "2026-12-31T02:16:28Z",
+      "description": "Spot prices have plunged more than a third from a record in January, when many of the forces behind a multiyear bull run went into reverse"
+    },
+    {
+      "title": "火车是如何落地近代中国的？（上）",
       "source": "Huxiu.com",
-      "url": "https://www.huxiu.com/article/4918126.html",
-      "published": "2026-12-29T10:36:07Z",
-      "description": "本文来自微信公众号： 动脉网 ，作者：陈鹏12月28日，强生公告完成对Ollin Biosciences的收购，首付22亿美元（约146亿元人民币），加上最高约11.25亿美元的监管与商业化里程碑，交易上限约33.25亿美元（约221亿人民币）。距离这家公司2025年9月亮相，仅过了一年出头的时间。强生买下的这家公司刚刚在2025年9月亮相，距今不过一年出头时间。其核心资产OLN324更是来自中国"
+      "url": "https://www.huxiu.com/article/4918628.html",
+      "published": "2026-12-30T23:54:47Z",
+      "description": "本文来自微信公众号： 经济观察报观察家 ，作者：经观观察家铁路是现代性的重要器物，甚至是工业文明的象征、现代化的重要标志，因为铁路体现了一个国家调动钢铁、机械、资本等资源并进行组织协调的能力。但是铁路引进中国的过程却极其曲折，先是骡马拉火车，后用太监拉火车，最后才获批落地中国。这种荒诞不经，生动反映了现代技术在传统力量强大的社会落地、嵌入时遭遇的阻力之巨大和摩擦之强烈，为理解传统社会面对工业文明时"
     }
   ],
   "tweets": []
